@@ -25,6 +25,53 @@
     "year": "2026"
   },
   {
+    "arxiv": null,
+    "authors": [
+      "Steinrueck, Maria E.",
+      "Savel, Arjun B.",
+      "Christie, Duncan A.",
+      "Carone, Ludmila",
+      "Tsai, Shang-Min",
+      "Ak{\\i}n, Can",
+      "Kennedy, Thomas D.",
+      "Kiefer, Sven",
+      "Lewis, David A.",
+      "Rauscher, Emily",
+      "Samra, Dominic",
+      "Zamyatina, Maria",
+      "*Triantafillides, Anastasia",
+      "Baeyens, Robin",
+      "Gkouvelis, Leonardos",
+      "Haegele, David",
+      "Helling, Christiane",
+      "Mayne, Nathan J.",
+      "Powell, Diana",
+      "Roman, Michael T.",
+      "Beltz, Hayley",
+      "Espinoza, Nestor",
+      "Heng, Kevin",
+      "Iro, Nicolas",
+      "Kempton, Eliza M.-R.",
+      "Kreidberg, Laura",
+      "Kirk, James",
+      "Murphy, Matthew M.",
+      "Rackham, Benjamin V.",
+      "Tan, Xianyu"
+    ],
+    "citations": 0,
+    "doctype": "article",
+    "doi": "10.3847/1538-4357/aeaed1",
+    "page": "246",
+    "page_count": 33,
+    "page_range": null,
+    "pub": "The Astrophysical Journal",
+    "pubdate": "2026-12-00",
+    "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1012..246S",
+    "volume": "1012",
+    "year": "2026"
+  },
+  {
     "arxiv": "2609.21810",
     "authors": [
       "Pan, Yanbo",
@@ -546,8 +593,20 @@
       "Kempton, Eliza M.-R.",
       "Savel, Arjun B."
     ],
-    "citations": 4,
+    "citations": 5,
     "citing": [
+      {
+        "authors": [
+          "Misener, William"
+        ],
+        "bibcode": "2026ApJ..1012..227M",
+        "ids": [
+          "10.3847/1538-4357/aebd87",
+          "2026apj..1012..227m"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Magnesium Silicate Condensation in Sub-Neptune Envelopes: The Fundamental Link between Chemistry, Structure, and Observables"
+      },
       {
         "authors": [
           "Adams, Danica"
@@ -797,7 +856,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 3,
+    "citations": 6,
     "citing": [
       {
         "authors": [
@@ -827,6 +886,19 @@
       },
       {
         "authors": [
+          "Srivastava, Avidaan"
+        ],
+        "bibcode": "2026arXiv260917792S",
+        "ids": [
+          "10.48550/arxiv.2609.17792",
+          "2026arxiv260917792s",
+          "2609.17792"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
+      },
+      {
+        "authors": [
           "Jontof-Hutter, Daniel"
         ],
         "bibcode": "2026arXiv260825035J",
@@ -837,6 +909,35 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
+      },
+      {
+        "authors": [
+          "Madurga-Favieres, Cristina"
+        ],
+        "bibcode": "2026MNRAS.550g1273M",
+        "ids": [
+          "10.1093/mnras/stag1273",
+          "10.48550/arxiv.2607.20643",
+          "2026arxiv260720643m",
+          "2026mnras.550g1273m",
+          "2026mnras.tmp.1201m",
+          "2607.20643"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Evidence for a giant companion orbiting Tabby's star"
+      },
+      {
+        "authors": [
+          "Hansen, Brad"
+        ],
+        "bibcode": "2026arXiv260719632H",
+        "ids": [
+          "10.48550/arxiv.2607.19632",
+          "2026arxiv260719632h",
+          "2607.19632"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Dynamically Selected Mass-Radius Relationship for Low Mass Exoplanets"
       }
     ],
     "doctype": "article",
@@ -1031,7 +1132,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 4,
+    "citations": 2,
     "citing": [
       {
         "authors": [
@@ -1045,35 +1146,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
-      },
-      {
-        "authors": [
-          "Jontof-Hutter, Daniel"
-        ],
-        "bibcode": "2026arXiv260825035J",
-        "ids": [
-          "10.48550/arxiv.2608.25035",
-          "2026arxiv260825035j",
-          "2608.25035"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
-      },
-      {
-        "authors": [
-          "Madurga-Favieres, Cristina"
-        ],
-        "bibcode": "2026MNRAS.550g1273M",
-        "ids": [
-          "10.1093/mnras/stag1273",
-          "10.48550/arxiv.2607.20643",
-          "2026arxiv260720643m",
-          "2026mnras.550g1273m",
-          "2026mnras.tmp.1201m",
-          "2607.20643"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "Evidence for a giant companion orbiting Tabby's star"
       },
       {
         "authors": [
@@ -1466,8 +1538,32 @@
       "Piette, Anjali A. A.",
       "Wogan, Nicholas F."
     ],
-    "citations": 31,
+    "citations": 33,
     "citing": [
+      {
+        "authors": [
+          "Grimm, Simon L."
+        ],
+        "bibcode": "2026ApJ..1012..240G",
+        "ids": [
+          "10.3847/1538-4357/aebc48",
+          "2026apj..1012..240g"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "A New Global Chemical Equilibrium Code: Refractory Element Signatures in Super-Earths and Sub-Neptunes"
+      },
+      {
+        "authors": [
+          "Misener, William"
+        ],
+        "bibcode": "2026ApJ..1012..227M",
+        "ids": [
+          "10.3847/1538-4357/aebd87",
+          "2026apj..1012..227m"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Magnesium Silicate Condensation in Sub-Neptune Envelopes: The Fundamental Link between Chemistry, Structure, and Observables"
+      },
       {
         "authors": [
           "Waalkes, William C."
@@ -3486,8 +3582,20 @@
       "Beltz, Hayley",
       "Steinrueck, Maria E."
     ],
-    "citations": 7,
+    "citations": 8,
     "citing": [
+      {
+        "authors": [
+          "Steinrueck, Maria E."
+        ],
+        "bibcode": "2026ApJ..1012..246S",
+        "ids": [
+          "10.3847/1538-4357/aeaed1",
+          "2026apj..1012..246s"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
+      },
       {
         "authors": [
           "Mukherjee, Sagnick"
@@ -7194,8 +7302,20 @@
       "Brahm, Rafael",
       "Crouzet, Nicolas"
     ],
-    "citations": 66,
+    "citations": 68,
     "citing": [
+      {
+        "authors": [
+          "Steinrueck, Maria E."
+        ],
+        "bibcode": "2026ApJ..1012..246S",
+        "ids": [
+          "10.3847/1538-4357/aeaed1",
+          "2026apj..1012..246s"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
+      },
       {
         "authors": [
           "Mukherjee, Sagnick"
@@ -7343,6 +7463,19 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum"
+      },
+      {
+        "authors": [
+          "Barstow, Joanna K."
+        ],
+        "bibcode": "2026LRCA...12....6B",
+        "ids": [
+          "10.1007/s41115-026-00031-9",
+          "2026lrca...12....6b",
+          "2026lrca...12....6k"
+        ],
+        "pub": "Living Reviews in Computational Astrophysics",
+        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -11607,8 +11740,20 @@
       "Pierrehumbert, Raymond T.",
       "Schwieterman, Edward W."
     ],
-    "citations": 30,
+    "citations": 31,
     "citing": [
+      {
+        "authors": [
+          "Steinrueck, Maria E."
+        ],
+        "bibcode": "2026ApJ..1012..246S",
+        "ids": [
+          "10.3847/1538-4357/aeaed1",
+          "2026apj..1012..246s"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
+      },
       {
         "authors": [
           "Tan, Xianyu"
@@ -12265,8 +12410,20 @@
       "Kempton, Eliza M.-R.",
       "Cinque, L."
     ],
-    "citations": 20,
+    "citations": 21,
     "citing": [
+      {
+        "authors": [
+          "Steinrueck, Maria E."
+        ],
+        "bibcode": "2026ApJ..1012..246S",
+        "ids": [
+          "10.3847/1538-4357/aeaed1",
+          "2026apj..1012..246s"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
+      },
       {
         "authors": [
           "Noti, Pascal A."
@@ -15642,8 +15799,20 @@
       "Welbanks, Luis",
       "McGill, Peter"
     ],
-    "citations": 189,
+    "citations": 190,
     "citing": [
+      {
+        "authors": [
+          "Grimm, Simon L."
+        ],
+        "bibcode": "2026ApJ..1012..240G",
+        "ids": [
+          "10.3847/1538-4357/aebc48",
+          "2026apj..1012..240g"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "A New Global Chemical Equilibrium Code: Refractory Element Signatures in Super-Earths and Sub-Neptunes"
+      },
       {
         "authors": [
           "Jaziri, A. Y."
@@ -16174,6 +16343,7 @@
           "10.3847/2041-8213/ae7f23",
           "10.48550/arxiv.2604.11911",
           "2026apj..1005l..77c",
+          "2026arxiv260411911c",
           "2026arxiv260411911p",
           "2604.11911"
         ],
@@ -19296,8 +19466,20 @@
       "Malsky, Isaac",
       "Taylor, Jake"
     ],
-    "citations": 88,
+    "citations": 89,
     "citing": [
+      {
+        "authors": [
+          "Misener, William"
+        ],
+        "bibcode": "2026ApJ..1012..227M",
+        "ids": [
+          "10.3847/1538-4357/aebd87",
+          "2026apj..1012..227m"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Magnesium Silicate Condensation in Sub-Neptune Envelopes: The Fundamental Link between Chemistry, Structure, and Observables"
+      },
       {
         "authors": [
           "Jaziri, A. Y."
@@ -20731,8 +20913,20 @@
       "Malsky, Isaac",
       "Savel, Arjun B."
     ],
-    "citations": 30,
+    "citations": 31,
     "citing": [
+      {
+        "authors": [
+          "Steinrueck, Maria E."
+        ],
+        "bibcode": "2026ApJ..1012..246S",
+        "ids": [
+          "10.3847/1538-4357/aeaed1",
+          "2026apj..1012..246s"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
+      },
       {
         "authors": [
           "Williams, G. Grant"
@@ -22209,8 +22403,20 @@
       "Malik, Matej",
       "Malsky, Isaac"
     ],
-    "citations": 31,
+    "citations": 32,
     "citing": [
+      {
+        "authors": [
+          "Steinrueck, Maria E."
+        ],
+        "bibcode": "2026ApJ..1012..246S",
+        "ids": [
+          "10.3847/1538-4357/aeaed1",
+          "2026apj..1012..246s"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
+      },
       {
         "authors": [
           "Sicilia, D."
@@ -23410,7 +23616,7 @@
       "Dressing, Courtney D.",
       "Ciardi, David R."
     ],
-    "citations": 17,
+    "citations": 16,
     "citing": [
       {
         "authors": [
@@ -25609,7 +25815,7 @@
       "Welbanks, Luis",
       "Savel, Arjun B."
     ],
-    "citations": 58,
+    "citations": 59,
     "citing": [
       {
         "authors": [
@@ -25626,6 +25832,19 @@
         ],
         "pub": "Nature Astronomy",
         "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST"
+      },
+      {
+        "authors": [
+          "Barstow, Joanna K."
+        ],
+        "bibcode": "2026LRCA...12....6B",
+        "ids": [
+          "10.1007/s41115-026-00031-9",
+          "2026lrca...12....6b",
+          "2026lrca...12....6k"
+        ],
+        "pub": "Living Reviews in Computational Astrophysics",
+        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -29067,8 +29286,20 @@
       "Mansfield, Megan",
       "Rauscher, Emily"
     ],
-    "citations": 69,
+    "citations": 70,
     "citing": [
+      {
+        "authors": [
+          "Steinrueck, Maria E."
+        ],
+        "bibcode": "2026ApJ..1012..246S",
+        "ids": [
+          "10.3847/1538-4357/aeaed1",
+          "2026apj..1012..246s"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
+      },
       {
         "authors": [
           "Pelletier, S."
@@ -31208,8 +31439,20 @@
       "Rauscher, Emily",
       "Showman, Adam"
     ],
-    "citations": 53,
+    "citations": 54,
     "citing": [
+      {
+        "authors": [
+          "Steinrueck, Maria E."
+        ],
+        "bibcode": "2026ApJ..1012..246S",
+        "ids": [
+          "10.3847/1538-4357/aeaed1",
+          "2026apj..1012..246s"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
+      },
       {
         "authors": [
           "Borsato, N. W."
@@ -37916,7 +38159,7 @@
       "Mayo, Andrew W.",
       "Christiansen, Jessie L."
     ],
-    "citations": 51,
+    "citations": 50,
     "citing": [
       {
         "authors": [
@@ -38767,6 +39010,18 @@
     ],
     "citations": 96,
     "citing": [
+      {
+        "authors": [
+          "Lastovka, Matthew"
+        ],
+        "bibcode": "2026AJ....172..337L",
+        "ids": [
+          "10.3847/1538-3881/aebbbc",
+          "2026aj....172..337l"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Two Validated Planets and 179 Candidates from a TESS Faint Star Transit Search in the ULTRASAT Fields"
+      },
       {
         "authors": [
           "Lang, F. Zong"
