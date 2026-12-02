@@ -25,7 +25,7 @@
     "year": "2026"
   },
   {
-    "arxiv": null,
+    "arxiv": "2509.21588",
     "authors": [
       "Steinrueck, Maria E.",
       "Savel, Arjun B.",
@@ -69,6 +69,43 @@
     "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes",
     "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1012..246S",
     "volume": "1012",
+    "year": "2026"
+  },
+  {
+    "arxiv": "2611.41912",
+    "authors": [
+      "Holmberg, M{\\r{a}}ns",
+      "Espinoza, N{\\'e}stor",
+      "Pan, Yanbo",
+      "MacDonald, Ryan J.",
+      "Steinrueck, Maria E.",
+      "Kennedy, Thomas",
+      "Samra, Dominic",
+      "Welbanks, Luis",
+      "Brahm, Rafael",
+      "Ahrer, Eva-Maria",
+      "Christie, Duncan A.",
+      "Cukier, Wolf",
+      "Gasc{\\'o}n, Carlos",
+      "Heng, Kevin",
+      "Mayne, Nathan J.",
+      "Nixon, Matthew C.",
+      "Powell, Diana",
+      "Rauscher, Emily",
+      "Rotman, Yoav",
+      "Savel, Arjun B."
+    ],
+    "citations": 0,
+    "doctype": "eprint",
+    "doi": "10.48550/arXiv.2611.41912",
+    "page": null,
+    "page_count": null,
+    "page_range": null,
+    "pub": "arXiv e-prints",
+    "pubdate": "2026-11-00",
+    "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv261141912H",
+    "volume": null,
     "year": "2026"
   },
   {
@@ -226,6 +263,25 @@
     "year": "2026"
   },
   {
+    "arxiv": "2606.23910",
+    "authors": [
+      "Beltz, Hayley",
+      "Savel, Arjun B."
+    ],
+    "citations": 0,
+    "doctype": "article",
+    "doi": "10.3847/1538-4357/ae9a87",
+    "page": "200",
+    "page_count": 16,
+    "page_range": null,
+    "pub": "The Astrophysical Journal",
+    "pubdate": "2026-09-00",
+    "title": "Effects of Superrotating Jets on Phase-resolved Transmission Spectra at High Spectral Resolution",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1008..200B",
+    "volume": "1008",
+    "year": "2026"
+  },
+  {
     "arxiv": "2609.20923",
     "authors": [
       "Fairnington, Tyler R.",
@@ -263,25 +319,6 @@
     "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum",
     "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260920923F",
     "volume": null,
-    "year": "2026"
-  },
-  {
-    "arxiv": "2606.23910",
-    "authors": [
-      "Beltz, Hayley",
-      "Savel, Arjun B."
-    ],
-    "citations": 0,
-    "doctype": "article",
-    "doi": "10.3847/1538-4357/ae9a87",
-    "page": "200",
-    "page_count": 16,
-    "page_range": null,
-    "pub": "The Astrophysical Journal",
-    "pubdate": "2026-09-00",
-    "title": "Effects of Superrotating Jets on Phase-resolved Transmission Spectra at High Spectral Resolution",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1008..200B",
-    "volume": "1008",
     "year": "2026"
   },
   {
@@ -602,7 +639,10 @@
         "bibcode": "2026ApJ..1012..227M",
         "ids": [
           "10.3847/1538-4357/aebd87",
-          "2026apj..1012..227m"
+          "10.48550/arxiv.2608.24873",
+          "2026apj..1012..227m",
+          "2026arxiv260824873m",
+          "2608.24873"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Magnesium Silicate Condensation in Sub-Neptune Envelopes: The Fundamental Link between Chemistry, Structure, and Observables"
@@ -649,19 +689,6 @@
         ],
         "pub": "The Astrophysical Journal",
         "title": "Host-Non-host Differences in Stellar Chemistry, Activity, and Birth Radius: Hints of Distinct Formation Environments for Earth-like Planets and Sub-Neptunes"
-      },
-      {
-        "authors": [
-          "Misener, William"
-        ],
-        "bibcode": "2026arXiv260824873M",
-        "ids": [
-          "10.48550/arxiv.2608.24873",
-          "2026arxiv260824873m",
-          "2608.24873"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Magnesium silicate condensation in sub-Neptune envelopes: the fundamental link between chemistry, structure, and observables"
       }
     ],
     "doctype": "article",
@@ -856,7 +883,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 6,
+    "citations": 4,
     "citing": [
       {
         "authors": [
@@ -886,19 +913,6 @@
       },
       {
         "authors": [
-          "Srivastava, Avidaan"
-        ],
-        "bibcode": "2026arXiv260917792S",
-        "ids": [
-          "10.48550/arxiv.2609.17792",
-          "2026arxiv260917792s",
-          "2609.17792"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
-      },
-      {
-        "authors": [
           "Jontof-Hutter, Daniel"
         ],
         "bibcode": "2026arXiv260825035J",
@@ -925,19 +939,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "Evidence for a giant companion orbiting Tabby's star"
-      },
-      {
-        "authors": [
-          "Hansen, Brad"
-        ],
-        "bibcode": "2026arXiv260719632H",
-        "ids": [
-          "10.48550/arxiv.2607.19632",
-          "2026arxiv260719632h",
-          "2607.19632"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Dynamically Selected Mass-Radius Relationship for Low Mass Exoplanets"
       }
     ],
     "doctype": "article",
@@ -1132,7 +1133,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 2,
+    "citations": 3,
     "citing": [
       {
         "authors": [
@@ -1146,6 +1147,19 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
+      },
+      {
+        "authors": [
+          "Jontof-Hutter, Daniel"
+        ],
+        "bibcode": "2026arXiv260825035J",
+        "ids": [
+          "10.48550/arxiv.2608.25035",
+          "2026arxiv260825035j",
+          "2608.25035"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
       },
       {
         "authors": [
@@ -1547,7 +1561,10 @@
         "bibcode": "2026ApJ..1012..240G",
         "ids": [
           "10.3847/1538-4357/aebc48",
-          "2026apj..1012..240g"
+          "10.48550/arxiv.2605.07833",
+          "2026apj..1012..240g",
+          "2026arxiv260507833g",
+          "2605.07833"
         ],
         "pub": "The Astrophysical Journal",
         "title": "A New Global Chemical Equilibrium Code: Refractory Element Signatures in Super-Earths and Sub-Neptunes"
@@ -1559,7 +1576,10 @@
         "bibcode": "2026ApJ..1012..227M",
         "ids": [
           "10.3847/1538-4357/aebd87",
-          "2026apj..1012..227m"
+          "10.48550/arxiv.2608.24873",
+          "2026apj..1012..227m",
+          "2026arxiv260824873m",
+          "2608.24873"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Magnesium Silicate Condensation in Sub-Neptune Envelopes: The Fundamental Link between Chemistry, Structure, and Observables"
@@ -1676,19 +1696,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "An Equation of State for Supercritical Silicate-Hydrogen Mixtures at Sub-Neptune Interior Conditions"
-      },
-      {
-        "authors": [
-          "Misener, William"
-        ],
-        "bibcode": "2026arXiv260824873M",
-        "ids": [
-          "10.48550/arxiv.2608.24873",
-          "2026arxiv260824873m",
-          "2608.24873"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Magnesium silicate condensation in sub-Neptune envelopes: the fundamental link between chemistry, structure, and observables"
       },
       {
         "authors": [
@@ -2881,221 +2888,6 @@
     "year": "2025"
   },
   {
-    "arxiv": "2509.21588",
-    "authors": [
-      "Steinrueck, Maria E.",
-      "Savel, Arjun B.",
-      "Christie, Duncan A.",
-      "Carone, Ludmila",
-      "Tsai, Shang-Min",
-      "Ak{\\i}n, Can",
-      "Kennedy, Thomas D.",
-      "Kiefer, Sven",
-      "Lewis, David A.",
-      "Rauscher, Emily",
-      "Samra, Dominic",
-      "Zamyatina, Maria",
-      "*Triantafillides, Anastasia",
-      "Baeyens, Robin",
-      "Gkouvelis, Leonardos",
-      "Haegele, David",
-      "Helling, Christiane",
-      "Mayne, Nathan J.",
-      "Powell, Diana",
-      "Roman, Michael T.",
-      "Beltz, Hayley",
-      "Espinoza, N{\\'e}stor",
-      "Heng, Kevin",
-      "Iro, Nicolas",
-      "Kempton, Eliza M.-R.",
-      "Kreidberg, Laura",
-      "Kirk, James",
-      "Murphy, Matthew M.",
-      "Rackham, Benjamin V.",
-      "Tan, Xianyu"
-    ],
-    "citations": 11,
-    "citing": [
-      {
-        "authors": [
-          "Kiefer, Sven"
-        ],
-        "bibcode": "2026ApJ..1010..202K",
-        "ids": [
-          "10.3847/1538-4357/aea404",
-          "10.48550/arxiv.2609.08960",
-          "2026apj..1010..202k",
-          "2026arxiv260908960k",
-          "2609.08960"
-        ],
-        "pub": "The Astrophysical Journal",
-        "title": "Interplanetary Dust Ablation Seeds Silicate Clouds in Exoplanet Atmospheres"
-      },
-      {
-        "authors": [
-          "Fromont, Emeline F."
-        ],
-        "bibcode": "2026arXiv261030243F",
-        "ids": [
-          "10.48550/arxiv.2610.30243",
-          "2026arxiv261030243f",
-          "2610.30243"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The coupled impacts of atmospheric dynamics and cloud microphysics on hot Jupiter atmospheres. I. An application to WASP-43b"
-      },
-      {
-        "authors": [
-          "Shulyak, D."
-        ],
-        "bibcode": "2026A&A...714A.149S",
-        "ids": [
-          "10.1051/0004-6361/202659817",
-          "10.48550/arxiv.2608.03406",
-          "2026a&a...714a.149s",
-          "2026arxiv260803406s",
-          "2608.03406"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "title": "Phase-curve approach to study atmospheric flows in hot Jupiters"
-      },
-      {
-        "authors": [
-          "Pan, Yanbo"
-        ],
-        "bibcode": "2026AJ....172..234P",
-        "ids": [
-          "10.3847/1538-3881/ae9cbc",
-          "10.48550/arxiv.2609.21810",
-          "2026aj....172..234p",
-          "2026arxiv260921810j",
-          "2609.21810"
-        ],
-        "pub": "The Astronomical Journal",
-        "title": "JWST MEP-A World Under Spotty Starlight: Detection of CO<SUB>2</SUB> and H<SUB>2</SUB>O in the Hot Saturn WASP-52b with JWST NIRSpec G395H"
-      },
-      {
-        "authors": [
-          "Bangera, Nidhi"
-        ],
-        "bibcode": "2026ApJ..1008..245B",
-        "ids": [
-          "10.3847/1538-4357/ae9953",
-          "10.48550/arxiv.2608.11881",
-          "2026apj..1008..245b",
-          "2026arxiv260811881b",
-          "2608.11881"
-        ],
-        "pub": "The Astrophysical Journal",
-        "title": "Chemical Tracers for 3D Atmospheric Asymmetries on WASP-69 b"
-      },
-      {
-        "authors": [
-          "Bisht, Deepak"
-        ],
-        "bibcode": "2026ApJ..1007..161B",
-        "ids": [
-          "10.3847/1538-4357/ae7c79",
-          "10.48550/arxiv.2606.16787",
-          "2026apj..1007..161b",
-          "2026arxiv260616787b",
-          "2606.16787"
-        ],
-        "pub": "The Astrophysical Journal",
-        "title": "Metal Oxide Clusters in Gas-giant Exoplanet Atmospheres"
-      },
-      {
-        "authors": [
-          "Mak, Mei Ting"
-        ],
-        "bibcode": "2026MNRAS.550g1376M",
-        "ids": [
-          "10.1093/mnras/stag1376",
-          "10.48550/arxiv.2607.14845",
-          "2026arxiv260714845m",
-          "2026mnras.550g1376m",
-          "2026mnras.tmp.1288m",
-          "2607.14845"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "Flow-driven limb asymmetry of haze distribution Part I: an analytical framework for predicting the size distribution of photochemical hazes across the two limbs of hot-Jupiters"
-      },
-      {
-        "authors": [
-          "Gkouvelis, Leonardos"
-        ],
-        "bibcode": "2026A&A...710A..62G",
-        "ids": [
-          "10.1051/0004-6361/202658963",
-          "10.48550/arxiv.2601.15152",
-          "2026a&a...710a..62g",
-          "2026arxiv260115152g",
-          "2601.15152"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "title": "A theory of transmission spectroscopy of hydrodynamic outflows from planetary atmospheres: Spectral-line saturation and limits on mass-loss constraints"
-      },
-      {
-        "authors": [
-          "Christie, D. A."
-        ],
-        "bibcode": "2026MNRAS.548ag741C",
-        "ids": [
-          "10.1093/mnras/stag741",
-          "10.48550/arxiv.2604.15850",
-          "2026arxiv260415850c",
-          "2026mnras.548ag741c",
-          "2026mnras.548g.741c",
-          "2026mnras.tmp..744c",
-          "2604.15850"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "Benchmarking two chemical networks used in general circulation models of hot Jupiters"
-      },
-      {
-        "authors": [
-          "Bl{\\\"o}cker, A."
-        ],
-        "bibcode": "2026A&A...708A..84B",
-        "ids": [
-          "10.1051/0004-6361/202558210",
-          "10.48550/arxiv.2602.18101",
-          "2026a&a...708a..84b",
-          "2026arxiv260218101b",
-          "2602.18101"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "title": "Inhomogeneous magnetic coupling in exoplanets: The stop and go of WASP-18 b's atmospheric flows"
-      },
-      {
-        "authors": [
-          "Gkouvelis, Leonardos"
-        ],
-        "bibcode": "2026ApJ...997..307G",
-        "ids": [
-          "10.3847/1538-4357/ae3246",
-          "10.48550/arxiv.2511.07656",
-          "2025arxiv251107656g",
-          "2026apj...997..307g",
-          "2511.07656"
-        ],
-        "pub": "The Astrophysical Journal",
-        "title": "A Closed-form Analytical Theory of Nonisobaric Transmission Spectroscopy for Exoplanet Atmospheres"
-      }
-    ],
-    "doctype": "eprint",
-    "doi": "10.48550/arXiv.2509.21588",
-    "page": null,
-    "page_count": null,
-    "page_range": null,
-    "pub": "arXiv e-prints",
-    "pubdate": "2025-09-00",
-    "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes",
-    "url": "https://ui.adsabs.harvard.edu/abs/2025arXiv250921588S",
-    "volume": null,
-    "year": "2025"
-  },
-  {
     "arxiv": null,
     "authors": [
       "Fromont, Emeline",
@@ -3591,7 +3383,10 @@
         "bibcode": "2026ApJ..1012..246S",
         "ids": [
           "10.3847/1538-4357/aeaed1",
-          "2026apj..1012..246s"
+          "10.48550/arxiv.2509.21588",
+          "2025arxiv250921588s",
+          "2026apj..1012..246s",
+          "2509.21588"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
@@ -3666,19 +3461,6 @@
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "Exoplanet climate characterization with transit asymmetries: A comprehensive population study from the optical to the infrared"
-      },
-      {
-        "authors": [
-          "Steinrueck, Maria E."
-        ],
-        "bibcode": "2025arXiv250921588S",
-        "ids": [
-          "10.48550/arxiv.2509.21588",
-          "2025arxiv250921588s",
-          "2509.21588"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
       },
       {
         "authors": [
@@ -7311,7 +7093,10 @@
         "bibcode": "2026ApJ..1012..246S",
         "ids": [
           "10.3847/1538-4357/aeaed1",
-          "2026apj..1012..246s"
+          "10.48550/arxiv.2509.21588",
+          "2025arxiv250921588s",
+          "2026apj..1012..246s",
+          "2509.21588"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
@@ -11740,7 +11525,7 @@
       "Pierrehumbert, Raymond T.",
       "Schwieterman, Edward W."
     ],
-    "citations": 31,
+    "citations": 30,
     "citing": [
       {
         "authors": [
@@ -11749,7 +11534,10 @@
         "bibcode": "2026ApJ..1012..246S",
         "ids": [
           "10.3847/1538-4357/aeaed1",
-          "2026apj..1012..246s"
+          "10.48550/arxiv.2509.21588",
+          "2025arxiv250921588s",
+          "2026apj..1012..246s",
+          "2509.21588"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
@@ -11978,19 +11766,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "Aerosol dynamics on hot exoplanets: the role of radiation pressure"
-      },
-      {
-        "authors": [
-          "Steinrueck, Maria E."
-        ],
-        "bibcode": "2025arXiv250921588S",
-        "ids": [
-          "10.48550/arxiv.2509.21588",
-          "2025arxiv250921588s",
-          "2509.21588"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
       },
       {
         "authors": [
@@ -12410,7 +12185,7 @@
       "Kempton, Eliza M.-R.",
       "Cinque, L."
     ],
-    "citations": 21,
+    "citations": 20,
     "citing": [
       {
         "authors": [
@@ -12419,7 +12194,10 @@
         "bibcode": "2026ApJ..1012..246S",
         "ids": [
           "10.3847/1538-4357/aeaed1",
-          "2026apj..1012..246s"
+          "10.48550/arxiv.2509.21588",
+          "2025arxiv250921588s",
+          "2026apj..1012..246s",
+          "2509.21588"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
@@ -12542,19 +12320,6 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "Strong NUV Refractory Absorption and Dissociated Water in the Hubble Transmission Spectrum of the Ultra Hot Jupiter KELT-20 b"
-      },
-      {
-        "authors": [
-          "Steinrueck, Maria E."
-        ],
-        "bibcode": "2025arXiv250921588S",
-        "ids": [
-          "10.48550/arxiv.2509.21588",
-          "2025arxiv250921588s",
-          "2509.21588"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
       },
       {
         "authors": [
@@ -15808,7 +15573,10 @@
         "bibcode": "2026ApJ..1012..240G",
         "ids": [
           "10.3847/1538-4357/aebc48",
-          "2026apj..1012..240g"
+          "10.48550/arxiv.2605.07833",
+          "2026apj..1012..240g",
+          "2026arxiv260507833g",
+          "2605.07833"
         ],
         "pub": "The Astrophysical Journal",
         "title": "A New Global Chemical Equilibrium Code: Refractory Element Signatures in Super-Earths and Sub-Neptunes"
@@ -19466,7 +19234,7 @@
       "Malsky, Isaac",
       "Taylor, Jake"
     ],
-    "citations": 89,
+    "citations": 88,
     "citing": [
       {
         "authors": [
@@ -19475,7 +19243,10 @@
         "bibcode": "2026ApJ..1012..227M",
         "ids": [
           "10.3847/1538-4357/aebd87",
-          "2026apj..1012..227m"
+          "10.48550/arxiv.2608.24873",
+          "2026apj..1012..227m",
+          "2026arxiv260824873m",
+          "2608.24873"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Magnesium Silicate Condensation in Sub-Neptune Envelopes: The Fundamental Link between Chemistry, Structure, and Observables"
@@ -19578,19 +19349,6 @@
         ],
         "pub": "The Astrophysical Journal",
         "title": "Characterizing the Bolometric-photoevaporative Transition in Young Sub-Neptunes with Radiation-hydrodynamic Simulations"
-      },
-      {
-        "authors": [
-          "Misener, William"
-        ],
-        "bibcode": "2026arXiv260824873M",
-        "ids": [
-          "10.48550/arxiv.2608.24873",
-          "2026arxiv260824873m",
-          "2608.24873"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Magnesium silicate condensation in sub-Neptune envelopes: the fundamental link between chemistry, structure, and observables"
       },
       {
         "authors": [
@@ -20913,7 +20671,7 @@
       "Malsky, Isaac",
       "Savel, Arjun B."
     ],
-    "citations": 31,
+    "citations": 30,
     "citing": [
       {
         "authors": [
@@ -20922,7 +20680,10 @@
         "bibcode": "2026ApJ..1012..246S",
         "ids": [
           "10.3847/1538-4357/aeaed1",
-          "2026apj..1012..246s"
+          "10.48550/arxiv.2509.21588",
+          "2025arxiv250921588s",
+          "2026apj..1012..246s",
+          "2509.21588"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
@@ -21057,19 +20818,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "The Roasting Marshmallows Program with IGRINS on Gemini South III: Seeing deeper into the metal depleted atmosphere of a gas-giant on the cusp of the hot to ultra-hot Jupiter transition"
-      },
-      {
-        "authors": [
-          "Steinrueck, Maria E."
-        ],
-        "bibcode": "2025arXiv250921588S",
-        "ids": [
-          "10.48550/arxiv.2509.21588",
-          "2025arxiv250921588s",
-          "2509.21588"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
       },
       {
         "authors": [
@@ -22403,7 +22151,7 @@
       "Malik, Matej",
       "Malsky, Isaac"
     ],
-    "citations": 32,
+    "citations": 31,
     "citing": [
       {
         "authors": [
@@ -22412,7 +22160,10 @@
         "bibcode": "2026ApJ..1012..246S",
         "ids": [
           "10.3847/1538-4357/aeaed1",
-          "2026apj..1012..246s"
+          "10.48550/arxiv.2509.21588",
+          "2025arxiv250921588s",
+          "2026apj..1012..246s",
+          "2509.21588"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
@@ -22580,19 +22331,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "The Roasting Marshmallows Program with IGRINS on Gemini South III: Seeing deeper into the metal depleted atmosphere of a gas-giant on the cusp of the hot to ultra-hot Jupiter transition"
-      },
-      {
-        "authors": [
-          "Steinrueck, Maria E."
-        ],
-        "bibcode": "2025arXiv250921588S",
-        "ids": [
-          "10.48550/arxiv.2509.21588",
-          "2025arxiv250921588s",
-          "2509.21588"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
       },
       {
         "authors": [
@@ -23616,7 +23354,7 @@
       "Dressing, Courtney D.",
       "Ciardi, David R."
     ],
-    "citations": 16,
+    "citations": 17,
     "citing": [
       {
         "authors": [
@@ -23697,6 +23435,18 @@
           "2026sci...392..271w",
           "2026sci...392l2348w",
           "2602.11271"
+        ],
+        "pub": "Science",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
+      },
+      {
+        "authors": [
+          "Wilson, Thomas G."
+        ],
+        "bibcode": "2026Sci...392l2348W",
+        "ids": [
+          "10.1126/science.adl2348",
+          "2026sci...392l2348w"
         ],
         "pub": "Science",
         "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
@@ -25815,7 +25565,7 @@
       "Welbanks, Luis",
       "Savel, Arjun B."
     ],
-    "citations": 59,
+    "citations": 58,
     "citing": [
       {
         "authors": [
@@ -25832,19 +25582,6 @@
         ],
         "pub": "Nature Astronomy",
         "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST"
-      },
-      {
-        "authors": [
-          "Barstow, Joanna K."
-        ],
-        "bibcode": "2026LRCA...12....6B",
-        "ids": [
-          "10.1007/s41115-026-00031-9",
-          "2026lrca...12....6b",
-          "2026lrca...12....6k"
-        ],
-        "pub": "Living Reviews in Computational Astrophysics",
-        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -28560,6 +28297,21 @@
     "citing": [
       {
         "authors": [
+          "Hadjigeorghiou, Andreas"
+        ],
+        "bibcode": "2026RASTI...5ag080H",
+        "ids": [
+          "10.1093/rasti/rzag080",
+          "10.48550/arxiv.2509.17645",
+          "2025arxiv250917645h",
+          "2026rasti...5ag080h",
+          "2509.17645"
+        ],
+        "pub": "RAS Techniques and Instruments",
+        "title": "RAVEN: RAnking and Validation of ExoplaNets"
+      },
+      {
+        "authors": [
           "Lamontagne, Pierrot"
         ],
         "bibcode": "2026arXiv261132356L",
@@ -28845,19 +28597,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Induced-Flare Candidates from the TESS Mission"
-      },
-      {
-        "authors": [
-          "Hadjigeorghiou, Andreas"
-        ],
-        "bibcode": "2025arXiv250917645H",
-        "ids": [
-          "10.48550/arxiv.2509.17645",
-          "2025arxiv250917645h",
-          "2509.17645"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "RAVEN: RAnking and Validation of ExoplaNets"
       },
       {
         "authors": [
@@ -29286,7 +29025,7 @@
       "Mansfield, Megan",
       "Rauscher, Emily"
     ],
-    "citations": 70,
+    "citations": 69,
     "citing": [
       {
         "authors": [
@@ -29295,7 +29034,10 @@
         "bibcode": "2026ApJ..1012..246S",
         "ids": [
           "10.3847/1538-4357/aeaed1",
-          "2026apj..1012..246s"
+          "10.48550/arxiv.2509.21588",
+          "2025arxiv250921588s",
+          "2026apj..1012..246s",
+          "2509.21588"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
@@ -29553,19 +29295,6 @@
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "The GAPS Programme at TNG: LXIX. The dayside of WASP-76 b revealed by GIANO-B, HARPS-N, and ESPRESSO: Evidence of 3D atmospheric effects"
-      },
-      {
-        "authors": [
-          "Steinrueck, Maria E."
-        ],
-        "bibcode": "2025arXiv250921588S",
-        "ids": [
-          "10.48550/arxiv.2509.21588",
-          "2025arxiv250921588s",
-          "2509.21588"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
       },
       {
         "authors": [
@@ -31439,7 +31168,7 @@
       "Rauscher, Emily",
       "Showman, Adam"
     ],
-    "citations": 54,
+    "citations": 53,
     "citing": [
       {
         "authors": [
@@ -31448,7 +31177,10 @@
         "bibcode": "2026ApJ..1012..246S",
         "ids": [
           "10.3847/1538-4357/aeaed1",
-          "2026apj..1012..246s"
+          "10.48550/arxiv.2509.21588",
+          "2025arxiv250921588s",
+          "2026apj..1012..246s",
+          "2509.21588"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
@@ -31538,19 +31270,6 @@
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "The GAPS Programme at TNG: LXIX. The dayside of WASP-76 b revealed by GIANO-B, HARPS-N, and ESPRESSO: Evidence of 3D atmospheric effects"
-      },
-      {
-        "authors": [
-          "Steinrueck, Maria E."
-        ],
-        "bibcode": "2025arXiv250921588S",
-        "ids": [
-          "10.48550/arxiv.2509.21588",
-          "2025arxiv250921588s",
-          "2509.21588"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
       },
       {
         "authors": [
@@ -36315,6 +36034,820 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "TESS-Gaia Light Curve: A PSF-based TESS FFI Light-curve Product"
+      },
+      {
+        "authors": [
+          "Grant, David"
+        ],
+        "bibcode": "2023MNRAS.519.5114G",
+        "ids": [
+          "10.1093/mnras/stac3632",
+          "10.48550/arxiv.2212.07294",
+          "2022arxiv221207294g",
+          "2022mnras.tmp.3383g",
+          "2023mnras.519.5114g",
+          "2212.07294"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Transmission strings: a technique for spatially mapping exoplanet atmospheres around their terminators"
+      },
+      {
+        "authors": [
+          "Ho, Cynthia S. K."
+        ],
+        "bibcode": "2023MNRAS.519.4056H",
+        "ids": [
+          "10.1093/mnras/stac3802",
+          "10.48550/arxiv.2301.04062",
+          "2023arxiv230104062h",
+          "2023mnras.519.4056h",
+          "2023mnras.tmp...26h",
+          "2301.04062"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "A deep radius valley revealed by Kepler short cadence observations"
+      },
+      {
+        "authors": [
+          "Greklek-McKeon, Michael"
+        ],
+        "bibcode": "2023AJ....165...48G",
+        "ids": [
+          "10.3847/1538-3881/ac8553",
+          "10.48550/arxiv.2208.00022",
+          "2022arxiv220800022g",
+          "2023aj....165...48g",
+          "2208.00022"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Constraining the Densities of the Three Kepler-289 Planets with Transit Timing Variations"
+      },
+      {
+        "authors": [
+          "Lam, K. W. F."
+        ],
+        "bibcode": "2023MNRAS.519.1437L",
+        "ids": [
+          "10.1093/mnras/stac3639",
+          "10.48550/arxiv.2212.04307",
+          "2022arxiv221204307l",
+          "2022mnras.tmp.3393l",
+          "2023mnras.519.1437l",
+          "2212.04307"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Discovery of TOI-1260d and the characterization of the multiplanet system"
+      },
+      {
+        "authors": [
+          "Zieba, Sebastian"
+        ],
+        "bibcode": "2022JOSS....7.4838Z",
+        "ids": [
+          "10.21105/joss.04838",
+          "10.48550/arxiv.2212.11421",
+          "2022arxiv221211421z",
+          "2022joss....7.4838z",
+          "2212.11421"
+        ],
+        "pub": "The Journal of Open Source Software",
+        "title": "PACMAN: A pipeline to reduce and analyze Hubble Wide Field Camera 3 IR Grism data"
+      },
+      {
+        "authors": [
+          "Gully-Santiago, Michael"
+        ],
+        "bibcode": "2022ApJ...941..200G",
+        "ids": [
+          "10.3847/1538-4357/aca0a2",
+          "10.48550/arxiv.2210.01827",
+          "2022apj...941..200g",
+          "2022arxiv221001827g",
+          "2210.01827"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "An Interpretable Machine-learning Framework for Modeling High-resolution Spectroscopic Data"
+      },
+      {
+        "authors": [
+          "Cacciapuoti, Luca"
+        ],
+        "bibcode": "2022A&A...668A..85C",
+        "ids": [
+          "10.1051/0004-6361/202243565",
+          "10.48550/arxiv.2209.09597",
+          "2022a&a...668a..85c",
+          "2022arxiv220909597c",
+          "2209.09597"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "TESS discovery of a super-Earth and two sub-Neptunes orbiting the bright, nearby, Sun-like star HD 22946"
+      },
+      {
+        "authors": [
+          "Bowman, Dominic M."
+        ],
+        "bibcode": "2022A&A...668A.134B",
+        "ids": [
+          "10.1051/0004-6361/202243545",
+          "10.48550/arxiv.2211.08347",
+          "2022a&a...668a.134b",
+          "2022arxiv221108347b",
+          "2211.08347"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Photometric detection of internal gravity waves in upper main-sequence stars. III. Comparison of amplitude spectrum fitting and Gaussian process regression using CELERITE2"
+      },
+      {
+        "authors": [
+          "del Ser, D."
+        ],
+        "bibcode": "2023MNRAS.518..669D",
+        "ids": [
+          "10.1093/mnras/stac3087",
+          "10.48550/arxiv.2210.10805",
+          "2022arxiv221010805d",
+          "2022mnras.tmp.2899d",
+          "2023mnras.518..669d",
+          "2210.10805"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "TFAW survey II: six newly validated planets and 13 planet candidates from K2"
+      },
+      {
+        "authors": [
+          "Pejcha, Ond{\\v{r}}ej"
+        ],
+        "bibcode": "2022A&A...667A..53P",
+        "ids": [
+          "10.1051/0004-6361/202244335",
+          "10.48550/arxiv.2206.12456",
+          "2022a&a...667a..53p",
+          "2022arxiv220612456p",
+          "2206.12456"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "The complex dynamical past and future of double eclipsing binary CzeV343: Misaligned orbits and period resonance"
+      },
+      {
+        "authors": [
+          "Mazeh, Tsevi"
+        ],
+        "bibcode": "2022MNRAS.517.4005M",
+        "ids": [
+          "10.1093/mnras/stac2853",
+          "10.48550/arxiv.2206.11270",
+          "2022arxiv220611270m",
+          "2022mnras.517.4005m",
+          "2022mnras.tmp.2657m",
+          "2206.11270"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Probable dormant neutron star in a short-period binary system"
+      },
+      {
+        "authors": [
+          "Vissapragada, Shreyas"
+        ],
+        "bibcode": "2022AJ....164..234V",
+        "ids": [
+          "10.3847/1538-3881/ac92f2",
+          "10.48550/arxiv.2204.11865",
+          "2022aj....164..234v",
+          "2022arxiv220411865v",
+          "2204.11865"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "The Upper Edge of the Neptune Desert Is Stable Against Photoevaporation"
+      },
+      {
+        "authors": [
+          "Brande, Jonathan"
+        ],
+        "bibcode": "2022AJ....164..197B",
+        "ids": [
+          "10.3847/1538-3881/ac8b7e",
+          "10.48550/arxiv.2201.04197",
+          "2022aj....164..197b",
+          "2022arxiv220104197b",
+          "2201.04197"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "A Mirage or an Oasis? Water Vapor in the Atmosphere of the Warm Neptune TOI-674 b"
+      },
+      {
+        "authors": [
+          "Hou Yip, Kai"
+        ],
+        "bibcode": "2022EPSC...16...31H",
+        "ids": [
+          "10.48550/arxiv.2205.07037",
+          "10.5194/epsc2022-31",
+          "2022arxiv220507037h",
+          "2022epsc...16...31h",
+          "2205.07037"
+        ],
+        "pub": "European Planetary Science Congress",
+        "title": "An Alternative Approach to Sampling: Retrieving Exoplanetary Spectra with Variational Inference and Normalising Flow"
+      },
+      {
+        "authors": [
+          "Hadden, Sam"
+        ],
+        "bibcode": "2022AJ....164..179H",
+        "ids": [
+          "10.3847/1538-3881/ac8d01",
+          "10.48550/arxiv.2205.10385",
+          "2022aj....164..179h",
+          "2022arxiv220510385h",
+          "2205.10385"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "celmech: A Python Package for Celestial Mechanics"
+      },
+      {
+        "authors": [
+          "Crossfield, Ian J. M."
+        ],
+        "bibcode": "2022ApJ...937L..17C",
+        "ids": [
+          "10.3847/2041-8213/ac886b",
+          "10.48550/arxiv.2208.09479",
+          "2022apj...937l..17c",
+          "2022arxiv220809479c",
+          "2208.09479"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "GJ 1252b: A Hot Terrestrial Super-Earth with No Atmosphere"
+      },
+      {
+        "authors": [
+          "Garcia, L. J."
+        ],
+        "bibcode": "2022A&A...665A..19G",
+        "ids": [
+          "10.1051/0004-6361/202142603",
+          "10.48550/arxiv.2203.13698",
+          "2022a&a...665a..19g",
+          "2022arxiv220313698g",
+          "2203.13698"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "HST/WFC3 transmission spectroscopy of the cold rocky planet TRAPPIST-1h"
+      },
+      {
+        "authors": [
+          "Bonney, Paul"
+        ],
+        "bibcode": "2022PSJ.....3..202B",
+        "ids": [
+          "10.3847/psj/ac8669",
+          "10.48550/arxiv.2203.00222",
+          "2022arxiv220300222b",
+          "2022psj.....3..202b",
+          "2203.00222"
+        ],
+        "pub": "The Planetary Science Journal",
+        "title": "On the Hydrosphere Stability of TESS Targets: Applications to 700 d, 256 b, and 203 b"
+      },
+      {
+        "authors": [
+          "Yoshida, Stephanie"
+        ],
+        "bibcode": "2022AJ....164..119Y",
+        "ids": [
+          "10.3847/1538-3881/ac83b1",
+          "10.48550/arxiv.2206.13556",
+          "2022aj....164..119y",
+          "2022arxiv220613556y",
+          "2206.13556"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Constraining the Planet Occurrence Rate around Halo Stars of Potentially Extragalactic Origin"
+      },
+      {
+        "authors": [
+          "Newton, Elisabeth R."
+        ],
+        "bibcode": "2022AJ....164..115N",
+        "ids": [
+          "10.3847/1538-3881/ac8154",
+          "10.48550/arxiv.2206.06254",
+          "2022aj....164..115n",
+          "2022arxiv220606254n",
+          "2206.06254"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "TESS Hunt for Young and Maturing Exoplanets (THYME). VII. Membership, Rotation, and Lithium in the Young Cluster Group-X and a New Young Exoplanet"
+      },
+      {
+        "authors": [
+          "Beleznay, Maya"
+        ],
+        "bibcode": "2022MNRAS.516...75B",
+        "ids": [
+          "10.1093/mnras/stac2179",
+          "10.48550/arxiv.2207.12522",
+          "2022arxiv220712522b",
+          "2022mnras.516...75b",
+          "2022mnras.tmp.2078b",
+          "2207.12522"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Exploring the dependence of hot Jupiter occurrence rates on stellar mass with TESS"
+      },
+      {
+        "authors": [
+          "Astropy Collaboration"
+        ],
+        "bibcode": "2022ApJ...935..167A",
+        "ids": [
+          "10.3847/1538-4357/ac7c74",
+          "10.48550/arxiv.2206.14220",
+          "2022apj...935..167a",
+          "2022arxiv220614220t",
+          "2206.14220"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package"
+      },
+      {
+        "authors": [
+          "Gordon, Tyler A."
+        ],
+        "bibcode": "2022AJ....164..111G",
+        "ids": [
+          "10.3847/1538-3881/ac82b1",
+          "10.48550/arxiv.2207.06024",
+          "2022aj....164..111g",
+          "2022arxiv220706024g",
+          "2207.06024"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Analytic Light Curve for Mutual Transits of Two Bodies Across a Limb-darkened Star"
+      },
+      {
+        "authors": [
+          "Osborn, H. P."
+        ],
+        "bibcode": "2022A&A...664A.156O",
+        "ids": [
+          "10.1051/0004-6361/202243065",
+          "10.48550/arxiv.2203.03194",
+          "2022a&a...664a.156o",
+          "2022arxiv220303194o",
+          "2203.03194"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Uncovering the true periods of the young sub-Neptunes orbiting TOI-2076"
+      },
+      {
+        "authors": [
+          "Giacalone, Steven"
+        ],
+        "bibcode": "2022ApJ...935L..10G",
+        "ids": [
+          "10.3847/2041-8213/ac80f4",
+          "10.48550/arxiv.2208.06396",
+          "2022apj...935l..10g",
+          "2022arxiv220806396g",
+          "2208.06396"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "HD 56414 b: A Warm Neptune Transiting an A-type Star"
+      },
+      {
+        "authors": [
+          "MacDougall, Mason G."
+        ],
+        "bibcode": "2022AJ....164...97M",
+        "ids": [
+          "10.3847/1538-3881/ac7ce1",
+          "10.48550/arxiv.2206.14327",
+          "2022aj....164...97m",
+          "2022arxiv220614327m",
+          "2206.14327"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "The TESS-Keck Survey. XIII. An Eccentric Hot Neptune with a Similar-mass Outer Companion around TOI-1272"
+      },
+      {
+        "authors": [
+          "Gilbert, Gregory J."
+        ],
+        "bibcode": "2022AJ....164...92G",
+        "ids": [
+          "10.3847/1538-3881/ac7f2f",
+          "10.48550/arxiv.2206.03432",
+          "2022aj....164...92g",
+          "2022arxiv220603432g",
+          "2206.03432"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Implicit Biases in Transit Models Using Stellar Pseudo Density"
+      },
+      {
+        "authors": [
+          "Kanodia, Shubham"
+        ],
+        "bibcode": "2022AJ....164...81K",
+        "ids": [
+          "10.3847/1538-3881/ac7c20",
+          "10.48550/arxiv.2203.07178",
+          "2022aj....164...81k",
+          "2022arxiv220307178k",
+          "2203.07178"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "TOI-3757 b: A Low-density Gas Giant Orbiting a Solar-metallicity M Dwarf"
+      },
+      {
+        "authors": [
+          "MacGregor, Meredith A."
+        ],
+        "bibcode": "2022ApJ...933L...1M",
+        "ids": [
+          "10.3847/2041-8213/ac7729",
+          "10.48550/arxiv.2206.05856",
+          "2022apj...933l...1m",
+          "2022arxiv220605856m",
+          "2206.05856"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "ALMA Images the Eccentric HD 53143 Debris Disk"
+      },
+      {
+        "authors": [
+          "Wittrock, Justin M."
+        ],
+        "bibcode": "2022AJ....164...27W",
+        "ids": [
+          "10.3847/1538-3881/ac68e5",
+          "10.48550/arxiv.2202.05813",
+          "2022aj....164...27w",
+          "2022arxiv220205813w",
+          "2202.05813"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Transit Timing Variations for AU Microscopii b and c"
+      },
+      {
+        "authors": [
+          "Beard, Corey"
+        ],
+        "bibcode": "2022AJ....163..286B",
+        "ids": [
+          "10.3847/1538-3881/ac69ec",
+          "10.48550/arxiv.2204.09063",
+          "2022aj....163..286b",
+          "2022arxiv220409063b",
+          "2204.09063"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "TOI-1696 and TOI-2136: Constraining the Masses of Two Mini-Neptunes with the Habitable-Zone Planet Finder"
+      },
+      {
+        "authors": [
+          "Johnson, Marshall C."
+        ],
+        "bibcode": "2022AJ....163..247J",
+        "ids": [
+          "10.3847/1538-3881/ac6271",
+          "10.48550/arxiv.2110.10707",
+          "2021arxiv211010707j",
+          "2022aj....163..247j",
+          "2110.10707"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "An Aligned Orbit for the Young Planet V1298 Tau b"
+      },
+      {
+        "authors": [
+          "Morris, Brett M."
+        ],
+        "bibcode": "2022A&A...660A.123M",
+        "ids": [
+          "10.1051/0004-6361/202142135",
+          "10.48550/arxiv.2110.11837",
+          "2021arxiv211011837m",
+          "2022a&a...660a.123m",
+          "2110.11837"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Physically-motivated basis functions for temperature maps of exoplanets"
+      },
+      {
+        "authors": [
+          "Hurt, Spencer A."
+        ],
+        "bibcode": "2022AJ....163..218H",
+        "ids": [
+          "10.3847/1538-3881/ac5c47",
+          "10.48550/arxiv.2107.09087",
+          "2021arxiv210709087h",
+          "2022aj....163..218h",
+          "2107.09087"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Confirmation of the Long-period Planet Orbiting Gliese 411 and the Detection of a New Planet Candidate"
+      },
+      {
+        "authors": [
+          "Boyle, Andrew"
+        ],
+        "bibcode": "2022RNAAS...6...71B",
+        "ids": [
+          "10.3847/2515-5172/ac64fe",
+          "2022rnaas...6...71b"
+        ],
+        "pub": "Research Notes of the American Astronomical Society",
+        "title": "An Updated Ephemeris for K2-138 d"
+      },
+      {
+        "authors": [
+          "Wong, Ian"
+        ],
+        "bibcode": "2022AJ....163..175W",
+        "ids": [
+          "10.3847/1538-3881/ac5680",
+          "10.48550/arxiv.2201.08370",
+          "2022aj....163..175w",
+          "2022arxiv220108370w",
+          "2201.08370"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "TESS Revisits WASP-12: Updated Orbital Decay Rate and Constraints on Atmospheric Variability"
+      },
+      {
+        "authors": [
+          "Gilbert, Emily A."
+        ],
+        "bibcode": "2022AJ....163..147G",
+        "ids": [
+          "10.3847/1538-3881/ac23ca",
+          "10.48550/arxiv.2109.03924",
+          "2021arxiv210903924g",
+          "2022aj....163..147g",
+          "2109.03924"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Flares, Rotation, and Planets of the AU Mic System from TESS Observations"
+      },
+      {
+        "authors": [
+          "Eisner, N. L."
+        ],
+        "bibcode": "2022MNRAS.511.4710E",
+        "ids": [
+          "10.1093/mnras/stab3619",
+          "10.48550/arxiv.2202.06964",
+          "2022arxiv220206964e",
+          "2022mnras.511.4710e",
+          "2202.06964"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Planet Hunters TESS IV: a massive, compact hierarchical triple star system TIC 470710327"
+      },
+      {
+        "authors": [
+          "Chachan, Yayaati"
+        ],
+        "bibcode": "2022ApJ...926...62C",
+        "ids": [
+          "10.3847/1538-4357/ac3ed6",
+          "10.48550/arxiv.2112.00747",
+          "2021arxiv211200747c",
+          "2022apj...926...62c",
+          "2112.00747"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Kepler-167e as a Probe of the Formation Histories of Cold Giants with Inner Super-Earths"
+      },
+      {
+        "authors": [
+          "Dong, Jiayin"
+        ],
+        "bibcode": "2022ApJ...926L...7D",
+        "ids": [
+          "10.3847/2041-8213/ac4da0",
+          "10.48550/arxiv.2201.12836",
+          "2022apj...926l...7d",
+          "2022arxiv220112836d",
+          "2201.12836"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "NEID Rossiter-McLaughlin Measurement of TOI-1268b: A Young Warm Saturn Aligned with Its Cool Host Star"
+      },
+      {
+        "authors": [
+          "Feinstein, Adina D."
+        ],
+        "bibcode": "2022ApJ...925L...2F",
+        "ids": [
+          "10.3847/2041-8213/ac4745",
+          "10.48550/arxiv.2111.08660",
+          "2021arxiv211108660f",
+          "2022apj...925l...2f",
+          "2111.08660"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "V1298 Tau with TESS: Updated Ephemerides, Radii, and Period Constraints from a Second Transit of V1298 Tau e"
+      },
+      {
+        "authors": [
+          "Dholakia, Shashank"
+        ],
+        "bibcode": "2022ApJ...925..185D",
+        "ids": [
+          "10.3847/1538-4357/ac33aa",
+          "10.48550/arxiv.2109.03250",
+          "2021arxiv210903250d",
+          "2022apj...925..185d",
+          "2109.03250"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Efficient and Precise Transit Light Curves for Rapidly Rotating, Oblate Stars"
+      },
+      {
+        "authors": [
+          "Bouma, L. G."
+        ],
+        "bibcode": "2022AJ....163..121B",
+        "ids": [
+          "10.3847/1538-3881/ac4966",
+          "10.48550/arxiv.2112.14776",
+          "2021arxiv211214776b",
+          "2022aj....163..121b",
+          "2112.14776"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "A 38 Million Year Old Neptune-sized Planet in the Kepler Field"
+      },
+      {
+        "authors": [
+          "Gilbert, Gregory J."
+        ],
+        "bibcode": "2022AJ....163..111G",
+        "ids": [
+          "10.3847/1538-3881/ac45f4",
+          "10.48550/arxiv.2201.08350",
+          "2022aj....163..111g",
+          "2022arxiv220108350g",
+          "2201.08350"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Accurate Modeling of Grazing Transits Using Umbrella Sampling"
+      },
+      {
+        "authors": [
+          "Kawahara, Hajime"
+        ],
+        "bibcode": "2022ApJS..258...31K",
+        "ids": [
+          "10.3847/1538-4365/ac3b4d",
+          "10.48550/arxiv.2105.14782",
+          "2021arxiv210514782k",
+          "2022apjs..258...31k",
+          "2105.14782"
+        ],
+        "pub": "The Astrophysical Journal Supplement Series",
+        "title": "Autodifferentiable Spectrum Model for High-dispersion Characterization of Exoplanets and Brown Dwarfs"
+      },
+      {
+        "authors": [
+          "Huber, Daniel"
+        ],
+        "bibcode": "2022AJ....163...79H",
+        "ids": [
+          "10.3847/1538-3881/ac3000",
+          "10.48550/arxiv.2108.09109",
+          "2021arxiv210809109h",
+          "2022aj....163...79h",
+          "2108.09109"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "A 20 Second Cadence View of Solar-type Stars and Their Planets with TESS: Asteroseismology of Solar Analogs and a Recharacterization of {\\ensuremath{\\pi}} Men c"
+      },
+      {
+        "authors": [
+          "Schanche, N."
+        ],
+        "bibcode": "2022A&A...657A..45S",
+        "ids": [
+          "10.1051/0004-6361/202142280",
+          "10.48550/arxiv.2111.01749",
+          "2021arxiv211101749s",
+          "2022a&a...657a..45s",
+          "2111.01749"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "TOI-2257 b: A highly eccentric long-period sub-Neptune transiting a nearby M dwarf"
+      },
+      {
+        "authors": [
+          "MacDougall, Mason G."
+        ],
+        "bibcode": "2021AJ....162..265M",
+        "ids": [
+          "10.3847/1538-3881/ac295e",
+          "10.48550/arxiv.2110.05628",
+          "2021aj....162..265m",
+          "2021arxiv211005628m",
+          "2110.05628"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "The TESS-Keck Survey. VI. Two Eccentric Sub-Neptunes Orbiting HIP-97166"
+      },
+      {
+        "authors": [
+          "Barrag{\\'a}n, Oscar"
+        ],
+        "bibcode": "2022MNRAS.509..866B",
+        "ids": [
+          "10.1093/mnras/stab2889",
+          "10.48550/arxiv.2109.14086",
+          "2021arxiv210914086b",
+          "2021mnras.tmp.2625b",
+          "2022mnras.509..866b",
+          "2109.14086"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "PYANETI - II. A multidimensional Gaussian process approach to analysing spectroscopic time-series"
+      },
+      {
+        "authors": [
+          "Polanski, Alex S."
+        ],
+        "bibcode": "2021AJ....162..238P",
+        "ids": [
+          "10.3847/1538-3881/ac1590",
+          "10.48550/arxiv.2107.08092",
+          "2021aj....162..238p",
+          "2021arxiv210708092p",
+          "2107.08092"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Wolf 503 b: Characterization of a Sub-Neptune Orbiting a Metal-poor K Dwarf"
+      },
+      {
+        "authors": [
+          "Hey, Daniel R."
+        ],
+        "bibcode": "2021AJ....162..204H",
+        "ids": [
+          "10.3847/1538-3881/ac1b9b",
+          "10.48550/arxiv.2108.03785",
+          "2021aj....162..204h",
+          "2021arxiv210803785h",
+          "2108.03785"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "A Search for Transits among the Delta Scuti Variables in Kepler"
+      },
+      {
+        "authors": [
+          "Dong, Jiayin"
+        ],
+        "bibcode": "2021ApJ...920L..16D",
+        "ids": [
+          "10.3847/2041-8213/ac2600",
+          "10.48550/arxiv.2109.03771",
+          "2021apj...920l..16d",
+          "2021arxiv210903771d",
+          "2109.03771"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "TOI-3362b: A Proto Hot Jupiter Undergoing High-eccentricity Tidal Migration"
+      },
+      {
+        "authors": [
+          "Brandt, Timothy D."
+        ],
+        "bibcode": "2021AJ....162..186B",
+        "ids": [
+          "10.3847/1538-3881/ac042e",
+          "10.48550/arxiv.2105.11671",
+          "2021aj....162..186b",
+          "2021arxiv210511671b",
+          "2105.11671"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "orvara: An Efficient Code to Fit Orbits Using Radial Velocity, Absolute, and/or Relative Astrometry"
+      },
+      {
+        "authors": [
+          "Kanodia, Shubham"
+        ],
+        "bibcode": "2021AJ....162..135K",
+        "ids": [
+          "10.3847/1538-3881/ac1940",
+          "10.48550/arxiv.2107.13670",
+          "2021aj....162..135k",
+          "2021arxiv210713670k",
+          "2107.13670"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "TOI-532b: The Habitable-zone Planet Finder confirms a Large Super Neptune in the Neptune Desert orbiting a metal-rich M-dwarf host"
       }
     ],
     "doctype": "article",
@@ -36508,19 +37041,6 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "The Discovery of K2-232c: Divergent Formation Histories for Hot and Warm Jupiters Based on Outer Companion Eccentricity"
-      },
-      {
-        "authors": [
-          "Venner, Alexander"
-        ],
-        "bibcode": "2026arXiv261008065V",
-        "ids": [
-          "10.48550/arxiv.2610.08065",
-          "2026arxiv261008065v",
-          "2610.08065"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "HD 715 b, a Warm Jupiter Orbiting a Massive Subgiant Discovered from a Single TESS Transit"
       },
       {
         "authors": [
@@ -37345,7 +37865,7 @@
       "Mayo, Andrew W.",
       "Christiansen, Jessie L."
     ],
-    "citations": 50,
+    "citations": 51,
     "citing": [
       {
         "authors": [
@@ -37467,6 +37987,18 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
+      },
+      {
+        "authors": [
+          "Wilson, Thomas G."
+        ],
+        "bibcode": "2026Sci...392l2348W",
+        "ids": [
+          "10.1126/science.adl2348",
+          "2026sci...392l2348w"
+        ],
+        "pub": "Science",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
@@ -38194,7 +38726,7 @@
       "Vanderburg, A.",
       "Weiss, L. M."
     ],
-    "citations": 96,
+    "citations": 97,
     "citing": [
       {
         "authors": [
@@ -38203,7 +38735,10 @@
         "bibcode": "2026AJ....172..337L",
         "ids": [
           "10.3847/1538-3881/aebbbc",
-          "2026aj....172..337l"
+          "10.48550/arxiv.2610.28518",
+          "2026aj....172..337l",
+          "2026arxiv261028518l",
+          "2610.28518"
         ],
         "pub": "The Astronomical Journal",
         "title": "Two Validated Planets and 179 Candidates from a TESS Faint Star Transit Search in the ULTRASAT Fields"
@@ -38330,6 +38865,18 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
+      },
+      {
+        "authors": [
+          "Wilson, Thomas G."
+        ],
+        "bibcode": "2026Sci...392l2348W",
+        "ids": [
+          "10.1126/science.adl2348",
+          "2026sci...392l2348w"
+        ],
+        "pub": "Science",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
