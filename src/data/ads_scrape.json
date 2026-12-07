@@ -1051,7 +1051,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 3,
+    "citations": 6,
     "citing": [
       {
         "authors": [
@@ -1081,6 +1081,19 @@
       },
       {
         "authors": [
+          "Srivastava, Avidaan"
+        ],
+        "bibcode": "2026arXiv260917792S",
+        "ids": [
+          "10.48550/arxiv.2609.17792",
+          "2026arxiv260917792s",
+          "2609.17792"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
+      },
+      {
+        "authors": [
           "Jontof-Hutter, Daniel"
         ],
         "bibcode": "2026arXiv260825035J",
@@ -1091,6 +1104,35 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
+      },
+      {
+        "authors": [
+          "Madurga-Favieres, Cristina"
+        ],
+        "bibcode": "2026MNRAS.550g1273M",
+        "ids": [
+          "10.1093/mnras/stag1273",
+          "10.48550/arxiv.2607.20643",
+          "2026arxiv260720643m",
+          "2026mnras.550g1273m",
+          "2026mnras.tmp.1201m",
+          "2607.20643"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Evidence for a giant companion orbiting Tabby's star"
+      },
+      {
+        "authors": [
+          "Hansen, Brad"
+        ],
+        "bibcode": "2026arXiv260719632H",
+        "ids": [
+          "10.48550/arxiv.2607.19632",
+          "2026arxiv260719632h",
+          "2607.19632"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Dynamically Selected Mass-Radius Relationship for Low Mass Exoplanets"
       }
     ],
     "doctype": "article",
@@ -1285,7 +1327,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 4,
+    "citations": 2,
     "citing": [
       {
         "authors": [
@@ -1299,35 +1341,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
-      },
-      {
-        "authors": [
-          "Jontof-Hutter, Daniel"
-        ],
-        "bibcode": "2026arXiv260825035J",
-        "ids": [
-          "10.48550/arxiv.2608.25035",
-          "2026arxiv260825035j",
-          "2608.25035"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
-      },
-      {
-        "authors": [
-          "Madurga-Favieres, Cristina"
-        ],
-        "bibcode": "2026MNRAS.550g1273M",
-        "ids": [
-          "10.1093/mnras/stag1273",
-          "10.48550/arxiv.2607.20643",
-          "2026arxiv260720643m",
-          "2026mnras.550g1273m",
-          "2026mnras.tmp.1201m",
-          "2607.20643"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "Evidence for a giant companion orbiting Tabby's star"
       },
       {
         "authors": [
@@ -1720,8 +1733,33 @@
       "Piette, Anjali A. A.",
       "Wogan, Nicholas F."
     ],
-    "citations": 32,
+    "citations": 35,
     "citing": [
+      {
+        "authors": [
+          "Morf, Luca"
+        ],
+        "bibcode": "2026A&A...715A.460M",
+        "ids": [
+          "10.1051/0004-6361/202661674",
+          "2026a&a...715a.460m"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Composition gradients in sub-Neptunes: K2-18 b and TOI-270 d as case studies"
+      },
+      {
+        "authors": [
+          "Kisv{\\'a}rdai, Imre"
+        ],
+        "bibcode": "2026arXiv261141475K",
+        "ids": [
+          "10.48550/arxiv.2611.41475",
+          "2026arxiv261141475k",
+          "2611.41475"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Origins of the water-rich atmosphere of the sub-Neptune GJ 9827 d"
+      },
       {
         "authors": [
           "Grimm, Simon L."
@@ -1998,6 +2036,19 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "KRONOS I: The 1--2.8 {\\ensuremath{\\mu}}m JWST Transmission Spectrum of the 23 Myr V1298 Tau c"
+      },
+      {
+        "authors": [
+          "Welbanks, Luis"
+        ],
+        "bibcode": "2026arXiv260700268W",
+        "ids": [
+          "10.48550/arxiv.2607.00268",
+          "2026arxiv260700268w",
+          "2607.00268"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Nautilus Space Observatory: Unveiling the Diversity and Origin of Sub-Neptunes with the Nautilus Space Observatory"
       },
       {
         "authors": [
@@ -3308,8 +3359,20 @@
       "Fortney, Jonathan J.",
       "de Azevedo Silva, Tom{\\'a}s"
     ],
-    "citations": 6,
+    "citations": 7,
     "citing": [
+      {
+        "authors": [
+          "S{\\'a}nchez-L{\\'o}pez, A."
+        ],
+        "bibcode": "2026A&A...716A..27S",
+        "ids": [
+          "10.1051/0004-6361/202661066",
+          "2026a&a...716a..27s"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations"
+      },
       {
         "authors": [
           "Choi, Yeon-Ho"
@@ -4952,8 +5015,20 @@
       "Ba\u0219t{\\\"u}rk, {\\\"O}zg{\\\"u}r",
       "Mourad, Ghachoui"
     ],
-    "citations": 8,
+    "citations": 9,
     "citing": [
+      {
+        "authors": [
+          "Egger, J. A."
+        ],
+        "bibcode": "2026A&A...715A.350E",
+        "ids": [
+          "10.1051/0004-6361/202661640",
+          "2026a&a...715a.350e"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Searching for hot water world candidates with CHEOPS: II. A low-density super-Earth orbiting the K dwarf TOI-2211"
+      },
       {
         "authors": [
           "Piccinini, Giulia"
@@ -5389,8 +5464,20 @@
       "Meyer, Michael",
       "Monnier, John"
     ],
-    "citations": 47,
+    "citations": 48,
     "citing": [
+      {
+        "authors": [
+          "S{\\'a}nchez-L{\\'o}pez, A."
+        ],
+        "bibcode": "2026A&A...716A..27S",
+        "ids": [
+          "10.1051/0004-6361/202661066",
+          "2026a&a...716a..27s"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations"
+      },
       {
         "authors": [
           "Choi, Yeon-Ho"
@@ -7252,8 +7339,20 @@
       "Brahm, Rafael",
       "Crouzet, Nicolas"
     ],
-    "citations": 67,
+    "citations": 69,
     "citing": [
+      {
+        "authors": [
+          "S{\\'a}nchez-L{\\'o}pez, A."
+        ],
+        "bibcode": "2026A&A...716A..27S",
+        "ids": [
+          "10.1051/0004-6361/202661066",
+          "2026a&a...716a..27s"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations"
+      },
       {
         "authors": [
           "Steinrueck, Maria E."
@@ -7416,6 +7515,19 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum"
+      },
+      {
+        "authors": [
+          "Barstow, Joanna K."
+        ],
+        "bibcode": "2026LRCA...12....6B",
+        "ids": [
+          "10.1007/s41115-026-00031-9",
+          "2026lrca...12....6b",
+          "2026lrca...12....6k"
+        ],
+        "pub": "Living Reviews in Computational Astrophysics",
+        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -8294,8 +8406,20 @@
       "Line, Michael",
       "Nixon, Matt"
     ],
-    "citations": 81,
+    "citations": 82,
     "citing": [
+      {
+        "authors": [
+          "S{\\'a}nchez-L{\\'o}pez, A."
+        ],
+        "bibcode": "2026A&A...716A..27S",
+        "ids": [
+          "10.1051/0004-6361/202661066",
+          "2026a&a...716a..27s"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations"
+      },
       {
         "authors": [
           "Adams, Danica"
@@ -10222,8 +10346,20 @@
       "Barrado, David",
       "Morales-Calder{\\'o}n, Mar{\\'\\i}a"
     ],
-    "citations": 82,
+    "citations": 83,
     "citing": [
+      {
+        "authors": [
+          "Rogers, James G."
+        ],
+        "bibcode": "2026ApJ..1012L..40R",
+        "ids": [
+          "10.3847/2041-8213/aebf6f",
+          "2026apj..1012l..40r"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "Testing the Prevalence of Hydrogen-Silicate Miscibility in Young Sub-Neptunes"
+      },
       {
         "authors": [
           "Lamontagne, Pierrot"
@@ -15719,7 +15855,7 @@
       "Welbanks, Luis",
       "McGill, Peter"
     ],
-    "citations": 190,
+    "citations": 191,
     "citing": [
       {
         "authors": [
@@ -16266,7 +16402,6 @@
           "10.3847/2041-8213/ae7f23",
           "10.48550/arxiv.2604.11911",
           "2026apj..1005l..77c",
-          "2026arxiv260411911c",
           "2026arxiv260411911p",
           "2604.11911"
         ],
@@ -17034,6 +17169,19 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "Aerosol dynamics on hot exoplanets: the role of radiation pressure"
+      },
+      {
+        "authors": [
+          "Madhusudhan, Nikku"
+        ],
+        "bibcode": "2025arXiv250919247M",
+        "ids": [
+          "10.48550/arxiv.2509.19247",
+          "2025arxiv250919247m",
+          "2509.19247"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Exploring the Sub-Neptune Frontier with JWST"
       },
       {
         "authors": [
@@ -20826,8 +20974,20 @@
       "Malsky, Isaac",
       "Savel, Arjun B."
     ],
-    "citations": 30,
+    "citations": 31,
     "citing": [
+      {
+        "authors": [
+          "S{\\'a}nchez-L{\\'o}pez, A."
+        ],
+        "bibcode": "2026A&A...716A..27S",
+        "ids": [
+          "10.1051/0004-6361/202661066",
+          "2026a&a...716a..27s"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations"
+      },
       {
         "authors": [
           "Steinrueck, Maria E."
@@ -22306,8 +22466,20 @@
       "Malik, Matej",
       "Malsky, Isaac"
     ],
-    "citations": 31,
+    "citations": 32,
     "citing": [
+      {
+        "authors": [
+          "S{\\'a}nchez-L{\\'o}pez, A."
+        ],
+        "bibcode": "2026A&A...716A..27S",
+        "ids": [
+          "10.1051/0004-6361/202661066",
+          "2026a&a...716a..27s"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations"
+      },
       {
         "authors": [
           "Steinrueck, Maria E."
@@ -23509,7 +23681,7 @@
       "Dressing, Courtney D.",
       "Ciardi, David R."
     ],
-    "citations": 17,
+    "citations": 16,
     "citing": [
       {
         "authors": [
@@ -23590,18 +23762,6 @@
           "2026sci...392..271w",
           "2026sci...392l2348w",
           "2602.11271"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
-      },
-      {
-        "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
         ],
         "pub": "Science",
         "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
@@ -24042,7 +24202,7 @@
       "Arora, Mireya",
       "Savel, Arjun"
     ],
-    "citations": 48,
+    "citations": 49,
     "citing": [
       {
         "authors": [
@@ -24133,6 +24293,19 @@
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "The breaking of cold traps and onset of titanium in ultra-hot Jupiter atmospheres: WASP-189b in context"
+      },
+      {
+        "authors": [
+          "Sikora, James T."
+        ],
+        "bibcode": "2026arXiv260500154S",
+        "ids": [
+          "10.48550/arxiv.2605.00154",
+          "2026arxiv260500154s",
+          "2605.00154"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Confirmation of Fe I on MASCARA-5 b's Dayside Observed With EXPRES"
       },
       {
         "authors": [
@@ -25176,8 +25349,20 @@
       "Jenkins, Jon M.",
       "Latham, David W."
     ],
-    "citations": 35,
+    "citations": 36,
     "citing": [
+      {
+        "authors": [
+          "N{\\'u}{\\~n}ez, Alejandro"
+        ],
+        "bibcode": "2026ApJ..1012..270N",
+        "ids": [
+          "10.3847/1538-4357/aeb6b3",
+          "2026apj..1012..270n"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Anchoring the Chromospheric Activity-Rotation Relation: A Study of the Pleiades and Group X"
+      },
       {
         "authors": [
           "Gagn{\\'e}, Jonathan"
@@ -25720,8 +25905,20 @@
       "Welbanks, Luis",
       "Savel, Arjun B."
     ],
-    "citations": 58,
+    "citations": 60,
     "citing": [
+      {
+        "authors": [
+          "S{\\'a}nchez-L{\\'o}pez, A."
+        ],
+        "bibcode": "2026A&A...716A..27S",
+        "ids": [
+          "10.1051/0004-6361/202661066",
+          "2026a&a...716a..27s"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations"
+      },
       {
         "authors": [
           "Gapp, Cyril"
@@ -25737,6 +25934,19 @@
         ],
         "pub": "Nature Astronomy",
         "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST"
+      },
+      {
+        "authors": [
+          "Barstow, Joanna K."
+        ],
+        "bibcode": "2026LRCA...12....6B",
+        "ids": [
+          "10.1007/s41115-026-00031-9",
+          "2026lrca...12....6b",
+          "2026lrca...12....6k"
+        ],
+        "pub": "Living Reviews in Computational Astrophysics",
+        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -26688,7 +26898,7 @@
       "Zhang, Hui",
       "Ziegler, Carl"
     ],
-    "citations": 34,
+    "citations": 35,
     "citing": [
       {
         "authors": [
@@ -26835,6 +27045,19 @@
           "2026pasa...43...76e"
         ],
         "pub": "Publications of the Astronomical Society of Australia",
+        "title": "HD 38973 b -- a cold Saturn orbiting a Sun-like star"
+      },
+      {
+        "authors": [
+          "Errico, Adriana"
+        ],
+        "bibcode": "2026arXiv260521306E",
+        "ids": [
+          "10.48550/arxiv.2605.21306",
+          "2026arxiv260521306e",
+          "2605.21306"
+        ],
+        "pub": "arXiv e-prints",
         "title": "HD 38973 b -- a cold Saturn orbiting a Sun-like star"
       },
       {
@@ -28448,8 +28671,20 @@
       "Ziegler, Carl",
       "Zou, Yujie"
     ],
-    "citations": 48,
+    "citations": 49,
     "citing": [
+      {
+        "authors": [
+          "Sastre, Mariana"
+        ],
+        "bibcode": "2026ApJ..1012..269S",
+        "ids": [
+          "10.3847/1538-4357/aeb6d9",
+          "2026apj..1012..269s"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Thermal Evolution of Lava Planets Across System Ages: Predictions for Hell of a Survey"
+      },
       {
         "authors": [
           "Hadjigeorghiou, Andreas"
@@ -29180,8 +29415,20 @@
       "Mansfield, Megan",
       "Rauscher, Emily"
     ],
-    "citations": 69,
+    "citations": 70,
     "citing": [
+      {
+        "authors": [
+          "S{\\'a}nchez-L{\\'o}pez, A."
+        ],
+        "bibcode": "2026A&A...716A..27S",
+        "ids": [
+          "10.1051/0004-6361/202661066",
+          "2026a&a...716a..27s"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Resolving inhomogeneous hot and ultra-hot Jupiter atmospheres with ANDES: Insights from simulated ELT observations"
+      },
       {
         "authors": [
           "Steinrueck, Maria E."
@@ -33245,8 +33492,33 @@
       "Price-Whelan, Adrian",
       "Savel, Arjun"
     ],
-    "citations": 254,
+    "citations": 256,
     "citing": [
+      {
+        "authors": [
+          "Egger, J. A."
+        ],
+        "bibcode": "2026A&A...715A.350E",
+        "ids": [
+          "10.1051/0004-6361/202661640",
+          "2026a&a...715a.350e"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Searching for hot water world candidates with CHEOPS: II. A low-density super-Earth orbiting the K dwarf TOI-2211"
+      },
+      {
+        "authors": [
+          "Pass, Emily K."
+        ],
+        "bibcode": "2026arXiv261136765P",
+        "ids": [
+          "10.48550/arxiv.2611.36765",
+          "2026arxiv261136765p",
+          "2611.36765"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Calibrating a Near-IR Metallicity Relation for Mid-to-Late M Dwarfs"
+      },
       {
         "authors": [
           "Do {\\'O}, Clarissa R."
@@ -38023,7 +38295,7 @@
       "Mayo, Andrew W.",
       "Christiansen, Jessie L."
     ],
-    "citations": 51,
+    "citations": 50,
     "citing": [
       {
         "authors": [
@@ -38145,18 +38417,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
-      },
-      {
-        "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
@@ -38884,7 +39144,7 @@
       "Vanderburg, A.",
       "Weiss, L. M."
     ],
-    "citations": 97,
+    "citations": 96,
     "citing": [
       {
         "authors": [
@@ -39023,18 +39283,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
-      },
-      {
-        "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
