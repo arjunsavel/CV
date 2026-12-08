@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796622662.29279 "main.tex" "main.pdf" "main" 1796622662.9359 0
+["pdflatex"] 1796722291.80213 "main.tex" "main.pdf" "main" 1796722292.45842 0
   "/opt/texlive/texdir/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc" 1136849721 2971 def0b6c1f0b107b3b936def894055589 ""
   "/opt/texlive/texdir/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1136849721 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "/opt/texlive/texdir/texmf-dist/fonts/enc/dvips/fontawesome/fontawesometwo.enc" 1463430686 2679 32dd8ae231bf4a0752b98f62dc097183 ""
@@ -172,16 +172,16 @@
   "/opt/texlive/texdir/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1790873945 5609345 1b2b3adc34073d267b8a5f51210ec97d ""
   "/opt/texlive/texdir/texmf-var/web2c/pdftex/pdflatex.fmt" 1790873998 3668356 0ddcaf1aa60edaf799737828f6537715 ""
   "/opt/texlive/texdir/texmf.cnf" 1790873936 555 bd60ff59e4d560b42d96b004436f91d3 ""
-  "main.aux" 1796622662.83842 3260 0c0c632e13e34742777e120f5eb3af39 "pdflatex"
-  "main.out" 1796622662.83942 3812 c237749ba23150c17b0ba20dd67516ec "pdflatex"
-  "main.tex" 1796622652.03831 30666 aae2cdf763735f836ff1b272fe9f5412 ""
-  "orcidlink.sty" 1796622652.03931 2264 b9f7c318cb80559e5b69ccdb2316379f ""
-  "src/supp_tex/cvstyle.tex" 1796622652.04731 2926 3ecfbca07bf74d08398c2d7ea84a954d ""
-  "src/supp_tex/honors.tex" 1796622652.04785 2791 4a845e4f32ca593af76e27b75f7bf366 ""
-  "src/supp_tex/pubs_ref.tex" 1796622652.04785 22958 d9feed3fd00ea25b601f1ed1bb1be4eb ""
-  "src/supp_tex/pubs_ref_first_or_second_author.tex" 1796622652.04785 3682 188bbbaa5ad63c9f616f49da637a54e6 ""
-  "src/supp_tex/pubs_summary.tex" 1796622652.04785 55 3f47c5aac4bb79adb3ebee13a9555ecb ""
-  "src/supp_tex/pubs_unref.tex" 1796622652.04785 420 2857d608fd7314a99f2ccece8f6a93df ""
+  "main.aux" 1796722292.35968 3260 0c0c632e13e34742777e120f5eb3af39 "pdflatex"
+  "main.out" 1796722292.35968 3812 c237749ba23150c17b0ba20dd67516ec "pdflatex"
+  "main.tex" 1796722281.52058 30666 aae2cdf763735f836ff1b272fe9f5412 ""
+  "orcidlink.sty" 1796722281.52058 2264 b9f7c318cb80559e5b69ccdb2316379f ""
+  "src/supp_tex/cvstyle.tex" 1796722281.52858 2926 3ecfbca07bf74d08398c2d7ea84a954d ""
+  "src/supp_tex/honors.tex" 1796722281.52958 2791 4a845e4f32ca593af76e27b75f7bf366 ""
+  "src/supp_tex/pubs_ref.tex" 1796722281.52958 22958 b2fe3e807acefdd754e3d875c934df10 ""
+  "src/supp_tex/pubs_ref_first_or_second_author.tex" 1796722281.52958 3682 141ddb5b7e04b091eabe438c4b2230dd ""
+  "src/supp_tex/pubs_summary.tex" 1796722281.52958 55 5f4435e9a731adc0f66b703c19df32da ""
+  "src/supp_tex/pubs_unref.tex" 1796722281.52958 420 2857d608fd7314a99f2ccece8f6a93df ""
   (generated)
   "main.aux"
   "main.log"
