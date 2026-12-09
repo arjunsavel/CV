@@ -798,8 +798,21 @@
       "Kempton, Eliza M.-R.",
       "Savel, Arjun B."
     ],
-    "citations": 4,
+    "citations": 5,
     "citing": [
+      {
+        "authors": [
+          "Kisv{\\'a}rdai, Imre"
+        ],
+        "bibcode": "2026arXiv261141475K",
+        "ids": [
+          "10.48550/arxiv.2611.41475",
+          "2026arxiv261141475k",
+          "2611.41475"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Origins of the water-rich atmosphere of the sub-Neptune GJ 9827 d"
+      },
       {
         "authors": [
           "Misener, William"
@@ -1051,7 +1064,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 6,
+    "citations": 4,
     "citing": [
       {
         "authors": [
@@ -1081,19 +1094,6 @@
       },
       {
         "authors": [
-          "Srivastava, Avidaan"
-        ],
-        "bibcode": "2026arXiv260917792S",
-        "ids": [
-          "10.48550/arxiv.2609.17792",
-          "2026arxiv260917792s",
-          "2609.17792"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
-      },
-      {
-        "authors": [
           "Jontof-Hutter, Daniel"
         ],
         "bibcode": "2026arXiv260825035J",
@@ -1120,19 +1120,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "Evidence for a giant companion orbiting Tabby's star"
-      },
-      {
-        "authors": [
-          "Hansen, Brad"
-        ],
-        "bibcode": "2026arXiv260719632H",
-        "ids": [
-          "10.48550/arxiv.2607.19632",
-          "2026arxiv260719632h",
-          "2607.19632"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Dynamically Selected Mass-Radius Relationship for Low Mass Exoplanets"
       }
     ],
     "doctype": "article",
@@ -1327,7 +1314,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 2,
+    "citations": 3,
     "citing": [
       {
         "authors": [
@@ -1341,6 +1328,19 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
+      },
+      {
+        "authors": [
+          "Jontof-Hutter, Daniel"
+        ],
+        "bibcode": "2026arXiv260825035J",
+        "ids": [
+          "10.48550/arxiv.2608.25035",
+          "2026arxiv260825035j",
+          "2608.25035"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
       },
       {
         "authors": [
@@ -2736,7 +2736,7 @@
       "Venkat, Shashank",
       "Prasad, Shilpi"
     ],
-    "citations": 1,
+    "citations": 2,
     "doctype": "software",
     "doi": "10.5281/zenodo.17330175",
     "page": null,
@@ -3243,7 +3243,7 @@
       "Kumar, Atul",
       "Kharkar, Atharwa"
     ],
-    "citations": 2,
+    "citations": 3,
     "doctype": "software",
     "doi": "10.5281/zenodo.16888341",
     "page": null,
@@ -5024,7 +5024,10 @@
         "bibcode": "2026A&A...715A.350E",
         "ids": [
           "10.1051/0004-6361/202661640",
-          "2026a&a...715a.350e"
+          "10.48550/arxiv.2610.08922",
+          "2026a&a...715a.350e",
+          "2026arxiv261008922e",
+          "2610.08922"
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "Searching for hot water world candidates with CHEOPS: II. A low-density super-Earth orbiting the K dwarf TOI-2211"
@@ -5041,19 +5044,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Validation of Ariel candidates orbiting K-M stars"
-      },
-      {
-        "authors": [
-          "Egger, J. A."
-        ],
-        "bibcode": "2026arXiv261008922E",
-        "ids": [
-          "10.48550/arxiv.2610.08922",
-          "2026arxiv261008922e",
-          "2610.08922"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Searching for hot water world candidates with CHEOPS: II. A low-density super-Earth orbiting the K dwarf TOI-2211"
       },
       {
         "authors": [
@@ -12443,28 +12433,6 @@
     "year": "2024"
   },
   {
-    "arxiv": null,
-    "authors": [
-      "Cruz, Kelle",
-      "Rodriguez, David",
-      "Cooper, William J.",
-      "Alejandro Merchan, Sherelyn",
-      "Savel, Arjun"
-    ],
-    "citations": 0,
-    "doctype": "abstract",
-    "doi": null,
-    "page": "202.19",
-    "page_count": null,
-    "page_range": null,
-    "pub": "American Astronomical Society Meeting Abstracts #243",
-    "pubdate": "2024-02-00",
-    "title": "The SIMPLE Archive: A collaboratively-curated database and website of low mass stars, brown dwarfs, and exoplanets",
-    "url": "https://ui.adsabs.harvard.edu/abs/2024AAS...24320219C",
-    "volume": "243",
-    "year": "2024"
-  },
-  {
     "arxiv": "2311.01506",
     "authors": [
       "Malsky, Isaac",
@@ -13251,7 +13219,7 @@
       "Venot, Olivia",
       "Wheatley, Peter J."
     ],
-    "citations": 172,
+    "citations": 173,
     "citing": [
       {
         "authors": [
@@ -13635,6 +13603,19 @@
         ],
         "pub": "The Astrophysical Journal",
         "title": "Detection of CO, H<SUB>2</SUB>O, and OH in WASP-18 b with JWST/NIRISS Using Direct-extracted Spectra and Cross Correlation"
+      },
+      {
+        "authors": [
+          "Kahle, K. Angelique"
+        ],
+        "bibcode": "2026arXiv260621855K",
+        "ids": [
+          "10.48550/arxiv.2606.21855",
+          "2026arxiv260621855k",
+          "2606.21855"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "The panchromatic JWST dayside spectrum of WASP-121 b reveals a refractory-rich formation"
       },
       {
         "authors": [
@@ -15859,6 +15840,21 @@
     "citing": [
       {
         "authors": [
+          "Pesciotta, Cara"
+        ],
+        "bibcode": "2026PSJ.....7..268P",
+        "ids": [
+          "10.3847/psj/aebf8b",
+          "10.48550/arxiv.2611.14666",
+          "2026arxiv261114666p",
+          "2026psj.....7..268p",
+          "2611.14666"
+        ],
+        "pub": "The Planetary Science Journal",
+        "title": "Hydrolyzed Hazes on Water-rich Exoplanets: Composition and Prebiotic Chemistry"
+      },
+      {
+        "authors": [
           "Grimm, Simon L."
         ],
         "bibcode": "2026ApJ..1012..240G",
@@ -15955,19 +15951,6 @@
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "Water-rich sub-Neptunes and rocky super-Earths around different stars: Radii shaped by volatile partitioning, formation, and evolution"
-      },
-      {
-        "authors": [
-          "Pesciotta, Cara"
-        ],
-        "bibcode": "2026arXiv261114666P",
-        "ids": [
-          "10.48550/arxiv.2611.14666",
-          "2026arxiv261114666p",
-          "2611.14666"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Hydrolyzed Hazes on Water-rich Exoplanets: Composition and Prebiotic Chemistry"
       },
       {
         "authors": [
@@ -33178,33 +33161,6 @@
   {
     "arxiv": null,
     "authors": [
-      "Murakami, Yukei S.",
-      "Jennings, Connor",
-      "Hoffman, Andrew M.",
-      "Sunseri, James",
-      "Baer-Way, Raphael",
-      "Stahl, Benjamin E.",
-      "Savel, Arjun B.",
-      "Altunin, Ivan",
-      "Girish, Nachiket",
-      "Filippenko, Alexei V."
-    ],
-    "citations": 0,
-    "doctype": "software",
-    "doi": null,
-    "page": "ascl:2108.019",
-    "page_count": null,
-    "page_range": null,
-    "pub": "Astrophysics Source Code Library",
-    "pubdate": "2021-08-00",
-    "title": "PIPS: Period detection and Identification Pipeline Suite",
-    "url": "https://ui.adsabs.harvard.edu/abs/2021ascl.soft08019M",
-    "volume": null,
-    "year": "2021"
-  },
-  {
-    "arxiv": null,
-    "authors": [
       "Kerzendorf, Wolfgang",
       "Sim, Stuart",
       "Vogl, Christian",
@@ -33385,94 +33341,6 @@
     "year": "2021"
   },
   {
-    "arxiv": null,
-    "authors": [
-      "Kerzendorf, Wolfgang",
-      "Sim, Stuart",
-      "Vogl, Christian",
-      "Williamson, Marc",
-      "P{\\'a}ssaro, Ezequiel",
-      "Fl{\\\"o}rs, Andreas",
-      "Camacho, Yssa",
-      "Jan{\\v{c}}auskas, Vytautas",
-      "Harpole, Alice",
-      "N{\\\"o}bauer, Ulrich",
-      "Lietzau, Stefan",
-      "Mishin, Mikhail",
-      "Tsamis, Fotis",
-      "Boyle, Aoife",
-      "Shingles, Luke",
-      "Gupta, Vaibhav",
-      "Desai, Karan",
-      "Klauser, Michael",
-      "Beaujean, Frederik",
-      "Suban-Loewen, Adam",
-      "Heringer, Epson",
-      "Barna, Barnab{\\'a}s",
-      "Nayak U, Ashwin",
-      "Gautam, Gaurav",
-      "Kumar, Atul",
-      "Kharkar, Atharwa",
-      "Yap, Kevin",
-      "Dasgupta, Debajyoti",
-      "Volodin, Dmitry",
-      "Sandler, Morgan",
-      "k, chaitanya",
-      "Patra, Nilesh",
-      "Singh Rathore, Parikshit",
-      "Patel, Pratik",
-      "Sharma, Sampark",
-      "Gupta, Suyash",
-      "Wahi, Ujjwal",
-      "Aggarwal, Yash",
-      "Sarafina, Nance",
-      "Kowalski, Nathan",
-      "Sofiatti, Caroline",
-      "Selsing, Jonatan",
-      "Talegaonkar, Chinmay",
-      "Yu, Jenny",
-      "Brar, Antreev",
-      "Singh, Sourav",
-      "Jain, Rinkle",
-      "Floers, Andreas",
-      "Reichenbach, John",
-      "Mishra, Sashank",
-      "Rajagopalan, Srinath",
-      "Magee, Mark",
-      "Livneh, Ran",
-      "Arya, Atharva",
-      "Alam, Arib",
-      "Sondhi, Dhruv",
-      "Eguren, Jordi",
-      "Bentil, Laud",
-      "Savel, Arjun",
-      "Bylund, Tomas",
-      "Eweis, Youssef",
-      "Reinecke, Martin",
-      "O'Brien, Jack",
-      "Gillanders, James",
-      "Varanasi, Kaushik",
-      "Patel, Maryam",
-      "Barbosa, Talytha",
-      "Smith, Isaac",
-      "Singhal, Jaladh",
-      "Cawley, Kevin",
-      "Fullard, Andrew"
-    ],
-    "citations": 2,
-    "doctype": "software",
-    "doi": "10.5281/zenodo.4995779",
-    "page": null,
-    "page_count": null,
-    "page_range": null,
-    "pub": "Zenodo",
-    "pubdate": "2021-06-20",
-    "title": "tardis-sn/tardis: TARDIS v3.0.dev4010",
-    "url": "https://ui.adsabs.harvard.edu/abs/2021zndo...4995779K",
-    "volume": null,
-    "year": "2021"
-  },
-  {
     "arxiv": "2105.01994",
     "authors": [
       "Foreman-Mackey, Daniel",
@@ -33501,7 +33369,10 @@
         "bibcode": "2026A&A...715A.350E",
         "ids": [
           "10.1051/0004-6361/202661640",
-          "2026a&a...715a.350e"
+          "10.48550/arxiv.2610.08922",
+          "2026a&a...715a.350e",
+          "2026arxiv261008922e",
+          "2610.08922"
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "Searching for hot water world candidates with CHEOPS: II. A low-density super-Earth orbiting the K dwarf TOI-2211"
@@ -33695,19 +33566,6 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "Rescuing Kepler's False Positives: A Possible Habitable Zone Exoplanet in the Triple-star System KOI-1623"
-      },
-      {
-        "authors": [
-          "Egger, J. A."
-        ],
-        "bibcode": "2026arXiv261008922E",
-        "ids": [
-          "10.48550/arxiv.2610.08922",
-          "2026arxiv261008922e",
-          "2610.08922"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Searching for hot water world candidates with CHEOPS: II. A low-density super-Earth orbiting the K dwarf TOI-2211"
       },
       {
         "authors": [
