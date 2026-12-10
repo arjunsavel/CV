@@ -1064,7 +1064,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 4,
+    "citations": 3,
     "citing": [
       {
         "authors": [
@@ -1104,22 +1104,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
-      },
-      {
-        "authors": [
-          "Madurga-Favieres, Cristina"
-        ],
-        "bibcode": "2026MNRAS.550g1273M",
-        "ids": [
-          "10.1093/mnras/stag1273",
-          "10.48550/arxiv.2607.20643",
-          "2026arxiv260720643m",
-          "2026mnras.550g1273m",
-          "2026mnras.tmp.1201m",
-          "2607.20643"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "Evidence for a giant companion orbiting Tabby's star"
       }
     ],
     "doctype": "article",
@@ -1314,7 +1298,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 3,
+    "citations": 4,
     "citing": [
       {
         "authors": [
@@ -1341,6 +1325,22 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
+      },
+      {
+        "authors": [
+          "Madurga-Favieres, Cristina"
+        ],
+        "bibcode": "2026MNRAS.550g1273M",
+        "ids": [
+          "10.1093/mnras/stag1273",
+          "10.48550/arxiv.2607.20643",
+          "2026arxiv260720643m",
+          "2026mnras.550g1273m",
+          "2026mnras.tmp.1201m",
+          "2607.20643"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Evidence for a giant companion orbiting Tabby's star"
       },
       {
         "authors": [
@@ -1733,7 +1733,7 @@
       "Piette, Anjali A. A.",
       "Wogan, Nicholas F."
     ],
-    "citations": 35,
+    "citations": 34,
     "citing": [
       {
         "authors": [
@@ -1742,7 +1742,10 @@
         "bibcode": "2026A&A...715A.460M",
         "ids": [
           "10.1051/0004-6361/202661674",
-          "2026a&a...715a.460m"
+          "10.48550/arxiv.2609.04318",
+          "2026a&a...715a.460m",
+          "2026arxiv260904318m",
+          "2609.04318"
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "Composition gradients in sub-Neptunes: K2-18 b and TOI-270 d as case studies"
@@ -1860,19 +1863,6 @@
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "A Homogeneous Survey of JWST-MIRI Transmission Spectra of 10 Exoplanets"
-      },
-      {
-        "authors": [
-          "Morf, Luca"
-        ],
-        "bibcode": "2026arXiv260904318M",
-        "ids": [
-          "10.48550/arxiv.2609.04318",
-          "2026arxiv260904318m",
-          "2609.04318"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Composition gradients in sub-Neptunes: K2-18 b and TOI-270 d as case studies"
       },
       {
         "authors": [
@@ -5015,7 +5005,7 @@
       "Ba\u0219t{\\\"u}rk, {\\\"O}zg{\\\"u}r",
       "Mourad, Ghachoui"
     ],
-    "citations": 9,
+    "citations": 8,
     "citing": [
       {
         "authors": [
@@ -7329,7 +7319,7 @@
       "Brahm, Rafael",
       "Crouzet, Nicolas"
     ],
-    "citations": 69,
+    "citations": 68,
     "citing": [
       {
         "authors": [
@@ -7505,19 +7495,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum"
-      },
-      {
-        "authors": [
-          "Barstow, Joanna K."
-        ],
-        "bibcode": "2026LRCA...12....6B",
-        "ids": [
-          "10.1007/s41115-026-00031-9",
-          "2026lrca...12....6b",
-          "2026lrca...12....6k"
-        ],
-        "pub": "Living Reviews in Computational Astrophysics",
-        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -8396,7 +8373,7 @@
       "Line, Michael",
       "Nixon, Matt"
     ],
-    "citations": 82,
+    "citations": 83,
     "citing": [
       {
         "authors": [
@@ -8529,6 +8506,19 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "JWST MEP-A World Under Spotty Starlight: Detection of CO<SUB>2</SUB> and H<SUB>2</SUB>O in the Hot Saturn WASP-52b with JWST NIRSpec G395H"
+      },
+      {
+        "authors": [
+          "Barstow, Joanna K."
+        ],
+        "bibcode": "2026arXiv260935676B",
+        "ids": [
+          "10.48550/arxiv.2609.35676",
+          "2026arxiv260935676b",
+          "2609.35676"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "K-dwarf starspot hunters: how to directly characterize spot and faculae properties with UV-IR panchromatic transit spectra"
       },
       {
         "authors": [
@@ -10336,7 +10326,7 @@
       "Barrado, David",
       "Morales-Calder{\\'o}n, Mar{\\'\\i}a"
     ],
-    "citations": 83,
+    "citations": 82,
     "citing": [
       {
         "authors": [
@@ -10345,7 +10335,10 @@
         "bibcode": "2026ApJ..1012L..40R",
         "ids": [
           "10.3847/2041-8213/aebf6f",
-          "2026apj..1012l..40r"
+          "10.48550/arxiv.2606.30644",
+          "2026apj..1012l..40r",
+          "2026arxiv260630644r",
+          "2606.30644"
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "Testing the Prevalence of Hydrogen-Silicate Miscibility in Young Sub-Neptunes"
@@ -10713,19 +10706,6 @@
         ],
         "pub": "The Astrophysical Journal",
         "title": "A Revised Mass and Period for the Habitable Zone super-Earth GJ 3378 b: A Planet Straddling the Cosmic Shoreline"
-      },
-      {
-        "authors": [
-          "Rogers, James G."
-        ],
-        "bibcode": "2026arXiv260630644R",
-        "ids": [
-          "10.48550/arxiv.2606.30644",
-          "2026arxiv260630644r",
-          "2606.30644"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Testing the prevalence of hydrogen-silicate miscibility in young sub-Neptunes"
       },
       {
         "authors": [
@@ -12430,6 +12410,28 @@
     "title": "VizieR Online Data Catalog: BD+29 2654 equivalent Widths and line abundances (Dai+, 2023)",
     "url": "https://ui.adsabs.harvard.edu/abs/2024yCat..51660049D",
     "volume": "516",
+    "year": "2024"
+  },
+  {
+    "arxiv": null,
+    "authors": [
+      "Cruz, Kelle",
+      "Rodriguez, David",
+      "Cooper, William J.",
+      "Alejandro Merchan, Sherelyn",
+      "Savel, Arjun"
+    ],
+    "citations": 0,
+    "doctype": "abstract",
+    "doi": null,
+    "page": "202.19",
+    "page_count": null,
+    "page_range": null,
+    "pub": "American Astronomical Society Meeting Abstracts #243",
+    "pubdate": "2024-02-00",
+    "title": "The SIMPLE Archive: A collaboratively-curated database and website of low mass stars, brown dwarfs, and exoplanets",
+    "url": "https://ui.adsabs.harvard.edu/abs/2024AAS...24320219C",
+    "volume": "243",
     "year": "2024"
   },
   {
@@ -19524,6 +19526,21 @@
     "citing": [
       {
         "authors": [
+          "Pesciotta, Cara"
+        ],
+        "bibcode": "2026PSJ.....7..268P",
+        "ids": [
+          "10.3847/psj/aebf8b",
+          "10.48550/arxiv.2611.14666",
+          "2026arxiv261114666p",
+          "2026psj.....7..268p",
+          "2611.14666"
+        ],
+        "pub": "The Planetary Science Journal",
+        "title": "Hydrolyzed Hazes on Water-rich Exoplanets: Composition and Prebiotic Chemistry"
+      },
+      {
+        "authors": [
           "Misener, William"
         ],
         "bibcode": "2026ApJ..1012..227M",
@@ -19549,19 +19566,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "A comparative analysis of the presence of haze in sub-Neptunes observed with JWST"
-      },
-      {
-        "authors": [
-          "Pesciotta, Cara"
-        ],
-        "bibcode": "2026arXiv261114666P",
-        "ids": [
-          "10.48550/arxiv.2611.14666",
-          "2026arxiv261114666p",
-          "2611.14666"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Hydrolyzed Hazes on Water-rich Exoplanets: Composition and Prebiotic Chemistry"
       },
       {
         "authors": [
@@ -23664,7 +23668,7 @@
       "Dressing, Courtney D.",
       "Ciardi, David R."
     ],
-    "citations": 16,
+    "citations": 17,
     "citing": [
       {
         "authors": [
@@ -25332,7 +25336,7 @@
       "Jenkins, Jon M.",
       "Latham, David W."
     ],
-    "citations": 36,
+    "citations": 35,
     "citing": [
       {
         "authors": [
@@ -25341,7 +25345,10 @@
         "bibcode": "2026ApJ..1012..270N",
         "ids": [
           "10.3847/1538-4357/aeb6b3",
-          "2026apj..1012..270n"
+          "10.48550/arxiv.2610.18644",
+          "2026apj..1012..270n",
+          "2026arxiv261018644n",
+          "2610.18644"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Anchoring the Chromospheric Activity-Rotation Relation: A Study of the Pleiades and Group X"
@@ -25360,19 +25367,6 @@
         ],
         "pub": "The Astrophysical Journal Supplement Series",
         "title": "The Montreal Open Clusters and Associations (MOCA) Database: A Census of Nearby Associations, Open Clusters, and Young Substellar Objects within 500 pc of the Sun"
-      },
-      {
-        "authors": [
-          "N{\\'u}{\\~n}ez, A."
-        ],
-        "bibcode": "2026arXiv261018644N",
-        "ids": [
-          "10.48550/arxiv.2610.18644",
-          "2026arxiv261018644n",
-          "2610.18644"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Anchoring the Chromospheric Activity$-$Rotation Relation: A Study of the Pleiades and Group X"
       },
       {
         "authors": [
@@ -25888,7 +25882,7 @@
       "Welbanks, Luis",
       "Savel, Arjun B."
     ],
-    "citations": 60,
+    "citations": 59,
     "citing": [
       {
         "authors": [
@@ -25917,19 +25911,6 @@
         ],
         "pub": "Nature Astronomy",
         "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST"
-      },
-      {
-        "authors": [
-          "Barstow, Joanna K."
-        ],
-        "bibcode": "2026LRCA...12....6B",
-        "ids": [
-          "10.1007/s41115-026-00031-9",
-          "2026lrca...12....6b",
-          "2026lrca...12....6k"
-        ],
-        "pub": "Living Reviews in Computational Astrophysics",
-        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -28351,94 +28332,6 @@
       "Kolliboyina, Chaitanya",
       "Kumar, Atul"
     ],
-    "citations": 1,
-    "doctype": "software",
-    "doi": "10.5281/zenodo.6430631",
-    "page": null,
-    "page_count": null,
-    "page_range": null,
-    "pub": "Zenodo",
-    "pubdate": "2022-04-10",
-    "title": "tardis-sn/tardis: TARDIS v2022.4.1",
-    "url": "https://ui.adsabs.harvard.edu/abs/2022zndo...6430631K",
-    "volume": null,
-    "year": "2022"
-  },
-  {
-    "arxiv": null,
-    "authors": [
-      "Kerzendorf, Wolfgang",
-      "Sim, Stuart",
-      "Vogl, Christian",
-      "Williamson, Marc",
-      "P{\\'a}ssaro, Ezequiel",
-      "Fl{\\\"o}rs, Andreas",
-      "Camacho, Yssa",
-      "Jan{\\v{c}}auskas, Vytautas",
-      "Harpole, Alice",
-      "N{\\\"o}bauer, Ulrich",
-      "Lietzau, Stefan",
-      "Mishin, Mikhail",
-      "Tsamis, Fotis",
-      "Boyle, Aoife",
-      "Shingles, Luke",
-      "Gupta, Vaibhav",
-      "Desai, Karan",
-      "Klauser, Michael",
-      "Beaujean, Frederik",
-      "Suban-Loewen, Adam",
-      "Heringer, Epson",
-      "Barna, Barnab{\\'a}s",
-      "Gautam, Gaurav",
-      "Fullard, Andrew",
-      "Cawley, Kevin",
-      "Singhal, Jaladh",
-      "Smith, Isaac",
-      "Barbosa, Talytha",
-      "Sondhi, Dhruv",
-      "Patel, Maryam",
-      "Varanasi, Kaushik",
-      "Gillanders, James",
-      "Arya, Atharva",
-      "O'Brien, Jack",
-      "Eweis, Youssef",
-      "Reinecke, Martin",
-      "Bylund, Tomas",
-      "Bentil, Laud",
-      "Savel, Arjun",
-      "Yu, Jenny",
-      "Eguren, Jordi",
-      "Alam, Arib",
-      "Magee, Mark",
-      "Livneh, Ran",
-      "Rajagopalan, Srinath",
-      "Mishra, Sashank",
-      "Reichenbach, John",
-      "Jain, Rinkle",
-      "Floers, Andreas",
-      "Brar, Antreev",
-      "Singh, Sourav",
-      "Talegaonkar, Chinmay",
-      "Kowalski, Nathan",
-      "Selsing, Jonatan",
-      "Sofiatti, Caroline",
-      "Aggarwal, Yash",
-      "Sarafina, Nance",
-      "Patra, Nilesh",
-      "Singh Rathore, Parikshit",
-      "Patel, Pratik",
-      "Sharma, Sampark",
-      "Gupta, Suyash",
-      "Wahi, Ujjwal",
-      "Sandler, Morgan",
-      "Volodin, Dmitry",
-      "Dasgupta, Debajyoti",
-      "Yap, Kevin",
-      "Kharkar, Atharwa",
-      "Nayak U, Ashwin",
-      "Kolliboyina, Chaitanya",
-      "Kumar, Atul"
-    ],
     "citations": 2,
     "doctype": "software",
     "doi": "10.5281/zenodo.6299948",
@@ -28654,7 +28547,7 @@
       "Ziegler, Carl",
       "Zou, Yujie"
     ],
-    "citations": 49,
+    "citations": 48,
     "citing": [
       {
         "authors": [
@@ -28663,7 +28556,10 @@
         "bibcode": "2026ApJ..1012..269S",
         "ids": [
           "10.3847/1538-4357/aeb6d9",
-          "2026apj..1012..269s"
+          "10.48550/arxiv.2609.20155",
+          "2026apj..1012..269s",
+          "2026arxiv260920155s",
+          "2609.20155"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Thermal Evolution of Lava Planets Across System Ages: Predictions for Hell of a Survey"
@@ -28781,19 +28677,6 @@
         ],
         "pub": "The Astrophysical Journal Supplement Series",
         "title": "COUNTESS. I. A Uniformly Vetted Catalog of Known and New Transiting Exoplanets in the TESS Northern Continuous Viewing Zone"
-      },
-      {
-        "authors": [
-          "Sastre, Mariana"
-        ],
-        "bibcode": "2026arXiv260920155S",
-        "ids": [
-          "10.48550/arxiv.2609.20155",
-          "2026arxiv260920155s",
-          "2609.20155"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Thermal Evolution of Lava Planets Across System Ages: Predictions for Hell of a Survey"
       },
       {
         "authors": [
@@ -33161,88 +33044,27 @@
   {
     "arxiv": null,
     "authors": [
-      "Kerzendorf, Wolfgang",
-      "Sim, Stuart",
-      "Vogl, Christian",
-      "Williamson, Marc",
-      "P{\\'a}ssaro, Ezequiel",
-      "Fl{\\\"o}rs, Andreas",
-      "Camacho, Yssa",
-      "Jan{\\v{c}}auskas, Vytautas",
-      "Harpole, Alice",
-      "N{\\\"o}bauer, Ulrich",
-      "Lietzau, Stefan",
-      "Mishin, Mikhail",
-      "Tsamis, Fotis",
-      "Boyle, Aoife",
-      "Shingles, Luke",
-      "Gupta, Vaibhav",
-      "Desai, Karan",
-      "Klauser, Michael",
-      "Beaujean, Frederik",
-      "Suban-Loewen, Adam",
-      "Heringer, Epson",
-      "Barna, Barnab{\\'a}s",
-      "Nayak U, Ashwin",
-      "Gautam, Gaurav",
-      "Kumar, Atul",
-      "Kharkar, Atharwa",
-      "Yap, Kevin",
-      "Dasgupta, Debajyoti",
-      "Volodin, Dmitry",
-      "Sandler, Morgan",
-      "k, chaitanya",
-      "Patra, Nilesh",
-      "Singh Rathore, Parikshit",
-      "Patel, Pratik",
-      "Sharma, Sampark",
-      "Gupta, Suyash",
-      "Wahi, Ujjwal",
-      "Aggarwal, Yash",
-      "Sarafina, Nance",
-      "Kowalski, Nathan",
-      "Sofiatti, Caroline",
-      "Selsing, Jonatan",
-      "Talegaonkar, Chinmay",
-      "Yu, Jenny",
-      "Brar, Antreev",
-      "Singh, Sourav",
-      "Jain, Rinkle",
-      "Floers, Andreas",
-      "Reichenbach, John",
-      "Mishra, Sashank",
-      "Rajagopalan, Srinath",
-      "Magee, Mark",
-      "Livneh, Ran",
-      "Arya, Atharva",
-      "Alam, Arib",
-      "Sondhi, Dhruv",
-      "Eguren, Jordi",
-      "Bentil, Laud",
-      "Savel, Arjun",
-      "Bylund, Tomas",
-      "Eweis, Youssef",
-      "Reinecke, Martin",
-      "O'Brien, Jack",
-      "Gillanders, James",
-      "Varanasi, Kaushik",
-      "Patel, Maryam",
-      "Barbosa, Talytha",
-      "Smith, Isaac",
-      "Singhal, Jaladh",
-      "Cawley, Kevin",
-      "Fullard, Andrew"
+      "Murakami, Yukei S.",
+      "Jennings, Connor",
+      "Hoffman, Andrew M.",
+      "Sunseri, James",
+      "Baer-Way, Raphael",
+      "Stahl, Benjamin E.",
+      "Savel, Arjun B.",
+      "Altunin, Ivan",
+      "Girish, Nachiket",
+      "Filippenko, Alexei V."
     ],
-    "citations": 1,
+    "citations": 0,
     "doctype": "software",
-    "doi": "10.5281/zenodo.5034859",
-    "page": null,
+    "doi": null,
+    "page": "ascl:2108.019",
     "page_count": null,
     "page_range": null,
-    "pub": "Zenodo",
-    "pubdate": "2021-06-27",
-    "title": "tardis-sn/tardis: TARDIS v3.0.dev4019",
-    "url": "https://ui.adsabs.harvard.edu/abs/2021zndo...5034859K",
+    "pub": "Astrophysics Source Code Library",
+    "pubdate": "2021-08-00",
+    "title": "PIPS: Period detection and Identification Pipeline Suite",
+    "url": "https://ui.adsabs.harvard.edu/abs/2021ascl.soft08019M",
     "volume": null,
     "year": "2021"
   },
@@ -33360,7 +33182,7 @@
       "Price-Whelan, Adrian",
       "Savel, Arjun"
     ],
-    "citations": 256,
+    "citations": 255,
     "citing": [
       {
         "authors": [
@@ -38153,7 +37975,7 @@
       "Mayo, Andrew W.",
       "Christiansen, Jessie L."
     ],
-    "citations": 50,
+    "citations": 51,
     "citing": [
       {
         "authors": [
@@ -39002,7 +38824,7 @@
       "Vanderburg, A.",
       "Weiss, L. M."
     ],
-    "citations": 96,
+    "citations": 97,
     "citing": [
       {
         "authors": [
@@ -40445,79 +40267,6 @@
     "title": "A super-Earth and a sub-Neptune orbiting the bright, quiet M3 dwarf TOI-1266",
     "url": "https://ui.adsabs.harvard.edu/abs/2020A&A...642A..49D",
     "volume": "642",
-    "year": "2020"
-  },
-  {
-    "arxiv": null,
-    "authors": [
-      "Kerzendorf, Wolfgang",
-      "Sim, Stuart",
-      "Vogl, Christian",
-      "Williamson, Marc",
-      "P{\\'a}ssaro, Ezequiel",
-      "Fl{\\\"o}rs, Andreas",
-      "Camacho, Yssa",
-      "Jan{\\v{c}}auskas, Vytautas",
-      "Harpole, Alice",
-      "N{\\\"o}bauer, Ulrich",
-      "Lietzau, Stefan",
-      "Mishin, Mikhail",
-      "Tsamis, Fotis",
-      "Boyle, Aoife",
-      "Shingles, Luke",
-      "Gupta, Vaibhav",
-      "Desai, Karan",
-      "Klauser, Michael",
-      "Beaujean, Frederik",
-      "Suban-Loewen, Adam",
-      "Heringer, Epson",
-      "Barna, Barnab{\\'a}s",
-      "Gautam, Gaurav",
-      "Barbosa, Talytha",
-      "Patel, Maryam",
-      "Varanasi, Kaushik",
-      "Eweis, Youssef",
-      "Reinecke, Martin",
-      "Bylund, Tomas",
-      "Bentil, Laud",
-      "Eguren, Jordi",
-      "Livneh, Ran",
-      "Singhal, Jaladh",
-      "O'Brien, Jack",
-      "Rajagopalan, Srinath",
-      "Jain, Rinkle",
-      "Reichenbach, John",
-      "Mishra, Sashank",
-      "Singh, Sourav",
-      "Sofiatti, Caroline",
-      "Selsing, Jonatan",
-      "Kowalski, Nathan",
-      "Savel, Arjun",
-      "Talegaonkar, Chinmay",
-      "Patel, Pratik",
-      "Patra, Nilesh",
-      "Nayak, Ashwin",
-      "Kumar, Atul",
-      "Sarafina, Nance",
-      "Gillanders, James",
-      "Sharma, Sampark",
-      "Wahi, Ujjwal",
-      "Dasgupta, Debajyoti",
-      "Magee, Mark",
-      "Yap, Kevin",
-      "Gupta, Suyash"
-    ],
-    "citations": 1,
-    "doctype": "software",
-    "doi": "10.5281/zenodo.3987472",
-    "page": null,
-    "page_count": null,
-    "page_range": null,
-    "pub": "Zenodo",
-    "pubdate": "2020-08-16",
-    "title": "tardis-sn/tardis: TARDIS v3.0.dev3500",
-    "url": "https://ui.adsabs.harvard.edu/abs/2020zndo...3987472K",
-    "volume": null,
     "year": "2020"
   },
   {
