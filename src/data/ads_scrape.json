@@ -431,6 +431,25 @@
     "year": "2026"
   },
   {
+    "arxiv": "2606.23910",
+    "authors": [
+      "Beltz, Hayley",
+      "Savel, Arjun B."
+    ],
+    "citations": 0,
+    "doctype": "article",
+    "doi": "10.3847/1538-4357/ae9a87",
+    "page": "200",
+    "page_count": 16,
+    "page_range": null,
+    "pub": "The Astrophysical Journal",
+    "pubdate": "2026-09-00",
+    "title": "Effects of Superrotating Jets on Phase-resolved Transmission Spectra at High Spectral Resolution",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1008..200B",
+    "volume": "1008",
+    "year": "2026"
+  },
+  {
     "arxiv": "2609.20923",
     "authors": [
       "Fairnington, Tyler R.",
@@ -468,25 +487,6 @@
     "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum",
     "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260920923F",
     "volume": null,
-    "year": "2026"
-  },
-  {
-    "arxiv": "2606.23910",
-    "authors": [
-      "Beltz, Hayley",
-      "Savel, Arjun B."
-    ],
-    "citations": 0,
-    "doctype": "article",
-    "doi": "10.3847/1538-4357/ae9a87",
-    "page": "200",
-    "page_count": 16,
-    "page_range": null,
-    "pub": "The Astrophysical Journal",
-    "pubdate": "2026-09-00",
-    "title": "Effects of Superrotating Jets on Phase-resolved Transmission Spectra at High Spectral Resolution",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1008..200B",
-    "volume": "1008",
     "year": "2026"
   },
   {
@@ -695,99 +695,6 @@
     "year": "2026"
   },
   {
-    "arxiv": "2604.11919",
-    "authors": [
-      "Yang, Jeehyun",
-      "Kempton, Eliza M.-R.",
-      "Savel, Arjun B."
-    ],
-    "citations": 5,
-    "citing": [
-      {
-        "authors": [
-          "Kisv{\\'a}rdai, Imre"
-        ],
-        "bibcode": "2026arXiv261141475K",
-        "ids": [
-          "10.48550/arxiv.2611.41475",
-          "2026arxiv261141475k",
-          "2611.41475"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Origins of the water-rich atmosphere of the sub-Neptune GJ 9827 d"
-      },
-      {
-        "authors": [
-          "Misener, William"
-        ],
-        "bibcode": "2026ApJ..1012..227M",
-        "ids": [
-          "10.3847/1538-4357/aebd87",
-          "10.48550/arxiv.2608.24873",
-          "2026apj..1012..227m",
-          "2026arxiv260824873m",
-          "2608.24873"
-        ],
-        "pub": "The Astrophysical Journal",
-        "title": "Magnesium Silicate Condensation in Sub-Neptune Envelopes: The Fundamental Link between Chemistry, Structure, and Observables"
-      },
-      {
-        "authors": [
-          "Adams, Danica"
-        ],
-        "bibcode": "2026ApJ..1012L...8A",
-        "ids": [
-          "10.3847/2041-8213/aeb6e0",
-          "10.48550/arxiv.2608.27576",
-          "2026apj..1012l...8a",
-          "2026arxiv260827576a",
-          "2608.27576"
-        ],
-        "pub": "The Astrophysical Journal Letters",
-        "title": "Stellar Flares Rather than High T<SUB>int</SUB> as Possible Cause for the Missing Methane in Young Exoplanets: The Case Study of V1298 Tau b"
-      },
-      {
-        "authors": [
-          "Inai, Masayuki"
-        ],
-        "bibcode": "2026arXiv260912240I",
-        "ids": [
-          "10.48550/arxiv.2609.12240",
-          "2026arxiv260912240i",
-          "2609.12240"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Steepening Optical Slopes in Exoplanet Transmission Spectra with Charged Hazes"
-      },
-      {
-        "authors": [
-          "Chen, Xunzhou"
-        ],
-        "bibcode": "2026ApJ..1008..133C",
-        "ids": [
-          "10.3847/1538-4357/ae974f",
-          "10.48550/arxiv.2608.07331",
-          "2026apj..1008..133c",
-          "2026arxiv260807331c",
-          "2608.07331"
-        ],
-        "pub": "The Astrophysical Journal",
-        "title": "Host-Non-host Differences in Stellar Chemistry, Activity, and Birth Radius: Hints of Distinct Formation Environments for Earth-like Planets and Sub-Neptunes"
-      }
-    ],
-    "doctype": "article",
-    "doi": "10.3847/2041-8213/ae6914",
-    "page": "L16",
-    "page_count": 17,
-    "page_range": null,
-    "pub": "The Astrophysical Journal Letters",
-    "pubdate": "2026-05-00",
-    "title": "Sub-Neptunes as Soot Factories: Deep Atmosphere Hydrocarbon Formation and Quenching as the Origin of Sub-Neptune Aerosol Trends",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1003L..16Y",
-    "volume": "1003",
-    "year": "2026"
-  },
-  {
     "arxiv": "2604.15816",
     "authors": [
       "Pel{\\'a}ez-Torres, A.",
@@ -882,6 +789,99 @@
     "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752",
     "url": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.548ag713P",
     "volume": "548",
+    "year": "2026"
+  },
+  {
+    "arxiv": "2604.11919",
+    "authors": [
+      "Yang, Jeehyun",
+      "Kempton, Eliza M.-R.",
+      "Savel, Arjun B."
+    ],
+    "citations": 5,
+    "citing": [
+      {
+        "authors": [
+          "Kisv{\\'a}rdai, Imre"
+        ],
+        "bibcode": "2026arXiv261141475K",
+        "ids": [
+          "10.48550/arxiv.2611.41475",
+          "2026arxiv261141475k",
+          "2611.41475"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Origins of the water-rich atmosphere of the sub-Neptune GJ 9827 d"
+      },
+      {
+        "authors": [
+          "Misener, William"
+        ],
+        "bibcode": "2026ApJ..1012..227M",
+        "ids": [
+          "10.3847/1538-4357/aebd87",
+          "10.48550/arxiv.2608.24873",
+          "2026apj..1012..227m",
+          "2026arxiv260824873m",
+          "2608.24873"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Magnesium Silicate Condensation in Sub-Neptune Envelopes: The Fundamental Link between Chemistry, Structure, and Observables"
+      },
+      {
+        "authors": [
+          "Adams, Danica"
+        ],
+        "bibcode": "2026ApJ..1012L...8A",
+        "ids": [
+          "10.3847/2041-8213/aeb6e0",
+          "10.48550/arxiv.2608.27576",
+          "2026apj..1012l...8a",
+          "2026arxiv260827576a",
+          "2608.27576"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "Stellar Flares Rather than High T<SUB>int</SUB> as Possible Cause for the Missing Methane in Young Exoplanets: The Case Study of V1298 Tau b"
+      },
+      {
+        "authors": [
+          "Inai, Masayuki"
+        ],
+        "bibcode": "2026arXiv260912240I",
+        "ids": [
+          "10.48550/arxiv.2609.12240",
+          "2026arxiv260912240i",
+          "2609.12240"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Steepening Optical Slopes in Exoplanet Transmission Spectra with Charged Hazes"
+      },
+      {
+        "authors": [
+          "Chen, Xunzhou"
+        ],
+        "bibcode": "2026ApJ..1008..133C",
+        "ids": [
+          "10.3847/1538-4357/ae974f",
+          "10.48550/arxiv.2608.07331",
+          "2026apj..1008..133c",
+          "2026arxiv260807331c",
+          "2608.07331"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Host-Non-host Differences in Stellar Chemistry, Activity, and Birth Radius: Hints of Distinct Formation Environments for Earth-like Planets and Sub-Neptunes"
+      }
+    ],
+    "doctype": "article",
+    "doi": "10.3847/2041-8213/ae6914",
+    "page": "L16",
+    "page_count": 17,
+    "page_range": null,
+    "pub": "The Astrophysical Journal Letters",
+    "pubdate": "2026-05-00",
+    "title": "Sub-Neptunes as Soot Factories: Deep Atmosphere Hydrocarbon Formation and Quenching as the Origin of Sub-Neptune Aerosol Trends",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1003L..16Y",
+    "volume": "1003",
     "year": "2026"
   },
   {
@@ -1064,7 +1064,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 3,
+    "citations": 6,
     "citing": [
       {
         "authors": [
@@ -1094,6 +1094,19 @@
       },
       {
         "authors": [
+          "Srivastava, Avidaan"
+        ],
+        "bibcode": "2026arXiv260917792S",
+        "ids": [
+          "10.48550/arxiv.2609.17792",
+          "2026arxiv260917792s",
+          "2609.17792"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
+      },
+      {
+        "authors": [
           "Jontof-Hutter, Daniel"
         ],
         "bibcode": "2026arXiv260825035J",
@@ -1104,6 +1117,35 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
+      },
+      {
+        "authors": [
+          "Madurga-Favieres, Cristina"
+        ],
+        "bibcode": "2026MNRAS.550g1273M",
+        "ids": [
+          "10.1093/mnras/stag1273",
+          "10.48550/arxiv.2607.20643",
+          "2026arxiv260720643m",
+          "2026mnras.550g1273m",
+          "2026mnras.tmp.1201m",
+          "2607.20643"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Evidence for a giant companion orbiting Tabby's star"
+      },
+      {
+        "authors": [
+          "Hansen, Brad"
+        ],
+        "bibcode": "2026arXiv260719632H",
+        "ids": [
+          "10.48550/arxiv.2607.19632",
+          "2026arxiv260719632h",
+          "2607.19632"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Dynamically Selected Mass-Radius Relationship for Low Mass Exoplanets"
       }
     ],
     "doctype": "article",
@@ -1298,7 +1340,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 4,
+    "citations": 2,
     "citing": [
       {
         "authors": [
@@ -1312,35 +1354,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
-      },
-      {
-        "authors": [
-          "Jontof-Hutter, Daniel"
-        ],
-        "bibcode": "2026arXiv260825035J",
-        "ids": [
-          "10.48550/arxiv.2608.25035",
-          "2026arxiv260825035j",
-          "2608.25035"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
-      },
-      {
-        "authors": [
-          "Madurga-Favieres, Cristina"
-        ],
-        "bibcode": "2026MNRAS.550g1273M",
-        "ids": [
-          "10.1093/mnras/stag1273",
-          "10.48550/arxiv.2607.20643",
-          "2026arxiv260720643m",
-          "2026mnras.550g1273m",
-          "2026mnras.tmp.1201m",
-          "2607.20643"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "Evidence for a giant companion orbiting Tabby's star"
       },
       {
         "authors": [
@@ -7319,7 +7332,7 @@
       "Brahm, Rafael",
       "Crouzet, Nicolas"
     ],
-    "citations": 68,
+    "citations": 69,
     "citing": [
       {
         "authors": [
@@ -7495,6 +7508,19 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum"
+      },
+      {
+        "authors": [
+          "Barstow, Joanna K."
+        ],
+        "bibcode": "2026LRCA...12....6B",
+        "ids": [
+          "10.1007/s41115-026-00031-9",
+          "2026lrca...12....6b",
+          "2026lrca...12....6k"
+        ],
+        "pub": "Living Reviews in Computational Astrophysics",
+        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -23668,7 +23694,7 @@
       "Dressing, Courtney D.",
       "Ciardi, David R."
     ],
-    "citations": 17,
+    "citations": 16,
     "citing": [
       {
         "authors": [
@@ -25882,7 +25908,7 @@
       "Welbanks, Luis",
       "Savel, Arjun B."
     ],
-    "citations": 59,
+    "citations": 60,
     "citing": [
       {
         "authors": [
@@ -25911,6 +25937,19 @@
         ],
         "pub": "Nature Astronomy",
         "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST"
+      },
+      {
+        "authors": [
+          "Barstow, Joanna K."
+        ],
+        "bibcode": "2026LRCA...12....6B",
+        "ids": [
+          "10.1007/s41115-026-00031-9",
+          "2026lrca...12....6b",
+          "2026lrca...12....6k"
+        ],
+        "pub": "Living Reviews in Computational Astrophysics",
+        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -37119,8 +37158,20 @@
       "Yahalomi, Daniel A.",
       "Zhang, Hui"
     ],
-    "citations": 52,
+    "citations": 53,
     "citing": [
+      {
+        "authors": [
+          "Gaibor, Yadira S."
+        ],
+        "bibcode": "2027AJ....173...10G",
+        "ids": [
+          "10.3847/1538-3881/aec157",
+          "2027aj....173...10g"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Hot Jupiter TOI-1333 Ab Is Apparently Aligned with Its Star's Spin, but Misaligned with Its Wide-binary Companion"
+      },
       {
         "authors": [
           "Gaibor, Yadira S."
@@ -37975,7 +38026,7 @@
       "Mayo, Andrew W.",
       "Christiansen, Jessie L."
     ],
-    "citations": 51,
+    "citations": 50,
     "citing": [
       {
         "authors": [
@@ -38824,7 +38875,7 @@
       "Vanderburg, A.",
       "Weiss, L. M."
     ],
-    "citations": 97,
+    "citations": 96,
     "citing": [
       {
         "authors": [
