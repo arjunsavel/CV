@@ -240,6 +240,35 @@
     "year": "2026"
   },
   {
+    "arxiv": null,
+    "authors": [
+      "Fromont, Emeline F.",
+      "Komacek, Thaddeus D.",
+      "Gao, Peter",
+      "Beltz, Hayley Q.",
+      "Moran, Sarah E.",
+      "Savel, Arjun B.",
+      "Cottingham, Julia",
+      "Malsky, Isaac",
+      "Powell, Diana",
+      "Tan, Xianyu",
+      "Kempton, Eliza M.-R.",
+      "Parmentier, Vivien"
+    ],
+    "citations": 0,
+    "doctype": "article",
+    "doi": "10.3847/1538-4357/aeb9d0",
+    "page": "103",
+    "page_count": 24,
+    "page_range": null,
+    "pub": "The Astrophysical Journal",
+    "pubdate": "2026-12-00",
+    "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1013..103F",
+    "volume": "1013",
+    "year": "2026"
+  },
+  {
     "arxiv": "2611.41912",
     "authors": [
       "Holmberg, M{\\r{a}}ns",
@@ -37167,23 +37196,13 @@
         "bibcode": "2027AJ....173...10G",
         "ids": [
           "10.3847/1538-3881/aec157",
-          "2027aj....173...10g"
+          "10.48550/arxiv.2611.28207",
+          "2026arxiv261128207g",
+          "2027aj....173...10g",
+          "2611.28207"
         ],
         "pub": "The Astronomical Journal",
         "title": "Hot Jupiter TOI-1333 Ab Is Apparently Aligned with Its Star's Spin, but Misaligned with Its Wide-binary Companion"
-      },
-      {
-        "authors": [
-          "Gaibor, Yadira S."
-        ],
-        "bibcode": "2026arXiv261128207G",
-        "ids": [
-          "10.48550/arxiv.2611.28207",
-          "2026arxiv261128207g",
-          "2611.28207"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Hot Jupiter TOI-1333 Ab is apparently aligned with its star's spin, but misaligned with its wide binary companion"
       },
       {
         "authors": [
