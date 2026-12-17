@@ -33,8 +33,20 @@
       "Rackham, Benjamin V.",
       "Tan, Xianyu"
     ],
-    "citations": 11,
+    "citations": 12,
     "citing": [
+      {
+        "authors": [
+          "Fromont, Emeline F."
+        ],
+        "bibcode": "2026ApJ..1013..103F",
+        "ids": [
+          "10.3847/1538-4357/aeb9d0",
+          "2026apj..1013..103f"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b"
+      },
       {
         "authors": [
           "Kiefer, Sven"
@@ -1093,7 +1105,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 6,
+    "citations": 5,
     "citing": [
       {
         "authors": [
@@ -1146,22 +1158,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
-      },
-      {
-        "authors": [
-          "Madurga-Favieres, Cristina"
-        ],
-        "bibcode": "2026MNRAS.550g1273M",
-        "ids": [
-          "10.1093/mnras/stag1273",
-          "10.48550/arxiv.2607.20643",
-          "2026arxiv260720643m",
-          "2026mnras.550g1273m",
-          "2026mnras.tmp.1201m",
-          "2607.20643"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "Evidence for a giant companion orbiting Tabby's star"
       },
       {
         "authors": [
@@ -1369,7 +1365,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 2,
+    "citations": 3,
     "citing": [
       {
         "authors": [
@@ -1383,6 +1379,22 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
+      },
+      {
+        "authors": [
+          "Madurga-Favieres, Cristina"
+        ],
+        "bibcode": "2026MNRAS.550g1273M",
+        "ids": [
+          "10.1093/mnras/stag1273",
+          "10.48550/arxiv.2607.20643",
+          "2026arxiv260720643m",
+          "2026mnras.550g1273m",
+          "2026mnras.tmp.1201m",
+          "2607.20643"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Evidence for a giant companion orbiting Tabby's star"
       },
       {
         "authors": [
@@ -1876,7 +1888,7 @@
           "2609.34635"
         ],
         "pub": "arXiv e-prints",
-        "title": "Beyond gas dwarfs and water worlds: hybrid envelopes among the M-dwarf sub-Neptunes characterised with JWST"
+        "title": "Neither gas dwarfs nor water worlds, yet: what current atmospheric constraints establish about the eight M-dwarf sub-Neptunes characterised with JWST"
       },
       {
         "authors": [
@@ -3637,8 +3649,20 @@
       "Beltz, Hayley",
       "Steinrueck, Maria E."
     ],
-    "citations": 7,
+    "citations": 8,
     "citing": [
+      {
+        "authors": [
+          "Fromont, Emeline F."
+        ],
+        "bibcode": "2026ApJ..1013..103F",
+        "ids": [
+          "10.3847/1538-4357/aeb9d0",
+          "2026apj..1013..103f"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b"
+      },
       {
         "authors": [
           "Steinrueck, Maria E."
@@ -7361,7 +7385,7 @@
       "Brahm, Rafael",
       "Crouzet, Nicolas"
     ],
-    "citations": 69,
+    "citations": 68,
     "citing": [
       {
         "authors": [
@@ -7537,19 +7561,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum"
-      },
-      {
-        "authors": [
-          "Barstow, Joanna K."
-        ],
-        "bibcode": "2026LRCA...12....6B",
-        "ids": [
-          "10.1007/s41115-026-00031-9",
-          "2026lrca...12....6b",
-          "2026lrca...12....6k"
-        ],
-        "pub": "Living Reviews in Computational Astrophysics",
-        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -10947,7 +10958,7 @@
           "2603.24682"
         ],
         "pub": "arXiv e-prints",
-        "title": "GJ 523b is a Massive, 170 Myr-old Mega-Earth, Likely on a Polar Orbit"
+        "title": "GJ 523b is a Massive, 220 Myr-old Mega-Earth, Likely on a Polar Orbit"
       },
       {
         "authors": [
@@ -11719,8 +11730,23 @@
       "Vanderspek, R.",
       "Dragomir, D."
     ],
-    "citations": 6,
+    "citations": 7,
     "citing": [
+      {
+        "authors": [
+          "Lockley, Isobel S."
+        ],
+        "bibcode": "2026MNRAS.tmp.2187L",
+        "ids": [
+          "10.1093/mnras/stag2376",
+          "10.48550/arxiv.2612.13499",
+          "2026arxiv261213499l",
+          "2026mnras.tmp.2187l",
+          "2612.13499"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes"
+      },
       {
         "authors": [
           "Decocq, Emeline"
@@ -14399,7 +14425,7 @@
           "2507.12622"
         ],
         "pub": "arXiv e-prints",
-        "title": "A water-rich interior in the temperate sub-Neptune K2-18 b revealed by JWST"
+        "title": "A water-rich envelope in the temperate sub-Neptune K2-18 b revealed by JWST"
       },
       {
         "authors": [
@@ -16207,7 +16233,7 @@
           "2609.34635"
         ],
         "pub": "arXiv e-prints",
-        "title": "Beyond gas dwarfs and water worlds: hybrid envelopes among the M-dwarf sub-Neptunes characterised with JWST"
+        "title": "Neither gas dwarfs nor water worlds, yet: what current atmospheric constraints establish about the eight M-dwarf sub-Neptunes characterised with JWST"
       },
       {
         "authors": [
@@ -21016,8 +21042,20 @@
       "Malsky, Isaac",
       "Savel, Arjun B."
     ],
-    "citations": 31,
+    "citations": 32,
     "citing": [
+      {
+        "authors": [
+          "Fromont, Emeline F."
+        ],
+        "bibcode": "2026ApJ..1013..103F",
+        "ids": [
+          "10.3847/1538-4357/aeb9d0",
+          "2026apj..1013..103f"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b"
+      },
       {
         "authors": [
           "S{\\'a}nchez-L{\\'o}pez, A."
@@ -22508,8 +22546,20 @@
       "Malik, Matej",
       "Malsky, Isaac"
     ],
-    "citations": 32,
+    "citations": 33,
     "citing": [
+      {
+        "authors": [
+          "Fromont, Emeline F."
+        ],
+        "bibcode": "2026ApJ..1013..103F",
+        "ids": [
+          "10.3847/1538-4357/aeb9d0",
+          "2026apj..1013..103f"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b"
+      },
       {
         "authors": [
           "S{\\'a}nchez-L{\\'o}pez, A."
@@ -23723,7 +23773,7 @@
       "Dressing, Courtney D.",
       "Ciardi, David R."
     ],
-    "citations": 16,
+    "citations": 17,
     "citing": [
       {
         "authors": [
@@ -23804,6 +23854,18 @@
           "2026sci...392..271w",
           "2026sci...392l2348w",
           "2602.11271"
+        ],
+        "pub": "Science",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
+      },
+      {
+        "authors": [
+          "Wilson, Thomas G."
+        ],
+        "bibcode": "2026Sci...392l2348W",
+        "ids": [
+          "10.1126/science.adl2348",
+          "2026sci...392l2348w"
         ],
         "pub": "Science",
         "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
@@ -25937,7 +25999,7 @@
       "Welbanks, Luis",
       "Savel, Arjun B."
     ],
-    "citations": 60,
+    "citations": 59,
     "citing": [
       {
         "authors": [
@@ -25966,19 +26028,6 @@
         ],
         "pub": "Nature Astronomy",
         "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST"
-      },
-      {
-        "authors": [
-          "Barstow, Joanna K."
-        ],
-        "bibcode": "2026LRCA...12....6B",
-        "ids": [
-          "10.1007/s41115-026-00031-9",
-          "2026lrca...12....6b",
-          "2026lrca...12....6k"
-        ],
-        "pub": "Living Reviews in Computational Astrophysics",
-        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -30859,8 +30908,20 @@
       "Van Eylen, V.",
       "Tamura, M."
     ],
-    "citations": 35,
+    "citations": 36,
     "citing": [
+      {
+        "authors": [
+          "Cukier, Wolf"
+        ],
+        "bibcode": "2026ApJ..1013...89C",
+        "ids": [
+          "10.3847/1538-4357/aec24b",
+          "2026apj..1013...89c"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Dynamical Stability of Double Planets in Compact Multiplanetary Systems"
+      },
       {
         "authors": [
           "Cukier, Wolf"
@@ -37187,7 +37248,7 @@
       "Yahalomi, Daniel A.",
       "Zhang, Hui"
     ],
-    "citations": 53,
+    "citations": 52,
     "citing": [
       {
         "authors": [
@@ -38045,7 +38106,7 @@
       "Mayo, Andrew W.",
       "Christiansen, Jessie L."
     ],
-    "citations": 50,
+    "citations": 51,
     "citing": [
       {
         "authors": [
@@ -38167,6 +38228,18 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
+      },
+      {
+        "authors": [
+          "Wilson, Thomas G."
+        ],
+        "bibcode": "2026Sci...392l2348W",
+        "ids": [
+          "10.1126/science.adl2348",
+          "2026sci...392l2348w"
+        ],
+        "pub": "Science",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
@@ -38894,7 +38967,7 @@
       "Vanderburg, A.",
       "Weiss, L. M."
     ],
-    "citations": 96,
+    "citations": 97,
     "citing": [
       {
         "authors": [
@@ -39033,6 +39106,18 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
+      },
+      {
+        "authors": [
+          "Wilson, Thomas G."
+        ],
+        "bibcode": "2026Sci...392l2348W",
+        "ids": [
+          "10.1126/science.adl2348",
+          "2026sci...392l2348w"
+        ],
+        "pub": "Science",
+        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
