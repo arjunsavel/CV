@@ -252,6 +252,37 @@
     "year": "2026"
   },
   {
+    "arxiv": "2612.25445",
+    "authors": [
+      "Kennedy, Thomas D.",
+      "Steinrueck, Maria",
+      "Cukier, Wolf",
+      "Samra, Dominic",
+      "Rauscher, Emily",
+      "Holmberg, M{\\r{a}}ns",
+      "Christie, Duncan",
+      "Weglarz, Jacob A.",
+      "Savel, Arjun B.",
+      "Nixon, Matthew C.",
+      "Wirth, Christopher P.",
+      "Pan, Yanbo",
+      "Powell, Diana",
+      "Espinoza, N{\\'e}stor"
+    ],
+    "citations": 0,
+    "doctype": "eprint",
+    "doi": null,
+    "page": null,
+    "page_count": null,
+    "page_range": null,
+    "pub": "arXiv e-prints",
+    "pubdate": "2026-12-00",
+    "title": "Interpreting Kepler-12b's Asymmetric NIRSpec/PRISM Transmission Spectrum with 2-D Microphysical Cloud Modeling",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv261225445K",
+    "volume": null,
+    "year": "2026"
+  },
+  {
     "arxiv": null,
     "authors": [
       "Fromont, Emeline F.",
@@ -23860,18 +23891,6 @@
       },
       {
         "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
-      },
-      {
-        "authors": [
           "Barkaoui, K."
         ],
         "bibcode": "2025A&A...695A.281B",
@@ -38231,18 +38250,6 @@
       },
       {
         "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
-      },
-      {
-        "authors": [
           "Gonz{\\'a}lez-Payo, Javier"
         ],
         "bibcode": "2025PhDT........53G",
@@ -39106,18 +39113,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
-      },
-      {
-        "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
