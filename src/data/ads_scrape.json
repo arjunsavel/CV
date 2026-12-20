@@ -349,6 +349,35 @@
     "year": "2026"
   },
   {
+    "arxiv": "2610.30243",
+    "authors": [
+      "Fromont, Emeline F.",
+      "Komacek, Thaddeus D.",
+      "Gao, Peter",
+      "Beltz, Hayley Q.",
+      "Moran, Sarah E.",
+      "Savel, Arjun B.",
+      "Cottingham, Julia",
+      "Malsky, Isaac",
+      "Powell, Diana",
+      "Tan, Xianyu",
+      "Kempton, Eliza M.-R.",
+      "Parmentier, Vivien"
+    ],
+    "citations": 0,
+    "doctype": "eprint",
+    "doi": "10.48550/arXiv.2610.30243",
+    "page": null,
+    "page_count": null,
+    "page_range": null,
+    "pub": "arXiv e-prints",
+    "pubdate": "2026-10-00",
+    "title": "The coupled impacts of atmospheric dynamics and cloud microphysics on hot Jupiter atmospheres. I. An application to WASP-43b",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv261030243F",
+    "volume": null,
+    "year": "2026"
+  },
+  {
     "arxiv": "2609.21810",
     "authors": [
       "Pan, Yanbo",
@@ -390,32 +419,22 @@
     "year": "2026"
   },
   {
-    "arxiv": "2610.30243",
+    "arxiv": "2606.23910",
     "authors": [
-      "Fromont, Emeline F.",
-      "Komacek, Thaddeus D.",
-      "Gao, Peter",
-      "Beltz, Hayley Q.",
-      "Moran, Sarah E.",
-      "Savel, Arjun B.",
-      "Cottingham, Julia",
-      "Malsky, Isaac",
-      "Powell, Diana",
-      "Tan, Xianyu",
-      "Kempton, Eliza M.-R.",
-      "Parmentier, Vivien"
+      "Beltz, Hayley",
+      "Savel, Arjun B."
     ],
     "citations": 0,
-    "doctype": "eprint",
-    "doi": "10.48550/arXiv.2610.30243",
-    "page": null,
-    "page_count": null,
+    "doctype": "article",
+    "doi": "10.3847/1538-4357/ae9a87",
+    "page": "200",
+    "page_count": 16,
     "page_range": null,
-    "pub": "arXiv e-prints",
-    "pubdate": "2026-10-00",
-    "title": "The coupled impacts of atmospheric dynamics and cloud microphysics on hot Jupiter atmospheres. I. An application to WASP-43b",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv261030243F",
-    "volume": null,
+    "pub": "The Astrophysical Journal",
+    "pubdate": "2026-09-00",
+    "title": "Effects of Superrotating Jets on Phase-resolved Transmission Spectra at High Spectral Resolution",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1008..200B",
+    "volume": "1008",
     "year": "2026"
   },
   {
@@ -500,25 +519,6 @@
     "title": "The GAPS programme at TNG: LXXVI. TOI-1533: A compact system hosting a super-Neptune-mass pair with disparate radii",
     "url": "https://ui.adsabs.harvard.edu/abs/2026A&A...713A..22M",
     "volume": "713",
-    "year": "2026"
-  },
-  {
-    "arxiv": "2606.23910",
-    "authors": [
-      "Beltz, Hayley",
-      "Savel, Arjun B."
-    ],
-    "citations": 0,
-    "doctype": "article",
-    "doi": "10.3847/1538-4357/ae9a87",
-    "page": "200",
-    "page_count": 16,
-    "page_range": null,
-    "pub": "The Astrophysical Journal",
-    "pubdate": "2026-09-00",
-    "title": "Effects of Superrotating Jets on Phase-resolved Transmission Spectra at High Spectral Resolution",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1008..200B",
-    "volume": "1008",
     "year": "2026"
   },
   {
@@ -23891,18 +23891,6 @@
       },
       {
         "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
-      },
-      {
-        "authors": [
           "Barkaoui, K."
         ],
         "bibcode": "2025A&A...695A.281B",
@@ -38262,18 +38250,6 @@
       },
       {
         "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
-      },
-      {
-        "authors": [
           "Gonz{\\'a}lez-Payo, Javier"
         ],
         "bibcode": "2025PhDT........53G",
@@ -39137,18 +39113,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
-      },
-      {
-        "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
