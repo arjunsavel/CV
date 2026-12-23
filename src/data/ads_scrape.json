@@ -374,43 +374,6 @@
     "year": "2026"
   },
   {
-    "arxiv": "2611.41912",
-    "authors": [
-      "Holmberg, M{\\r{a}}ns",
-      "Espinoza, N{\\'e}stor",
-      "Pan, Yanbo",
-      "MacDonald, Ryan J.",
-      "Steinrueck, Maria E.",
-      "Kennedy, Thomas",
-      "Samra, Dominic",
-      "Welbanks, Luis",
-      "Brahm, Rafael",
-      "Ahrer, Eva-Maria",
-      "Christie, Duncan A.",
-      "Cukier, Wolf",
-      "Gasc{\\'o}n, Carlos",
-      "Heng, Kevin",
-      "Mayne, Nathan J.",
-      "Nixon, Matthew C.",
-      "Powell, Diana",
-      "Rauscher, Emily",
-      "Rotman, Yoav",
-      "Savel, Arjun B."
-    ],
-    "citations": 0,
-    "doctype": "eprint",
-    "doi": "10.48550/arXiv.2611.41912",
-    "page": null,
-    "page_count": null,
-    "page_range": null,
-    "pub": "arXiv e-prints",
-    "pubdate": "2026-11-00",
-    "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv261141912H",
-    "volume": null,
-    "year": "2026"
-  },
-  {
     "arxiv": "2609.21810",
     "authors": [
       "Pan, Yanbo",
@@ -584,46 +547,6 @@
     "year": "2026"
   },
   {
-    "arxiv": "2609.20923",
-    "authors": [
-      "Fairnington, Tyler R.",
-      "Radica, Michael",
-      "Zhang, Michael",
-      "Kempton, Eliza M.-R.",
-      "Bean, Jacob L.",
-      "Ahrer, Eva-Maria",
-      "Savel, Arjun B.",
-      "D'Andrea, Pascal S."
-    ],
-    "citations": 1,
-    "citing": [
-      {
-        "authors": [
-          "Zhang, Michael"
-        ],
-        "bibcode": "2026arXiv261126680Z",
-        "ids": [
-          "10.48550/arxiv.2611.26680",
-          "2026arxiv261126680z",
-          "2611.26680"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "PLATON 7: An ultra-fast exoplanet atmospheric retrieval code"
-      }
-    ],
-    "doctype": "eprint",
-    "doi": "10.48550/arXiv.2609.20923",
-    "page": null,
-    "page_count": null,
-    "page_range": null,
-    "pub": "arXiv e-prints",
-    "pubdate": "2026-09-00",
-    "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv260920923F",
-    "volume": null,
-    "year": "2026"
-  },
-  {
     "arxiv": "2606.07497",
     "authors": [
       "Kanumalla, Krishna",
@@ -791,19 +714,6 @@
     "citing": [
       {
         "authors": [
-          "Fairnington, Tyler R."
-        ],
-        "bibcode": "2026arXiv260920923F",
-        "ids": [
-          "10.48550/arxiv.2609.20923",
-          "2026arxiv260920923f",
-          "2609.20923"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum"
-      },
-      {
-        "authors": [
           "Nicholls, Harrison"
         ],
         "bibcode": "2026arXiv260725845N",
@@ -813,7 +723,7 @@
           "2607.25845"
         ],
         "pub": "arXiv e-prints",
-        "title": "Constraining the lives and times of exoplanets through evolutionary Bayesian retrievals"
+        "title": "Constraining exoplanet lifetimes through asynchronous Bayesian optimisation"
       }
     ],
     "doctype": "eprint",
@@ -895,19 +805,6 @@
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "The First Adolescent Super-Earth-sized Multiplanet System around an M Dwarf: TOI-2079"
-      },
-      {
-        "authors": [
-          "Pel{\\'a}ez-Torres, A."
-        ],
-        "bibcode": "2026arXiv261127522P",
-        "ids": [
-          "10.48550/arxiv.2611.27522",
-          "2026arxiv261127522p",
-          "2611.27522"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079"
       },
       {
         "authors": [
@@ -1240,19 +1137,6 @@
       },
       {
         "authors": [
-          "Srivastava, Avidaan"
-        ],
-        "bibcode": "2026arXiv260917792S",
-        "ids": [
-          "10.48550/arxiv.2609.17792",
-          "2026arxiv260917792s",
-          "2609.17792"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
-      },
-      {
-        "authors": [
           "Jontof-Hutter, Daniel"
         ],
         "bibcode": "2026arXiv260825035J",
@@ -1488,19 +1372,6 @@
     ],
     "citations": 2,
     "citing": [
-      {
-        "authors": [
-          "Srivastava, Avidaan"
-        ],
-        "bibcode": "2026arXiv260917792S",
-        "ids": [
-          "10.48550/arxiv.2609.17792",
-          "2026arxiv260917792s",
-          "2609.17792"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
-      },
       {
         "authors": [
           "Hansen, Brad"
@@ -2051,19 +1922,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "An Equation of State for Supercritical Silicate-Hydrogen Mixtures at Sub-Neptune Interior Conditions"
-      },
-      {
-        "authors": [
-          "Young, Edward D."
-        ],
-        "bibcode": "2026arXiv260814518Y",
-        "ids": [
-          "10.48550/arxiv.2608.14518",
-          "2026arxiv260814518y",
-          "2608.14518"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Hydrogen Engulfment into Sub-Neptune Cores through Magma Ocean Convective Surface Renewal"
       },
       {
         "authors": [
@@ -3227,19 +3085,6 @@
       },
       {
         "authors": [
-          "Grishin, Evgeni"
-        ],
-        "bibcode": "2025arXiv251213773G",
-        "ids": [
-          "10.48550/arxiv.2512.13773",
-          "2025arxiv251213773g",
-          "2512.13773"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Substantial hot Jupiter formation through galactic perturbations of old wide binary stars"
-      },
-      {
-        "authors": [
           "Schulte, Jack"
         ],
         "bibcode": "2025MNRAS.543..292S",
@@ -3576,19 +3421,6 @@
       },
       {
         "authors": [
-          "Coria, David R."
-        ],
-        "bibcode": "2026arXiv261108676C",
-        "ids": [
-          "10.48550/arxiv.2611.08676",
-          "2026arxiv261108676c",
-          "2611.08676"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Expanding the Volatile Abundance Inventory for High-Priority K-Dwarf JWST Exoplanet Systems"
-      },
-      {
-        "authors": [
           "Kesseli, Aurora Y."
         ],
         "bibcode": "2026AJ....172..145K",
@@ -3849,19 +3681,6 @@
         ],
         "pub": "Nature Astronomy",
         "title": "A spatial map of the atmospheric limb of a hot Jupiter"
-      },
-      {
-        "authors": [
-          "Fairnington, Tyler R."
-        ],
-        "bibcode": "2026arXiv260920923F",
-        "ids": [
-          "10.48550/arxiv.2609.20923",
-          "2026arxiv260920923f",
-          "2609.20923"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum"
       },
       {
         "authors": [
@@ -4818,7 +4637,7 @@
           "2607.25845"
         ],
         "pub": "arXiv e-prints",
-        "title": "Constraining the lives and times of exoplanets through evolutionary Bayesian retrievals"
+        "title": "Constraining exoplanet lifetimes through asynchronous Bayesian optimisation"
       },
       {
         "authors": [
@@ -5362,19 +5181,6 @@
       },
       {
         "authors": [
-          "Coria, David R."
-        ],
-        "bibcode": "2026arXiv261108676C",
-        "ids": [
-          "10.48550/arxiv.2611.08676",
-          "2026arxiv261108676c",
-          "2611.08676"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Expanding the Volatile Abundance Inventory for High-Priority K-Dwarf JWST Exoplanet Systems"
-      },
-      {
-        "authors": [
           "A-thano, Napaporn"
         ],
         "bibcode": "2026AJ....171..321A",
@@ -5730,19 +5536,6 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "Emission Spectroscopy of KELT-2A b with Gemini-North/IGRINS-2: Hints of a Stellar C/O Ratio and Substellar Metallicity"
-      },
-      {
-        "authors": [
-          "Coria, David R."
-        ],
-        "bibcode": "2026arXiv261108676C",
-        "ids": [
-          "10.48550/arxiv.2611.08676",
-          "2026arxiv261108676c",
-          "2611.08676"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Expanding the Volatile Abundance Inventory for High-Priority K-Dwarf JWST Exoplanet Systems"
       },
       {
         "authors": [
@@ -6740,19 +6533,6 @@
       },
       {
         "authors": [
-          "Pel{\\'a}ez-Torres, A."
-        ],
-        "bibcode": "2026arXiv261127522P",
-        "ids": [
-          "10.48550/arxiv.2611.27522",
-          "2026arxiv261127522p",
-          "2611.27522"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079"
-      },
-      {
-        "authors": [
           "Piccinini, Giulia"
         ],
         "bibcode": "2026arXiv261120785P",
@@ -7712,19 +7492,6 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "JWST MEP-A World Under Spotty Starlight: Detection of CO<SUB>2</SUB> and H<SUB>2</SUB>O in the Hot Saturn WASP-52b with JWST NIRSpec G395H"
-      },
-      {
-        "authors": [
-          "Fairnington, Tyler R."
-        ],
-        "bibcode": "2026arXiv260920923F",
-        "ids": [
-          "10.48550/arxiv.2609.20923",
-          "2026arxiv260920923f",
-          "2609.20923"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-Averaged JWST Transmission Spectrum"
       },
       {
         "authors": [
@@ -16225,19 +15992,6 @@
       },
       {
         "authors": [
-          "Coria, David R."
-        ],
-        "bibcode": "2026arXiv261108676C",
-        "ids": [
-          "10.48550/arxiv.2611.08676",
-          "2026arxiv261108676c",
-          "2611.08676"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Expanding the Volatile Abundance Inventory for High-Priority K-Dwarf JWST Exoplanet Systems"
-      },
-      {
-        "authors": [
           "Noti, Pascal A."
         ],
         "bibcode": "2026MNRAS.553f1119N",
@@ -23977,19 +23731,6 @@
       },
       {
         "authors": [
-          "Pel{\\'a}ez-Torres, A."
-        ],
-        "bibcode": "2026arXiv261127522P",
-        "ids": [
-          "10.48550/arxiv.2611.27522",
-          "2026arxiv261127522p",
-          "2611.27522"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079"
-      },
-      {
-        "authors": [
           "Piccinini, Giulia"
         ],
         "bibcode": "2026arXiv261120785P",
@@ -28650,6 +28391,94 @@
       "Kolliboyina, Chaitanya",
       "Kumar, Atul"
     ],
+    "citations": 1,
+    "doctype": "software",
+    "doi": "10.5281/zenodo.6430631",
+    "page": null,
+    "page_count": null,
+    "page_range": null,
+    "pub": "Zenodo",
+    "pubdate": "2022-04-10",
+    "title": "tardis-sn/tardis: TARDIS v2022.4.1",
+    "url": "https://ui.adsabs.harvard.edu/abs/2022zndo...6430631K",
+    "volume": null,
+    "year": "2022"
+  },
+  {
+    "arxiv": null,
+    "authors": [
+      "Kerzendorf, Wolfgang",
+      "Sim, Stuart",
+      "Vogl, Christian",
+      "Williamson, Marc",
+      "P{\\'a}ssaro, Ezequiel",
+      "Fl{\\\"o}rs, Andreas",
+      "Camacho, Yssa",
+      "Jan{\\v{c}}auskas, Vytautas",
+      "Harpole, Alice",
+      "N{\\\"o}bauer, Ulrich",
+      "Lietzau, Stefan",
+      "Mishin, Mikhail",
+      "Tsamis, Fotis",
+      "Boyle, Aoife",
+      "Shingles, Luke",
+      "Gupta, Vaibhav",
+      "Desai, Karan",
+      "Klauser, Michael",
+      "Beaujean, Frederik",
+      "Suban-Loewen, Adam",
+      "Heringer, Epson",
+      "Barna, Barnab{\\'a}s",
+      "Gautam, Gaurav",
+      "Fullard, Andrew",
+      "Cawley, Kevin",
+      "Singhal, Jaladh",
+      "Smith, Isaac",
+      "Barbosa, Talytha",
+      "Sondhi, Dhruv",
+      "Patel, Maryam",
+      "Varanasi, Kaushik",
+      "Gillanders, James",
+      "Arya, Atharva",
+      "O'Brien, Jack",
+      "Eweis, Youssef",
+      "Reinecke, Martin",
+      "Bylund, Tomas",
+      "Bentil, Laud",
+      "Savel, Arjun",
+      "Yu, Jenny",
+      "Eguren, Jordi",
+      "Alam, Arib",
+      "Magee, Mark",
+      "Livneh, Ran",
+      "Rajagopalan, Srinath",
+      "Mishra, Sashank",
+      "Reichenbach, John",
+      "Jain, Rinkle",
+      "Floers, Andreas",
+      "Brar, Antreev",
+      "Singh, Sourav",
+      "Talegaonkar, Chinmay",
+      "Kowalski, Nathan",
+      "Selsing, Jonatan",
+      "Sofiatti, Caroline",
+      "Aggarwal, Yash",
+      "Sarafina, Nance",
+      "Patra, Nilesh",
+      "Singh Rathore, Parikshit",
+      "Patel, Pratik",
+      "Sharma, Sampark",
+      "Gupta, Suyash",
+      "Wahi, Ujjwal",
+      "Sandler, Morgan",
+      "Volodin, Dmitry",
+      "Dasgupta, Debajyoti",
+      "Yap, Kevin",
+      "Kharkar, Atharwa",
+      "Nayak U, Ashwin",
+      "Kolliboyina, Chaitanya",
+      "Kumar, Atul"
+    ],
     "citations": 2,
     "doctype": "software",
     "doi": "10.5281/zenodo.6299948",
@@ -28921,19 +28750,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "A homogeneous mass campaign of transiting sub-Neptunes around FGK stars"
-      },
-      {
-        "authors": [
-          "Pel{\\'a}ez-Torres, A."
-        ],
-        "bibcode": "2026arXiv261127522P",
-        "ids": [
-          "10.48550/arxiv.2611.27522",
-          "2026arxiv261127522p",
-          "2611.27522"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079"
       },
       {
         "authors": [
@@ -31824,19 +31640,6 @@
       },
       {
         "authors": [
-          "Ram{\\'\\i}rez, Vanesa"
-        ],
-        "bibcode": "2026arXiv261022338R",
-        "ids": [
-          "10.48550/arxiv.2610.22338",
-          "2026arxiv261022338r",
-          "2610.22338"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Identifying deformed exoplanets with JWST and Ariel: A target selection metric for phase curve observations"
-      },
-      {
-        "authors": [
           "Shulyak, D."
         ],
         "bibcode": "2026A&A...714A.149S",
@@ -33426,6 +33229,94 @@
   {
     "arxiv": null,
     "authors": [
+      "Kerzendorf, Wolfgang",
+      "Sim, Stuart",
+      "Vogl, Christian",
+      "Williamson, Marc",
+      "P{\\'a}ssaro, Ezequiel",
+      "Fl{\\\"o}rs, Andreas",
+      "Camacho, Yssa",
+      "Jan{\\v{c}}auskas, Vytautas",
+      "Harpole, Alice",
+      "N{\\\"o}bauer, Ulrich",
+      "Lietzau, Stefan",
+      "Mishin, Mikhail",
+      "Tsamis, Fotis",
+      "Boyle, Aoife",
+      "Shingles, Luke",
+      "Gupta, Vaibhav",
+      "Desai, Karan",
+      "Klauser, Michael",
+      "Beaujean, Frederik",
+      "Suban-Loewen, Adam",
+      "Heringer, Epson",
+      "Barna, Barnab{\\'a}s",
+      "Nayak U, Ashwin",
+      "Gautam, Gaurav",
+      "Kumar, Atul",
+      "Kharkar, Atharwa",
+      "Yap, Kevin",
+      "Dasgupta, Debajyoti",
+      "Volodin, Dmitry",
+      "Sandler, Morgan",
+      "k, chaitanya",
+      "Patra, Nilesh",
+      "Singh Rathore, Parikshit",
+      "Patel, Pratik",
+      "Sharma, Sampark",
+      "Gupta, Suyash",
+      "Wahi, Ujjwal",
+      "Aggarwal, Yash",
+      "Sarafina, Nance",
+      "Kowalski, Nathan",
+      "Sofiatti, Caroline",
+      "Selsing, Jonatan",
+      "Talegaonkar, Chinmay",
+      "Yu, Jenny",
+      "Brar, Antreev",
+      "Singh, Sourav",
+      "Jain, Rinkle",
+      "Floers, Andreas",
+      "Reichenbach, John",
+      "Mishra, Sashank",
+      "Rajagopalan, Srinath",
+      "Magee, Mark",
+      "Livneh, Ran",
+      "Arya, Atharva",
+      "Alam, Arib",
+      "Sondhi, Dhruv",
+      "Eguren, Jordi",
+      "Bentil, Laud",
+      "Savel, Arjun",
+      "Bylund, Tomas",
+      "Eweis, Youssef",
+      "Reinecke, Martin",
+      "O'Brien, Jack",
+      "Gillanders, James",
+      "Varanasi, Kaushik",
+      "Patel, Maryam",
+      "Barbosa, Talytha",
+      "Smith, Isaac",
+      "Singhal, Jaladh",
+      "Cawley, Kevin",
+      "Fullard, Andrew"
+    ],
+    "citations": 1,
+    "doctype": "software",
+    "doi": "10.5281/zenodo.5034859",
+    "page": null,
+    "page_count": null,
+    "page_range": null,
+    "pub": "Zenodo",
+    "pubdate": "2021-06-27",
+    "title": "tardis-sn/tardis: TARDIS v3.0.dev4019",
+    "url": "https://ui.adsabs.harvard.edu/abs/2021zndo...5034859K",
+    "volume": null,
+    "year": "2021"
+  },
+  {
+    "arxiv": null,
+    "authors": [
       "Foreman-Mackey, Dan",
       "Savel, Arjun",
       "Luger, Rodrigo",
@@ -33514,6 +33405,94 @@
     "pubdate": "2021-06-21",
     "title": "exoplanet: Gradient-based probabilistic inference for exoplanet data {\\&} other astronomical time series",
     "url": "https://ui.adsabs.harvard.edu/abs/2021zndo...5834934F",
+    "volume": null,
+    "year": "2021"
+  },
+  {
+    "arxiv": null,
+    "authors": [
+      "Kerzendorf, Wolfgang",
+      "Sim, Stuart",
+      "Vogl, Christian",
+      "Williamson, Marc",
+      "P{\\'a}ssaro, Ezequiel",
+      "Fl{\\\"o}rs, Andreas",
+      "Camacho, Yssa",
+      "Jan{\\v{c}}auskas, Vytautas",
+      "Harpole, Alice",
+      "N{\\\"o}bauer, Ulrich",
+      "Lietzau, Stefan",
+      "Mishin, Mikhail",
+      "Tsamis, Fotis",
+      "Boyle, Aoife",
+      "Shingles, Luke",
+      "Gupta, Vaibhav",
+      "Desai, Karan",
+      "Klauser, Michael",
+      "Beaujean, Frederik",
+      "Suban-Loewen, Adam",
+      "Heringer, Epson",
+      "Barna, Barnab{\\'a}s",
+      "Nayak U, Ashwin",
+      "Gautam, Gaurav",
+      "Kumar, Atul",
+      "Kharkar, Atharwa",
+      "Yap, Kevin",
+      "Dasgupta, Debajyoti",
+      "Volodin, Dmitry",
+      "Sandler, Morgan",
+      "k, chaitanya",
+      "Patra, Nilesh",
+      "Singh Rathore, Parikshit",
+      "Patel, Pratik",
+      "Sharma, Sampark",
+      "Gupta, Suyash",
+      "Wahi, Ujjwal",
+      "Aggarwal, Yash",
+      "Sarafina, Nance",
+      "Kowalski, Nathan",
+      "Sofiatti, Caroline",
+      "Selsing, Jonatan",
+      "Talegaonkar, Chinmay",
+      "Yu, Jenny",
+      "Brar, Antreev",
+      "Singh, Sourav",
+      "Jain, Rinkle",
+      "Floers, Andreas",
+      "Reichenbach, John",
+      "Mishra, Sashank",
+      "Rajagopalan, Srinath",
+      "Magee, Mark",
+      "Livneh, Ran",
+      "Arya, Atharva",
+      "Alam, Arib",
+      "Sondhi, Dhruv",
+      "Eguren, Jordi",
+      "Bentil, Laud",
+      "Savel, Arjun",
+      "Bylund, Tomas",
+      "Eweis, Youssef",
+      "Reinecke, Martin",
+      "O'Brien, Jack",
+      "Gillanders, James",
+      "Varanasi, Kaushik",
+      "Patel, Maryam",
+      "Barbosa, Talytha",
+      "Smith, Isaac",
+      "Singhal, Jaladh",
+      "Cawley, Kevin",
+      "Fullard, Andrew"
+    ],
+    "citations": 2,
+    "doctype": "software",
+    "doi": "10.5281/zenodo.4995779",
+    "page": null,
+    "page_count": null,
+    "page_range": null,
+    "pub": "Zenodo",
+    "pubdate": "2021-06-20",
+    "title": "tardis-sn/tardis: TARDIS v3.0.dev4010",
+    "url": "https://ui.adsabs.harvard.edu/abs/2021zndo...4995779K",
     "volume": null,
     "year": "2021"
   },
@@ -33633,19 +33612,6 @@
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "A TESS Disappearing Act: The Vanishing Transits of TOI-2535 b"
-      },
-      {
-        "authors": [
-          "Kanodia, Shubham"
-        ],
-        "bibcode": "2026arXiv261115537K",
-        "ids": [
-          "10.48550/arxiv.2611.15537",
-          "2026arxiv261115537k",
-          "2611.15537"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "A Joint Study of Epoch Astrometry and Radial Velocities of Gaia-4b"
       },
       {
         "authors": [
@@ -38348,19 +38314,6 @@
       },
       {
         "authors": [
-          "Pel{\\'a}ez-Torres, A."
-        ],
-        "bibcode": "2026arXiv261127522P",
-        "ids": [
-          "10.48550/arxiv.2611.27522",
-          "2026arxiv261127522p",
-          "2611.27522"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The First Adolescent Super-Earth-Sized Multi-Planet System Around an M Dwarf: TOI-2079"
-      },
-      {
-        "authors": [
           "Salazar, William B."
         ],
         "bibcode": "2026PASP..138i4210S",
@@ -39225,19 +39178,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "TOI-4616 b: an Earth-sized planet transiting a nearby M4 dwarf"
-      },
-      {
-        "authors": [
-          "Srivastava, Avidaan"
-        ],
-        "bibcode": "2026arXiv260917792S",
-        "ids": [
-          "10.48550/arxiv.2609.17792",
-          "2026arxiv260917792s",
-          "2609.17792"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Uncovering temperate worlds: an updated look at the K2-3 system with ESPRESSO"
       },
       {
         "authors": [
@@ -40636,6 +40576,79 @@
     "title": "A super-Earth and a sub-Neptune orbiting the bright, quiet M3 dwarf TOI-1266",
     "url": "https://ui.adsabs.harvard.edu/abs/2020A&A...642A..49D",
     "volume": "642",
+    "year": "2020"
+  },
+  {
+    "arxiv": null,
+    "authors": [
+      "Kerzendorf, Wolfgang",
+      "Sim, Stuart",
+      "Vogl, Christian",
+      "Williamson, Marc",
+      "P{\\'a}ssaro, Ezequiel",
+      "Fl{\\\"o}rs, Andreas",
+      "Camacho, Yssa",
+      "Jan{\\v{c}}auskas, Vytautas",
+      "Harpole, Alice",
+      "N{\\\"o}bauer, Ulrich",
+      "Lietzau, Stefan",
+      "Mishin, Mikhail",
+      "Tsamis, Fotis",
+      "Boyle, Aoife",
+      "Shingles, Luke",
+      "Gupta, Vaibhav",
+      "Desai, Karan",
+      "Klauser, Michael",
+      "Beaujean, Frederik",
+      "Suban-Loewen, Adam",
+      "Heringer, Epson",
+      "Barna, Barnab{\\'a}s",
+      "Gautam, Gaurav",
+      "Barbosa, Talytha",
+      "Patel, Maryam",
+      "Varanasi, Kaushik",
+      "Eweis, Youssef",
+      "Reinecke, Martin",
+      "Bylund, Tomas",
+      "Bentil, Laud",
+      "Eguren, Jordi",
+      "Livneh, Ran",
+      "Singhal, Jaladh",
+      "O'Brien, Jack",
+      "Rajagopalan, Srinath",
+      "Jain, Rinkle",
+      "Reichenbach, John",
+      "Mishra, Sashank",
+      "Singh, Sourav",
+      "Sofiatti, Caroline",
+      "Selsing, Jonatan",
+      "Kowalski, Nathan",
+      "Savel, Arjun",
+      "Talegaonkar, Chinmay",
+      "Patel, Pratik",
+      "Patra, Nilesh",
+      "Nayak, Ashwin",
+      "Kumar, Atul",
+      "Sarafina, Nance",
+      "Gillanders, James",
+      "Sharma, Sampark",
+      "Wahi, Ujjwal",
+      "Dasgupta, Debajyoti",
+      "Magee, Mark",
+      "Yap, Kevin",
+      "Gupta, Suyash"
+    ],
+    "citations": 1,
+    "doctype": "software",
+    "doi": "10.5281/zenodo.3987472",
+    "page": null,
+    "page_count": null,
+    "page_range": null,
+    "pub": "Zenodo",
+    "pubdate": "2020-08-16",
+    "title": "tardis-sn/tardis: TARDIS v3.0.dev3500",
+    "url": "https://ui.adsabs.harvard.edu/abs/2020zndo...3987472K",
+    "volume": null,
     "year": "2020"
   },
   {
