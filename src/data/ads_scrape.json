@@ -252,7 +252,47 @@
     "year": "2026"
   },
   {
-    "arxiv": null,
+    "arxiv": "2609.20923",
+    "authors": [
+      "Fairnington, Tyler R.",
+      "Radica, Michael",
+      "Zhang, Michael",
+      "Kempton, Eliza M.-R.",
+      "Bean, Jacob L.",
+      "Ahrer, Eva-Maria",
+      "Savel, Arjun B.",
+      "D'Andrea, Pascal S."
+    ],
+    "citations": 1,
+    "citing": [
+      {
+        "authors": [
+          "Zhang, Michael"
+        ],
+        "bibcode": "2026arXiv261126680Z",
+        "ids": [
+          "10.48550/arxiv.2611.26680",
+          "2026arxiv261126680z",
+          "2611.26680"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "PLATON 7: An ultra-fast exoplanet atmospheric retrieval code"
+      }
+    ],
+    "doctype": "article",
+    "doi": "10.3847/2041-8213/aec925",
+    "page": "L35",
+    "page_count": 12,
+    "page_range": null,
+    "pub": "The Astrophysical Journal Letters",
+    "pubdate": "2026-12-00",
+    "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-averaged JWST Transmission Spectrum",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1013L..35F",
+    "volume": "1013",
+    "year": "2026"
+  },
+  {
+    "arxiv": "2611.41912",
     "authors": [
       "Holmberg, M{\\r{a}}ns",
       "Espinoza, N{\\'e}stor",
@@ -285,31 +325,6 @@
     "pubdate": "2026-12-00",
     "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b",
     "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1013L..45H",
-    "volume": "1013",
-    "year": "2026"
-  },
-  {
-    "arxiv": null,
-    "authors": [
-      "Fairnington, Tyler R.",
-      "Radica, Michael",
-      "Zhang, Michael",
-      "Kempton, Eliza M.-R.",
-      "Bean, Jacob L.",
-      "Ahrer, Eva-Maria",
-      "Savel, Arjun B.",
-      "D'Andrea, Pascal S."
-    ],
-    "citations": 0,
-    "doctype": "article",
-    "doi": "10.3847/2041-8213/aec925",
-    "page": "L35",
-    "page_count": 12,
-    "page_range": null,
-    "pub": "The Astrophysical Journal Letters",
-    "pubdate": "2026-12-00",
-    "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-averaged JWST Transmission Spectrum",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1013L..35F",
     "volume": "1013",
     "year": "2026"
   },
@@ -714,6 +729,21 @@
     "citing": [
       {
         "authors": [
+          "Fairnington, Tyler R."
+        ],
+        "bibcode": "2026ApJ..1013L..35F",
+        "ids": [
+          "10.3847/2041-8213/aec925",
+          "10.48550/arxiv.2609.20923",
+          "2026apj..1013l..35f",
+          "2026arxiv260920923f",
+          "2609.20923"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-averaged JWST Transmission Spectrum"
+      },
+      {
+        "authors": [
           "Nicholls, Harrison"
         ],
         "bibcode": "2026arXiv260725845N",
@@ -792,7 +822,7 @@
       "de Wit, J.",
       "Lang, F. Zong"
     ],
-    "citations": 3,
+    "citations": 2,
     "citing": [
       {
         "authors": [
@@ -801,7 +831,10 @@
         "bibcode": "2026ApJ..1013L..26P",
         "ids": [
           "10.3847/2041-8213/aec4dc",
-          "2026apj..1013l..26p"
+          "10.48550/arxiv.2611.27522",
+          "2026apj..1013l..26p",
+          "2026arxiv261127522p",
+          "2611.27522"
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "The First Adolescent Super-Earth-sized Multiplanet System around an M Dwarf: TOI-2079"
@@ -1107,7 +1140,7 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 6,
+    "citations": 4,
     "citing": [
       {
         "authors": [
@@ -1147,22 +1180,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
-      },
-      {
-        "authors": [
-          "Madurga-Favieres, Cristina"
-        ],
-        "bibcode": "2026MNRAS.550g1273M",
-        "ids": [
-          "10.1093/mnras/stag1273",
-          "10.48550/arxiv.2607.20643",
-          "2026arxiv260720643m",
-          "2026mnras.550g1273m",
-          "2026mnras.tmp.1201m",
-          "2607.20643"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "Evidence for a giant companion orbiting Tabby's star"
       },
       {
         "authors": [
@@ -1370,8 +1387,39 @@
       "Zambelli, Roberto",
       "Ziegler, Carl"
     ],
-    "citations": 2,
+    "citations": 3,
     "citing": [
+      {
+        "authors": [
+          "Srivastava, Avidaan"
+        ],
+        "bibcode": "2026A&A...716L...9S",
+        "ids": [
+          "10.1051/0004-6361/202663098",
+          "10.48550/arxiv.2609.17792",
+          "2026a&a...716l...9s",
+          "2026arxiv260917792s",
+          "2609.17792"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Uncovering temperate worlds: An updated look at the K2-3 system with ESPRESSO"
+      },
+      {
+        "authors": [
+          "Madurga-Favieres, Cristina"
+        ],
+        "bibcode": "2026MNRAS.550g1273M",
+        "ids": [
+          "10.1093/mnras/stag1273",
+          "10.48550/arxiv.2607.20643",
+          "2026arxiv260720643m",
+          "2026mnras.550g1273m",
+          "2026mnras.tmp.1201m",
+          "2607.20643"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Evidence for a giant companion orbiting Tabby's star"
+      },
       {
         "authors": [
           "Hansen, Brad"
@@ -1765,6 +1813,21 @@
     ],
     "citations": 34,
     "citing": [
+      {
+        "authors": [
+          "Young, Edward D."
+        ],
+        "bibcode": "2026ApJ..1013..191Y",
+        "ids": [
+          "10.3847/1538-4357/aec42d",
+          "10.48550/arxiv.2608.14518",
+          "2026apj..1013..191y",
+          "2026arxiv260814518y",
+          "2608.14518"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Hydrogen Engulfment into Sub-Neptune Cores through Magma Ocean Convective Surface Renewal"
+      },
       {
         "authors": [
           "Morf, Luca"
@@ -2885,7 +2948,7 @@
       "Van Zandt, Judah",
       "Ziegler, Carl"
     ],
-    "citations": 16,
+    "citations": 15,
     "citing": [
       {
         "authors": [
@@ -2894,7 +2957,10 @@
         "bibcode": "2026NatAs.tmp..264G",
         "ids": [
           "10.1038/s41550-026-03012-3",
-          "2026natas.tmp..264g"
+          "10.48550/arxiv.2512.13773",
+          "2025arxiv251213773g",
+          "2026natas.tmp..264g",
+          "2512.13773"
         ],
         "pub": "Nature Astronomy",
         "title": "Substantial hot Jupiter formation through galactic perturbations of old wide binary stars"
@@ -3365,7 +3431,7 @@
       "Fortney, Jonathan J.",
       "de Azevedo Silva, Tom{\\'a}s"
     ],
-    "citations": 8,
+    "citations": 7,
     "citing": [
       {
         "authors": [
@@ -3374,7 +3440,10 @@
         "bibcode": "2026ApJ..1013..184C",
         "ids": [
           "10.3847/1538-4357/aebe31",
-          "2026apj..1013..184c"
+          "10.48550/arxiv.2611.08676",
+          "2026apj..1013..184c",
+          "2026arxiv261108676c",
+          "2611.08676"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Expanding the Volatile Abundance Inventory for High-priority K Dwarf JWST Exoplanet Systems"
@@ -3612,6 +3681,21 @@
     ],
     "citations": 8,
     "citing": [
+      {
+        "authors": [
+          "Holmberg, M{\\r{a}}ns"
+        ],
+        "bibcode": "2026ApJ..1013L..45H",
+        "ids": [
+          "10.3847/2041-8213/aec87f",
+          "10.48550/arxiv.2611.41912",
+          "2026apj..1013l..45h",
+          "2026arxiv261141912h",
+          "2611.41912"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b"
+      },
       {
         "authors": [
           "Fromont, Emeline F."
@@ -5165,7 +5249,7 @@
       "Rauscher, Emily",
       "Wardenier, Joost P."
     ],
-    "citations": 4,
+    "citations": 3,
     "citing": [
       {
         "authors": [
@@ -5174,7 +5258,10 @@
         "bibcode": "2026ApJ..1013..184C",
         "ids": [
           "10.3847/1538-4357/aebe31",
-          "2026apj..1013..184c"
+          "10.48550/arxiv.2611.08676",
+          "2026apj..1013..184c",
+          "2026arxiv261108676c",
+          "2611.08676"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Expanding the Volatile Abundance Inventory for High-priority K Dwarf JWST Exoplanet Systems"
@@ -5457,7 +5544,7 @@
       "Meyer, Michael",
       "Monnier, John"
     ],
-    "citations": 49,
+    "citations": 48,
     "citing": [
       {
         "authors": [
@@ -5466,7 +5553,10 @@
         "bibcode": "2026ApJ..1013..184C",
         "ids": [
           "10.3847/1538-4357/aebe31",
-          "2026apj..1013..184c"
+          "10.48550/arxiv.2611.08676",
+          "2026apj..1013..184c",
+          "2026arxiv261108676c",
+          "2611.08676"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Expanding the Volatile Abundance Inventory for High-priority K Dwarf JWST Exoplanet Systems"
@@ -6517,7 +6607,7 @@
       "Ziegler, C.",
       "Zou, Y."
     ],
-    "citations": 19,
+    "citations": 18,
     "citing": [
       {
         "authors": [
@@ -6526,7 +6616,10 @@
         "bibcode": "2026ApJ..1013L..26P",
         "ids": [
           "10.3847/2041-8213/aec4dc",
-          "2026apj..1013l..26p"
+          "10.48550/arxiv.2611.27522",
+          "2026apj..1013l..26p",
+          "2026arxiv261127522p",
+          "2611.27522"
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "The First Adolescent Super-Earth-sized Multiplanet System around an M Dwarf: TOI-2079"
@@ -7339,12 +7432,44 @@
         "bibcode": "2027MNRAS.554g2060Z",
         "ids": [
           "10.1093/mnras/stag2060",
+          "10.48550/arxiv.2610.33643",
+          "2026arxiv261033643z",
           "2026mnras.tmp.1897z",
           "2027mnras.554g2060z",
           "2610.33643"
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "Spatial variability of CH<SUB>4</SUB>-to-CO conversion pathways in irradiated gas giant atmospheres: implications for chemical relaxation and 1D quench schemes"
+      },
+      {
+        "authors": [
+          "Holmberg, M{\\r{a}}ns"
+        ],
+        "bibcode": "2026ApJ..1013L..45H",
+        "ids": [
+          "10.3847/2041-8213/aec87f",
+          "10.48550/arxiv.2611.41912",
+          "2026apj..1013l..45h",
+          "2026arxiv261141912h",
+          "2611.41912"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b"
+      },
+      {
+        "authors": [
+          "Fairnington, Tyler R."
+        ],
+        "bibcode": "2026ApJ..1013L..35F",
+        "ids": [
+          "10.3847/2041-8213/aec925",
+          "10.48550/arxiv.2609.20923",
+          "2026apj..1013l..35f",
+          "2026arxiv260920923f",
+          "2609.20923"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "Recovering the Morning and Evening Limbs of WASP-94Ab from Its Limb-averaged JWST Transmission Spectrum"
       },
       {
         "authors": [
@@ -7492,19 +7617,6 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "JWST MEP-A World Under Spotty Starlight: Detection of CO<SUB>2</SUB> and H<SUB>2</SUB>O in the Hot Saturn WASP-52b with JWST NIRSpec G395H"
-      },
-      {
-        "authors": [
-          "Barstow, Joanna K."
-        ],
-        "bibcode": "2026LRCA...12....6B",
-        "ids": [
-          "10.1007/s41115-026-00031-9",
-          "2026lrca...12....6b",
-          "2026lrca...12....6k"
-        ],
-        "pub": "Living Reviews in Computational Astrophysics",
-        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -8383,8 +8495,23 @@
       "Line, Michael",
       "Nixon, Matt"
     ],
-    "citations": 83,
+    "citations": 84,
     "citing": [
+      {
+        "authors": [
+          "Holmberg, M{\\r{a}}ns"
+        ],
+        "bibcode": "2026ApJ..1013L..45H",
+        "ids": [
+          "10.3847/2041-8213/aec87f",
+          "10.48550/arxiv.2611.41912",
+          "2026apj..1013l..45h",
+          "2026arxiv261141912h",
+          "2611.41912"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b"
+      },
       {
         "authors": [
           "S{\\'a}nchez-L{\\'o}pez, A."
@@ -11609,195 +11736,6 @@
     "year": "2024"
   },
   {
-    "arxiv": "2401.11879",
-    "authors": [
-      "Parviainen, H.",
-      "Murgas, F.",
-      "Esparza-Borges, E.",
-      "Pel{\\'a}ez-Torres, A.",
-      "Palle, E.",
-      "Luque, R.",
-      "Zapatero-Osorio, M. R.",
-      "Korth, J.",
-      "Fukui, A.",
-      "Narita, N.",
-      "Collins, K. A.",
-      "B{\\'e}jar, V. J. S.",
-      "Morello, G.",
-      "Monelli, M.",
-      "Garcia, N. Abreu",
-      "Chen, G.",
-      "Crouzet, N.",
-      "de Leon, J. P.",
-      "Isogai, K.",
-      "Kagetani, T.",
-      "Kawauchi, K.",
-      "Klagyivik, P.",
-      "Kodama, T.",
-      "Kusakabe, N.",
-      "Livingston, J. H.",
-      "Meni, P.",
-      "Mori, M.",
-      "Nowak, G.",
-      "Tamura, M.",
-      "Terada, Y.",
-      "Watanabe, N.",
-      "Ciardi, D. R.",
-      "Lund, M. B.",
-      "Christiansen, J. L.",
-      "Dressing, C. D.",
-      "Giacalone, S.",
-      "Savel, A. B.",
-      "Hirsch, L.",
-      "Parsons, S. G.",
-      "Brown, P.",
-      "Collins, K. I.",
-      "Barkaoui, K.",
-      "Timmermans, M.",
-      "Ghachoui, M.",
-      "Soubkiou, A.",
-      "Benkhaldoun, Z.",
-      "McDermott, S.",
-      "Pritchard, T.",
-      "Rowden, P.",
-      "Striegel, S.",
-      "Gan, T.",
-      "Horne, K.",
-      "Jensen, E. L. N.",
-      "Schwarz, R. P.",
-      "Shporer, A.",
-      "Srdoc, G.",
-      "Seager, S.",
-      "Winn, J. N.",
-      "Jenkins, J. M.",
-      "Ricker, G.",
-      "Vanderspek, R.",
-      "Dragomir, D."
-    ],
-    "citations": 7,
-    "citing": [
-      {
-        "authors": [
-          "Lockley, Isobel S."
-        ],
-        "bibcode": "2026MNRAS.tmp.2187L",
-        "ids": [
-          "10.1093/mnras/stag2376",
-          "10.48550/arxiv.2612.13499",
-          "2026arxiv261213499l",
-          "2026mnras.tmp.2187l",
-          "2612.13499"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes"
-      },
-      {
-        "authors": [
-          "Decocq, Emeline"
-        ],
-        "bibcode": "2026AJ....171..316D",
-        "ids": [
-          "10.3847/1538-3881/ae5486",
-          "10.48550/arxiv.2605.10427",
-          "2026aj....171..316d",
-          "2026arxiv260510427d",
-          "2605.10427"
-        ],
-        "pub": "The Astronomical Journal",
-        "title": "Comparing Results from Two Uniform Phase-curve Surveys"
-      },
-      {
-        "authors": [
-          "Jiang, Chengzi"
-        ],
-        "bibcode": "2026MNRAS.547ag367J",
-        "ids": [
-          "10.1093/mnras/stag367",
-          "10.48550/arxiv.2512.06817",
-          "2025arxiv251206817j",
-          "2026mnras.547ag367j",
-          "2026mnras.547g.367j",
-          "2026mnras.tmp..333j",
-          "2512.06817"
-        ],
-        "pub": "Monthly Notices of the Royal Astronomical Society",
-        "title": "Multicolour validation of two temperate mini-Neptunes around M-dwarf habitable zones"
-      },
-      {
-        "authors": [
-          "Ikuta, Kai"
-        ],
-        "bibcode": "2025PASJ...77.1101I",
-        "ids": [
-          "10.1093/pasj/psaf090",
-          "10.48550/arxiv.2507.16222",
-          "2025arxiv250716222i",
-          "2025pasj...77.1101i",
-          "2025pasj..tmp...95i",
-          "2507.16222"
-        ],
-        "pub": "Publications of the Astronomical Society of Japan",
-        "title": "The mass of TOI-654 b: A short-period sub-Neptune transiting a mid-M dwarf"
-      },
-      {
-        "authors": [
-          "Han, Te"
-        ],
-        "bibcode": "2025ApJ...988L...4H",
-        "ids": [
-          "10.3847/2041-8213/ade794",
-          "10.48550/arxiv.2506.19985",
-          "2025apj...988l...4h",
-          "2025arxiv250619985h",
-          "2506.19985"
-        ],
-        "pub": "The Astrophysical Journal Letters",
-        "title": "Hundreds of TESS Exoplanets Might Be Larger than We Thought"
-      },
-      {
-        "authors": [
-          "Melton, Elizabeth J."
-        ],
-        "bibcode": "2024AJ....168..271M",
-        "ids": [
-          "10.3847/1538-3881/ad8355",
-          "10.48550/arxiv.2302.06744",
-          "2023arxiv230206744m",
-          "2024aj....168..271m",
-          "2302.06744"
-        ],
-        "pub": "The Astronomical Journal",
-        "title": "DIAmante TESS AutoRegressive Planet Search (DTARPS). III. Understanding the DTARPS-S Candidate Transiting Planet Catalogs"
-      },
-      {
-        "authors": [
-          "Pel{\\'a}ez-Torres, A."
-        ],
-        "bibcode": "2024A&A...690A..62P",
-        "ids": [
-          "10.1051/0004-6361/202347251",
-          "10.48550/arxiv.2409.07400",
-          "2024a&a...690a..62p",
-          "2024arxiv240907400p",
-          "2409.07400"
-        ],
-        "pub": "Astronomy and Astrophysics",
-        "title": "Validation of up to seven TESS planet candidates through multi-colour transit photometry using MuSCAT2 data"
-      }
-    ],
-    "doctype": "article",
-    "doi": "10.1051/0004-6361/202347431",
-    "page": "A170",
-    "page_count": 13,
-    "page_range": null,
-    "pub": "Astronomy and Astrophysics",
-    "pubdate": "2024-03-00",
-    "title": "TOI-2266 b: A keystone super-Earth at the edge of the M dwarf radius valley",
-    "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...683A.170P",
-    "volume": "683",
-    "year": "2024"
-  },
-  {
     "arxiv": "2310.17751",
     "authors": [
       "Tsai, Shang-Min",
@@ -11820,6 +11758,8 @@
         "bibcode": "2027MNRAS.554g2060Z",
         "ids": [
           "10.1093/mnras/stag2060",
+          "10.48550/arxiv.2610.33643",
+          "2026arxiv261033643z",
           "2026mnras.tmp.1897z",
           "2027mnras.554g2060z",
           "2610.33643"
@@ -12272,6 +12212,195 @@
     "title": "Global Chemical Transport on Hot Jupiters: Insights from the 2D VULCAN Photochemical Model",
     "url": "https://ui.adsabs.harvard.edu/abs/2024ApJ...963...41T",
     "volume": "963",
+    "year": "2024"
+  },
+  {
+    "arxiv": "2401.11879",
+    "authors": [
+      "Parviainen, H.",
+      "Murgas, F.",
+      "Esparza-Borges, E.",
+      "Pel{\\'a}ez-Torres, A.",
+      "Palle, E.",
+      "Luque, R.",
+      "Zapatero-Osorio, M. R.",
+      "Korth, J.",
+      "Fukui, A.",
+      "Narita, N.",
+      "Collins, K. A.",
+      "B{\\'e}jar, V. J. S.",
+      "Morello, G.",
+      "Monelli, M.",
+      "Garcia, N. Abreu",
+      "Chen, G.",
+      "Crouzet, N.",
+      "de Leon, J. P.",
+      "Isogai, K.",
+      "Kagetani, T.",
+      "Kawauchi, K.",
+      "Klagyivik, P.",
+      "Kodama, T.",
+      "Kusakabe, N.",
+      "Livingston, J. H.",
+      "Meni, P.",
+      "Mori, M.",
+      "Nowak, G.",
+      "Tamura, M.",
+      "Terada, Y.",
+      "Watanabe, N.",
+      "Ciardi, D. R.",
+      "Lund, M. B.",
+      "Christiansen, J. L.",
+      "Dressing, C. D.",
+      "Giacalone, S.",
+      "Savel, A. B.",
+      "Hirsch, L.",
+      "Parsons, S. G.",
+      "Brown, P.",
+      "Collins, K. I.",
+      "Barkaoui, K.",
+      "Timmermans, M.",
+      "Ghachoui, M.",
+      "Soubkiou, A.",
+      "Benkhaldoun, Z.",
+      "McDermott, S.",
+      "Pritchard, T.",
+      "Rowden, P.",
+      "Striegel, S.",
+      "Gan, T.",
+      "Horne, K.",
+      "Jensen, E. L. N.",
+      "Schwarz, R. P.",
+      "Shporer, A.",
+      "Srdoc, G.",
+      "Seager, S.",
+      "Winn, J. N.",
+      "Jenkins, J. M.",
+      "Ricker, G.",
+      "Vanderspek, R.",
+      "Dragomir, D."
+    ],
+    "citations": 7,
+    "citing": [
+      {
+        "authors": [
+          "Lockley, Isobel S."
+        ],
+        "bibcode": "2026MNRAS.tmp.2187L",
+        "ids": [
+          "10.1093/mnras/stag2376",
+          "10.48550/arxiv.2612.13499",
+          "2026arxiv261213499l",
+          "2026mnras.tmp.2187l",
+          "2612.13499"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "To be or not to be a Planet: multi-wavelength verification of deep desert Neptunes"
+      },
+      {
+        "authors": [
+          "Decocq, Emeline"
+        ],
+        "bibcode": "2026AJ....171..316D",
+        "ids": [
+          "10.3847/1538-3881/ae5486",
+          "10.48550/arxiv.2605.10427",
+          "2026aj....171..316d",
+          "2026arxiv260510427d",
+          "2605.10427"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "Comparing Results from Two Uniform Phase-curve Surveys"
+      },
+      {
+        "authors": [
+          "Jiang, Chengzi"
+        ],
+        "bibcode": "2026MNRAS.547ag367J",
+        "ids": [
+          "10.1093/mnras/stag367",
+          "10.48550/arxiv.2512.06817",
+          "2025arxiv251206817j",
+          "2026mnras.547ag367j",
+          "2026mnras.547g.367j",
+          "2026mnras.tmp..333j",
+          "2512.06817"
+        ],
+        "pub": "Monthly Notices of the Royal Astronomical Society",
+        "title": "Multicolour validation of two temperate mini-Neptunes around M-dwarf habitable zones"
+      },
+      {
+        "authors": [
+          "Ikuta, Kai"
+        ],
+        "bibcode": "2025PASJ...77.1101I",
+        "ids": [
+          "10.1093/pasj/psaf090",
+          "10.48550/arxiv.2507.16222",
+          "2025arxiv250716222i",
+          "2025pasj...77.1101i",
+          "2025pasj..tmp...95i",
+          "2507.16222"
+        ],
+        "pub": "Publications of the Astronomical Society of Japan",
+        "title": "The mass of TOI-654 b: A short-period sub-Neptune transiting a mid-M dwarf"
+      },
+      {
+        "authors": [
+          "Han, Te"
+        ],
+        "bibcode": "2025ApJ...988L...4H",
+        "ids": [
+          "10.3847/2041-8213/ade794",
+          "10.48550/arxiv.2506.19985",
+          "2025apj...988l...4h",
+          "2025arxiv250619985h",
+          "2506.19985"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "Hundreds of TESS Exoplanets Might Be Larger than We Thought"
+      },
+      {
+        "authors": [
+          "Melton, Elizabeth J."
+        ],
+        "bibcode": "2024AJ....168..271M",
+        "ids": [
+          "10.3847/1538-3881/ad8355",
+          "10.48550/arxiv.2302.06744",
+          "2023arxiv230206744m",
+          "2024aj....168..271m",
+          "2302.06744"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "DIAmante TESS AutoRegressive Planet Search (DTARPS). III. Understanding the DTARPS-S Candidate Transiting Planet Catalogs"
+      },
+      {
+        "authors": [
+          "Pel{\\'a}ez-Torres, A."
+        ],
+        "bibcode": "2024A&A...690A..62P",
+        "ids": [
+          "10.1051/0004-6361/202347251",
+          "10.48550/arxiv.2409.07400",
+          "2024a&a...690a..62p",
+          "2024arxiv240907400p",
+          "2409.07400"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Validation of up to seven TESS planet candidates through multi-colour transit photometry using MuSCAT2 data"
+      }
+    ],
+    "doctype": "article",
+    "doi": "10.1051/0004-6361/202347431",
+    "page": "A170",
+    "page_count": 13,
+    "page_range": null,
+    "pub": "Astronomy and Astrophysics",
+    "pubdate": "2024-03-00",
+    "title": "TOI-2266 b: A keystone super-Earth at the edge of the M dwarf radius valley",
+    "url": "https://ui.adsabs.harvard.edu/abs/2024A&A...683A.170P",
+    "volume": "683",
     "year": "2024"
   },
   {
@@ -15862,7 +15991,7 @@
       "Welbanks, Luis",
       "McGill, Peter"
     ],
-    "citations": 192,
+    "citations": 191,
     "citing": [
       {
         "authors": [
@@ -15871,7 +16000,10 @@
         "bibcode": "2026ApJ..1013..184C",
         "ids": [
           "10.3847/1538-4357/aebe31",
-          "2026apj..1013..184c"
+          "10.48550/arxiv.2611.08676",
+          "2026apj..1013..184c",
+          "2026arxiv261108676c",
+          "2611.08676"
         ],
         "pub": "The Astrophysical Journal",
         "title": "Expanding the Volatile Abundance Inventory for High-priority K Dwarf JWST Exoplanet Systems"
@@ -23724,7 +23856,10 @@
         "bibcode": "2026ApJ..1013L..26P",
         "ids": [
           "10.3847/2041-8213/aec4dc",
-          "2026apj..1013l..26p"
+          "10.48550/arxiv.2611.27522",
+          "2026apj..1013l..26p",
+          "2026arxiv261127522p",
+          "2611.27522"
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "The First Adolescent Super-Earth-sized Multiplanet System around an M Dwarf: TOI-2079"
@@ -25932,6 +26067,21 @@
     "citing": [
       {
         "authors": [
+          "Holmberg, M{\\r{a}}ns"
+        ],
+        "bibcode": "2026ApJ..1013L..45H",
+        "ids": [
+          "10.3847/2041-8213/aec87f",
+          "10.48550/arxiv.2611.41912",
+          "2026apj..1013l..45h",
+          "2026arxiv261141912h",
+          "2611.41912"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b"
+      },
+      {
+        "authors": [
           "S{\\'a}nchez-L{\\'o}pez, A."
         ],
         "bibcode": "2026A&A...716A..27S",
@@ -25957,19 +26107,6 @@
         ],
         "pub": "Nature Astronomy",
         "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST"
-      },
-      {
-        "authors": [
-          "Barstow, Joanna K."
-        ],
-        "bibcode": "2026LRCA...12....6B",
-        "ids": [
-          "10.1007/s41115-026-00031-9",
-          "2026lrca...12....6b",
-          "2026lrca...12....6k"
-        ],
-        "pub": "Living Reviews in Computational Astrophysics",
-        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -28166,31 +28303,6 @@
   {
     "arxiv": null,
     "authors": [
-      "Mayo, Andrew W.",
-      "Harada, Caleb",
-      "Dressing, Courtney",
-      "Dholakia, Shashank",
-      "Dholakia, Shishir",
-      "Giacalone, Steven",
-      "Savel, Arjun",
-      "Turtelboom, Emma"
-    ],
-    "citations": 0,
-    "doctype": "abstract",
-    "doi": null,
-    "page": "102.244",
-    "page_count": null,
-    "page_range": null,
-    "pub": "Bulletin of the American Astronomical Society",
-    "pubdate": "2022-06-00",
-    "title": "Enriching Our View of Multiplanet Systems Using TESS",
-    "url": "https://ui.adsabs.harvard.edu/abs/2022BAAS...54e.244M",
-    "volume": "54",
-    "year": "2022"
-  },
-  {
-    "arxiv": null,
-    "authors": [
       "Rasmussen, Kaitlin C.",
       "Rahman, Fahin",
       "Beltz, Hayley",
@@ -28215,6 +28327,31 @@
     "pubdate": "2022-06-00",
     "title": "Simulating the Exoplanet Atmosphere Detections of Today and Tomorrow with the All-Purpose Carrie Spectrograph Simulator",
     "url": "https://ui.adsabs.harvard.edu/abs/2022BAAS...54e.331R",
+    "volume": "54",
+    "year": "2022"
+  },
+  {
+    "arxiv": null,
+    "authors": [
+      "Mayo, Andrew W.",
+      "Harada, Caleb",
+      "Dressing, Courtney",
+      "Dholakia, Shashank",
+      "Dholakia, Shishir",
+      "Giacalone, Steven",
+      "Savel, Arjun",
+      "Turtelboom, Emma"
+    ],
+    "citations": 0,
+    "doctype": "abstract",
+    "doi": null,
+    "page": "102.244",
+    "page_count": null,
+    "page_range": null,
+    "pub": "Bulletin of the American Astronomical Society",
+    "pubdate": "2022-06-00",
+    "title": "Enriching Our View of Multiplanet Systems Using TESS",
+    "url": "https://ui.adsabs.harvard.edu/abs/2022BAAS...54e.244M",
     "volume": "54",
     "year": "2022"
   },
@@ -28694,7 +28831,7 @@
       "Ziegler, Carl",
       "Zou, Yujie"
     ],
-    "citations": 49,
+    "citations": 48,
     "citing": [
       {
         "authors": [
@@ -28703,7 +28840,10 @@
         "bibcode": "2026ApJ..1013L..26P",
         "ids": [
           "10.3847/2041-8213/aec4dc",
-          "2026apj..1013l..26p"
+          "10.48550/arxiv.2611.27522",
+          "2026apj..1013l..26p",
+          "2026arxiv261127522p",
+          "2611.27522"
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "The First Adolescent Super-Earth-sized Multiplanet System around an M Dwarf: TOI-2079"
@@ -31594,7 +31734,7 @@
       "Rauscher, Emily",
       "Showman, Adam"
     ],
-    "citations": 54,
+    "citations": 53,
     "citing": [
       {
         "authors": [
@@ -31603,7 +31743,10 @@
         "bibcode": "2026A&A...716A.102R",
         "ids": [
           "10.1051/0004-6361/202662290",
-          "2026a&a...716a.102r"
+          "10.48550/arxiv.2610.22338",
+          "2026a&a...716a.102r",
+          "2026arxiv261022338r",
+          "2610.22338"
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "Identifying deformed exoplanets with JWST and Ariel: A target selection metric for phase curve observations"
@@ -33518,6 +33661,21 @@
     ],
     "citations": 255,
     "citing": [
+      {
+        "authors": [
+          "Kanodia, Shubham"
+        ],
+        "bibcode": "2027AJ....173...25K",
+        "ids": [
+          "10.3847/1538-3881/aec257",
+          "10.48550/arxiv.2611.15537",
+          "2026arxiv261115537k",
+          "2027aj....173...25k",
+          "2611.15537"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "A Joint Study of Epoch Astrometry and Radial Velocities of Gaia-4b"
+      },
       {
         "authors": [
           "Egger, J. A."
@@ -38307,7 +38465,10 @@
         "bibcode": "2026ApJ..1013L..26P",
         "ids": [
           "10.3847/2041-8213/aec4dc",
-          "2026apj..1013l..26p"
+          "10.48550/arxiv.2611.27522",
+          "2026apj..1013l..26p",
+          "2026arxiv261127522p",
+          "2611.27522"
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "The First Adolescent Super-Earth-sized Multiplanet System around an M Dwarf: TOI-2079"
@@ -39146,8 +39307,23 @@
       "Vanderburg, A.",
       "Weiss, L. M."
     ],
-    "citations": 96,
+    "citations": 97,
     "citing": [
+      {
+        "authors": [
+          "Srivastava, Avidaan"
+        ],
+        "bibcode": "2026A&A...716L...9S",
+        "ids": [
+          "10.1051/0004-6361/202663098",
+          "10.48550/arxiv.2609.17792",
+          "2026a&a...716l...9s",
+          "2026arxiv260917792s",
+          "2609.17792"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Uncovering temperate worlds: An updated look at the K2-3 system with ESPRESSO"
+      },
       {
         "authors": [
           "Lastovka, Matthew"
