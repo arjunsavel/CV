@@ -42,7 +42,10 @@
         "bibcode": "2026ApJ..1013..103F",
         "ids": [
           "10.3847/1538-4357/aeb9d0",
-          "2026apj..1013..103f"
+          "10.48550/arxiv.2610.30243",
+          "2026apj..1013..103f",
+          "2026arxiv261030243f",
+          "2610.30243"
         ],
         "pub": "The Astrophysical Journal",
         "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b"
@@ -61,19 +64,6 @@
         ],
         "pub": "The Astrophysical Journal",
         "title": "Interplanetary Dust Ablation Seeds Silicate Clouds in Exoplanet Atmospheres"
-      },
-      {
-        "authors": [
-          "Fromont, Emeline F."
-        ],
-        "bibcode": "2026arXiv261030243F",
-        "ids": [
-          "10.48550/arxiv.2610.30243",
-          "2026arxiv261030243f",
-          "2610.30243"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The coupled impacts of atmospheric dynamics and cloud microphysics on hot Jupiter atmospheres. I. An application to WASP-43b"
       },
       {
         "authors": [
@@ -360,7 +350,7 @@
     "year": "2026"
   },
   {
-    "arxiv": null,
+    "arxiv": "2610.30243",
     "authors": [
       "Fromont, Emeline F.",
       "Komacek, Thaddeus D.",
@@ -427,35 +417,6 @@
     "title": "JWST MEP-A World Under Spotty Starlight: Detection of CO<SUB>2</SUB> and H<SUB>2</SUB>O in the Hot Saturn WASP-52b with JWST NIRSpec G395H",
     "url": "https://ui.adsabs.harvard.edu/abs/2026AJ....172..234P",
     "volume": "172",
-    "year": "2026"
-  },
-  {
-    "arxiv": "2610.30243",
-    "authors": [
-      "Fromont, Emeline F.",
-      "Komacek, Thaddeus D.",
-      "Gao, Peter",
-      "Beltz, Hayley Q.",
-      "Moran, Sarah E.",
-      "Savel, Arjun B.",
-      "Cottingham, Julia",
-      "Malsky, Isaac",
-      "Powell, Diana",
-      "Tan, Xianyu",
-      "Kempton, Eliza M.-R.",
-      "Parmentier, Vivien"
-    ],
-    "citations": 0,
-    "doctype": "eprint",
-    "doi": "10.48550/arXiv.2610.30243",
-    "page": null,
-    "page_count": null,
-    "page_range": null,
-    "pub": "arXiv e-prints",
-    "pubdate": "2026-10-00",
-    "title": "The coupled impacts of atmospheric dynamics and cloud microphysics on hot Jupiter atmospheres. I. An application to WASP-43b",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026arXiv261030243F",
-    "volume": null,
     "year": "2026"
   },
   {
@@ -647,6 +608,21 @@
     "citing": [
       {
         "authors": [
+          "Kye, Changwoo"
+        ],
+        "bibcode": "2026ApJ..1013L..54K",
+        "ids": [
+          "10.3847/2041-8213/aec5ef",
+          "10.48550/arxiv.2611.27082",
+          "2026apj..1013l..54k",
+          "2026arxiv261127082k",
+          "2611.27082"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "IGRINS-2 Reveals an Oxygen-rich Dayside Atmosphere of WASP-12 b: Resolving the C/O Controversy"
+      },
+      {
+        "authors": [
           "Choi, Yeon-Ho"
         ],
         "bibcode": "2026arXiv261130136C",
@@ -657,19 +633,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "No Evidence of Cold Trapping in the Dayside Atmosphere of WASP-33 b"
-      },
-      {
-        "authors": [
-          "Kye, Changwoo"
-        ],
-        "bibcode": "2026arXiv261127082K",
-        "ids": [
-          "10.48550/arxiv.2611.27082",
-          "2026arxiv261127082k",
-          "2611.27082"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "IGRINS-2 Reveals an Oxygen-rich Dayside Atmosphere of WASP-12 b: Resolving the C/O Controversy"
       },
       {
         "authors": [
@@ -1476,13 +1439,15 @@
         "authors": [
           "Kye, Changwoo"
         ],
-        "bibcode": "2026arXiv261127082K",
+        "bibcode": "2026ApJ..1013L..54K",
         "ids": [
+          "10.3847/2041-8213/aec5ef",
           "10.48550/arxiv.2611.27082",
+          "2026apj..1013l..54k",
           "2026arxiv261127082k",
           "2611.27082"
         ],
-        "pub": "arXiv e-prints",
+        "pub": "The Astrophysical Journal Letters",
         "title": "IGRINS-2 Reveals an Oxygen-rich Dayside Atmosphere of WASP-12 b: Resolving the C/O Controversy"
       },
       {
@@ -1813,6 +1778,21 @@
     ],
     "citations": 34,
     "citing": [
+      {
+        "authors": [
+          "Tsai, Shang-Min"
+        ],
+        "bibcode": "2027ApJ..1014...45T",
+        "ids": [
+          "10.3847/1538-4357/aec947",
+          "10.48550/arxiv.2603.19803",
+          "2026arxiv260319803t",
+          "2027apj..1014...45t",
+          "2603.19803"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Three Outstanding Physical Questions for K2-18 b and Other Temperate Sub-Neptunes"
+      },
       {
         "authors": [
           "Young, Edward D."
@@ -2238,19 +2218,6 @@
       },
       {
         "authors": [
-          "Tsai, Shang-Min"
-        ],
-        "bibcode": "2026arXiv260319803T",
-        "ids": [
-          "10.48550/arxiv.2603.19803",
-          "2026arxiv260319803t",
-          "2603.19803"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Three outstanding physical questions for K2-18 b and other temperate sub-Neptunes"
-      },
-      {
-        "authors": [
           "Werlen, Aaron"
         ],
         "bibcode": "2026ApJ...999..178W",
@@ -2346,6 +2313,21 @@
     "citing": [
       {
         "authors": [
+          "Vaulato, Valentina"
+        ],
+        "bibcode": "2026A&A...716A.195V",
+        "ids": [
+          "10.1051/0004-6361/202661239",
+          "10.48550/arxiv.2611.18835",
+          "2026a&a...716a.195v",
+          "2026arxiv261118835v",
+          "2611.18835"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Thermal emission spectroscopy of the ultra-hot Jupiter HAT-P-70b: NIRPS constraints on its refractory and volatile content"
+      },
+      {
+        "authors": [
           "Choi, Yeon-Ho"
         ],
         "bibcode": "2026arXiv261130136C",
@@ -2356,19 +2338,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "No Evidence of Cold Trapping in the Dayside Atmosphere of WASP-33 b"
-      },
-      {
-        "authors": [
-          "Vaulato, Valentina"
-        ],
-        "bibcode": "2026arXiv261118835V",
-        "ids": [
-          "10.48550/arxiv.2611.18835",
-          "2026arxiv261118835v",
-          "2611.18835"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Thermal emission spectroscopy of the ultra-hot Jupiter HAT-P-70b: NIRPS constraints on its refractory and volatile content"
       },
       {
         "authors": [
@@ -3703,7 +3672,10 @@
         "bibcode": "2026ApJ..1013..103F",
         "ids": [
           "10.3847/1538-4357/aeb9d0",
-          "2026apj..1013..103f"
+          "10.48550/arxiv.2610.30243",
+          "2026apj..1013..103f",
+          "2026arxiv261030243f",
+          "2610.30243"
         ],
         "pub": "The Astrophysical Journal",
         "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b"
@@ -3737,19 +3709,6 @@
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "A New Method for Constraining 3D Exoplanet Atmospheres: Application to WASP-94A b's Panchromatic Spectrum"
-      },
-      {
-        "authors": [
-          "Fromont, Emeline F."
-        ],
-        "bibcode": "2026arXiv261030243F",
-        "ids": [
-          "10.48550/arxiv.2610.30243",
-          "2026arxiv261030243f",
-          "2610.30243"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The coupled impacts of atmospheric dynamics and cloud microphysics on hot Jupiter atmospheres. I. An application to WASP-43b"
       },
       {
         "authors": [
@@ -5548,6 +5507,36 @@
     "citing": [
       {
         "authors": [
+          "Kye, Changwoo"
+        ],
+        "bibcode": "2026ApJ..1013L..54K",
+        "ids": [
+          "10.3847/2041-8213/aec5ef",
+          "10.48550/arxiv.2611.27082",
+          "2026apj..1013l..54k",
+          "2026arxiv261127082k",
+          "2611.27082"
+        ],
+        "pub": "The Astrophysical Journal Letters",
+        "title": "IGRINS-2 Reveals an Oxygen-rich Dayside Atmosphere of WASP-12 b: Resolving the C/O Controversy"
+      },
+      {
+        "authors": [
+          "Vaulato, Valentina"
+        ],
+        "bibcode": "2026A&A...716A.195V",
+        "ids": [
+          "10.1051/0004-6361/202661239",
+          "10.48550/arxiv.2611.18835",
+          "2026a&a...716a.195v",
+          "2026arxiv261118835v",
+          "2611.18835"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Thermal emission spectroscopy of the ultra-hot Jupiter HAT-P-70b: NIRPS constraints on its refractory and volatile content"
+      },
+      {
+        "authors": [
           "Coria, David R."
         ],
         "bibcode": "2026ApJ..1013..184C",
@@ -5585,32 +5574,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "No Evidence of Cold Trapping in the Dayside Atmosphere of WASP-33 b"
-      },
-      {
-        "authors": [
-          "Kye, Changwoo"
-        ],
-        "bibcode": "2026arXiv261127082K",
-        "ids": [
-          "10.48550/arxiv.2611.27082",
-          "2026arxiv261127082k",
-          "2611.27082"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "IGRINS-2 Reveals an Oxygen-rich Dayside Atmosphere of WASP-12 b: Resolving the C/O Controversy"
-      },
-      {
-        "authors": [
-          "Vaulato, Valentina"
-        ],
-        "bibcode": "2026arXiv261118835V",
-        "ids": [
-          "10.48550/arxiv.2611.18835",
-          "2026arxiv261118835v",
-          "2611.18835"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Thermal emission spectroscopy of the ultra-hot Jupiter HAT-P-70b: NIRPS constraints on its refractory and volatile content"
       },
       {
         "authors": [
@@ -7423,7 +7386,7 @@
       "Brahm, Rafael",
       "Crouzet, Nicolas"
     ],
-    "citations": 69,
+    "citations": 70,
     "citing": [
       {
         "authors": [
@@ -7617,6 +7580,19 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "JWST MEP-A World Under Spotty Starlight: Detection of CO<SUB>2</SUB> and H<SUB>2</SUB>O in the Hot Saturn WASP-52b with JWST NIRSpec G395H"
+      },
+      {
+        "authors": [
+          "Barstow, Joanna K."
+        ],
+        "bibcode": "2026LRCA...12....6B",
+        "ids": [
+          "10.1007/s41115-026-00031-9",
+          "2026lrca...12....6b",
+          "2026lrca...12....6k"
+        ],
+        "pub": "Living Reviews in Computational Astrophysics",
+        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -10467,6 +10443,21 @@
     "citing": [
       {
         "authors": [
+          "Kroft, Maxwell A."
+        ],
+        "bibcode": "2027AJ....173...29K",
+        "ids": [
+          "10.3847/1538-3881/aec6a3",
+          "10.48550/arxiv.2603.24682",
+          "2026arxiv260324682k",
+          "2027aj....173...29k",
+          "2603.24682"
+        ],
+        "pub": "The Astronomical Journal",
+        "title": "GJ 523 b is a Massive, 220 Myr-old Mega-Earth, Likely on a Polar Orbit"
+      },
+      {
+        "authors": [
           "Rogers, James G."
         ],
         "bibcode": "2026ApJ..1012L..40R",
@@ -11017,19 +11008,6 @@
         ],
         "pub": "The Astrophysical Journal Letters",
         "title": "''Popcorn Planets'' Are Not Actively Inflated by Eccentricity Tides"
-      },
-      {
-        "authors": [
-          "Kroft, Maxwell A."
-        ],
-        "bibcode": "2026arXiv260324682K",
-        "ids": [
-          "10.48550/arxiv.2603.24682",
-          "2026arxiv260324682k",
-          "2603.24682"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "GJ 523b is a Massive, 220 Myr-old Mega-Earth, Likely on a Polar Orbit"
       },
       {
         "authors": [
@@ -11753,6 +11731,21 @@
     "citing": [
       {
         "authors": [
+          "Tan, Xianyu"
+        ],
+        "bibcode": "2026ApJ..1013..241T",
+        "ids": [
+          "10.3847/1538-4357/aec4de",
+          "10.48550/arxiv.2611.25803",
+          "2026apj..1013..241t",
+          "2026arxiv261125803t",
+          "2611.25803"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "The Atmospheric Circulation of Cloudy Hot and Ultrahot Jupiters: The Need for Dissipation of Large-scale Flows to Reduce the Nightside Brightness Temperatures of Ultrahot Jupiters"
+      },
+      {
+        "authors": [
           "Zamyatina, Maria"
         ],
         "bibcode": "2027MNRAS.554g2060Z",
@@ -11781,19 +11774,6 @@
         ],
         "pub": "The Astrophysical Journal",
         "title": "Limb Asymmetries on WASP-39b: A Multi-GCM Comparison of Chemistry, Clouds, and Hazes"
-      },
-      {
-        "authors": [
-          "Tan, Xianyu"
-        ],
-        "bibcode": "2026arXiv261125803T",
-        "ids": [
-          "10.48550/arxiv.2611.25803",
-          "2026arxiv261125803t",
-          "2611.25803"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The Atmospheric Circulation of Cloudy Hot and Ultra-hot Jupiters: the Need for Dissipation of Large-scale Flows to Reduce the Nightside Brightness Temperatures of Ultra-hot Jupiters"
       },
       {
         "authors": [
@@ -13378,6 +13358,51 @@
     "citing": [
       {
         "authors": [
+          "Shin, Lael"
+        ],
+        "bibcode": "2027ApJ..1014...54S",
+        "ids": [
+          "10.3847/1538-4357/aebf92",
+          "10.48550/arxiv.2611.14703",
+          "2026arxiv261114703s",
+          "2027apj..1014...54s",
+          "2611.14703"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "Dwarfs of Fire and Ice: UV-irradiation-driven Thermal Inversion, Disequilibrium Chemistry, and a Cloud-free Atmosphere in a Strongly Irradiated Brown Dwarf Probed by JWST/NIRSpec Phase-resolved Spectroscopy"
+      },
+      {
+        "authors": [
+          "Tan, Xianyu"
+        ],
+        "bibcode": "2026ApJ..1013..241T",
+        "ids": [
+          "10.3847/1538-4357/aec4de",
+          "10.48550/arxiv.2611.25803",
+          "2026apj..1013..241t",
+          "2026arxiv261125803t",
+          "2611.25803"
+        ],
+        "pub": "The Astrophysical Journal",
+        "title": "The Atmospheric Circulation of Cloudy Hot and Ultrahot Jupiters: The Need for Dissipation of Large-scale Flows to Reduce the Nightside Brightness Temperatures of Ultrahot Jupiters"
+      },
+      {
+        "authors": [
+          "Mullens, Elijah E."
+        ],
+        "bibcode": "2026PSJ.....7..273M",
+        "ids": [
+          "10.3847/psj/aebbba",
+          "10.48550/arxiv.2605.00700",
+          "2026arxiv260500700m",
+          "2026psj.....7..273m",
+          "2605.00700"
+        ],
+        "pub": "The Planetary Science Journal",
+        "title": "The Rocky Planet Picture Show: Implementation of Surface Reflection and Emission in POSEIDON with Application to and Interpretation of JWST Data"
+      },
+      {
+        "authors": [
           "Zhong, Wei"
         ],
         "bibcode": "2026ApJ..1012...91Z",
@@ -13390,19 +13415,6 @@
         ],
         "pub": "The Astrophysical Journal",
         "title": "Irradiated Atmospheres. VII. Effect of Mixing Energy Flux on Atmosphere-Interior Coupling"
-      },
-      {
-        "authors": [
-          "Tan, Xianyu"
-        ],
-        "bibcode": "2026arXiv261125803T",
-        "ids": [
-          "10.48550/arxiv.2611.25803",
-          "2026arxiv261125803t",
-          "2611.25803"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The Atmospheric Circulation of Cloudy Hot and Ultra-hot Jupiters: the Need for Dissipation of Large-scale Flows to Reduce the Nightside Brightness Temperatures of Ultra-hot Jupiters"
       },
       {
         "authors": [
@@ -13433,19 +13445,6 @@
         ],
         "pub": "Astronomy and Astrophysics",
         "title": "Exploring the ultrahot Neptune LTT 9779 b with CRIRES<SUP>+</SUP>: Non-detection of helium transmission spectra and detection of H<SUB>2</SUB>O on the dayside"
-      },
-      {
-        "authors": [
-          "Shin, Lael"
-        ],
-        "bibcode": "2026arXiv261114703S",
-        "ids": [
-          "10.48550/arxiv.2611.14703",
-          "2026arxiv261114703s",
-          "2611.14703"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Dwarfs of Fire and Ice: UV-Irradiation-Driven Thermal Inversion, Disequilibrium Chemistry, and a Cloud-Free Atmosphere in a Strongly Irradiated Brown Dwarf Probed by JWST/NIRSpec Phase-Resolved Spectroscopy"
       },
       {
         "authors": [
@@ -13844,19 +13843,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Comparing telluric removal methods in their capability to recover injected exoplanet atmosphere signals with high resolution emission spectroscopy"
-      },
-      {
-        "authors": [
-          "Mullens, Elijah"
-        ],
-        "bibcode": "2026arXiv260500700M",
-        "ids": [
-          "10.48550/arxiv.2605.00700",
-          "2026arxiv260500700m",
-          "2605.00700"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The Rocky Planet Picture Show: Implementation of Surface Reflection and Emission in $\\texttt{\\{}POSEIDON{\\}}$ with Application to and Interpretation of JWST Data"
       },
       {
         "authors": [
@@ -15995,6 +15981,36 @@
     "citing": [
       {
         "authors": [
+          "Jaziri, A. Y."
+        ],
+        "bibcode": "2026A&A...716L..11J",
+        "ids": [
+          "10.1051/0004-6361/202662883",
+          "10.48550/arxiv.2611.32950",
+          "2026a&a...716l..11j",
+          "2026arxiv261132950j",
+          "2611.32950"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "A comparative analysis of the presence of haze in sub-Neptunes observed with JWST"
+      },
+      {
+        "authors": [
+          "Porqueras-Le{\\'o}n, {\\`O}."
+        ],
+        "bibcode": "2026A&A...716A.191P",
+        "ids": [
+          "10.1051/0004-6361/202660901",
+          "10.48550/arxiv.2609.35721",
+          "2026a&a...716a.191p",
+          "2026arxiv260935721p",
+          "2609.35721"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "Correcting stellar contamination in transmission spectroscopy with contemporaneous monitoring: Application to GJ1214 b"
+      },
+      {
+        "authors": [
           "Coria, David R."
         ],
         "bibcode": "2026ApJ..1013..184C",
@@ -16037,19 +16053,6 @@
         ],
         "pub": "The Astrophysical Journal",
         "title": "A New Global Chemical Equilibrium Code: Refractory Element Signatures in Super-Earths and Sub-Neptunes"
-      },
-      {
-        "authors": [
-          "Jaziri, A. Y."
-        ],
-        "bibcode": "2026arXiv261132950J",
-        "ids": [
-          "10.48550/arxiv.2611.32950",
-          "2026arxiv261132950j",
-          "2611.32950"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "A comparative analysis of the presence of haze in sub-Neptunes observed with JWST"
       },
       {
         "authors": [
@@ -16268,19 +16271,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "A temperate sub-Neptune transiting the M4 Dwarf TOI-210 identified by NIRPS and TESS -- Uncovering hidden M-dwarf planetary systems in the near-infrared"
-      },
-      {
-        "authors": [
-          "Porqueras-Le{\\'o}n, {\\`O}."
-        ],
-        "bibcode": "2026arXiv260935721P",
-        "ids": [
-          "10.48550/arxiv.2609.35721",
-          "2026arxiv260935721p",
-          "2609.35721"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "Correcting stellar contamination in transmission spectroscopy with contemporaneous monitoring: Application to GJ 1214 b"
       },
       {
         "authors": [
@@ -19681,6 +19671,21 @@
     "citing": [
       {
         "authors": [
+          "Jaziri, A. Y."
+        ],
+        "bibcode": "2026A&A...716L..11J",
+        "ids": [
+          "10.1051/0004-6361/202662883",
+          "10.48550/arxiv.2611.32950",
+          "2026a&a...716l..11j",
+          "2026arxiv261132950j",
+          "2611.32950"
+        ],
+        "pub": "Astronomy and Astrophysics",
+        "title": "A comparative analysis of the presence of haze in sub-Neptunes observed with JWST"
+      },
+      {
+        "authors": [
           "Pesciotta, Cara"
         ],
         "bibcode": "2026PSJ.....7..268P",
@@ -19708,19 +19713,6 @@
         ],
         "pub": "The Astrophysical Journal",
         "title": "Magnesium Silicate Condensation in Sub-Neptune Envelopes: The Fundamental Link between Chemistry, Structure, and Observables"
-      },
-      {
-        "authors": [
-          "Jaziri, A. Y."
-        ],
-        "bibcode": "2026arXiv261132950J",
-        "ids": [
-          "10.48550/arxiv.2611.32950",
-          "2026arxiv261132950j",
-          "2611.32950"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "A comparative analysis of the presence of haze in sub-Neptunes observed with JWST"
       },
       {
         "authors": [
@@ -21125,7 +21117,10 @@
         "bibcode": "2026ApJ..1013..103F",
         "ids": [
           "10.3847/1538-4357/aeb9d0",
-          "2026apj..1013..103f"
+          "10.48550/arxiv.2610.30243",
+          "2026apj..1013..103f",
+          "2026arxiv261030243f",
+          "2610.30243"
         ],
         "pub": "The Astrophysical Journal",
         "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b"
@@ -21169,19 +21164,6 @@
         ],
         "pub": "arXiv e-prints",
         "title": "Polarimetry with the Giant Magellan Telescope: A Scientific Justification {\\&}amp; Technical Requirements Document"
-      },
-      {
-        "authors": [
-          "Fromont, Emeline F."
-        ],
-        "bibcode": "2026arXiv261030243F",
-        "ids": [
-          "10.48550/arxiv.2610.30243",
-          "2026arxiv261030243f",
-          "2610.30243"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The coupled impacts of atmospheric dynamics and cloud microphysics on hot Jupiter atmospheres. I. An application to WASP-43b"
       },
       {
         "authors": [
@@ -22629,7 +22611,10 @@
         "bibcode": "2026ApJ..1013..103F",
         "ids": [
           "10.3847/1538-4357/aeb9d0",
-          "2026apj..1013..103f"
+          "10.48550/arxiv.2610.30243",
+          "2026apj..1013..103f",
+          "2026arxiv261030243f",
+          "2610.30243"
         ],
         "pub": "The Astrophysical Journal",
         "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b"
@@ -22676,19 +22661,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "The GAPS programme at TNG LXXXII. The first atmospheric investigation of the gas giant WASP-13 b at high resolution with GIARPS"
-      },
-      {
-        "authors": [
-          "Fromont, Emeline F."
-        ],
-        "bibcode": "2026arXiv261030243F",
-        "ids": [
-          "10.48550/arxiv.2610.30243",
-          "2026arxiv261030243f",
-          "2610.30243"
-        ],
-        "pub": "arXiv e-prints",
-        "title": "The coupled impacts of atmospheric dynamics and cloud microphysics on hot Jupiter atmospheres. I. An application to WASP-43b"
       },
       {
         "authors": [
@@ -23847,7 +23819,7 @@
       "Dressing, Courtney D.",
       "Ciardi, David R."
     ],
-    "citations": 17,
+    "citations": 16,
     "citing": [
       {
         "authors": [
@@ -23930,18 +23902,6 @@
           "2026sci...392..271w",
           "2026sci...392l2348w",
           "2602.11271"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
-      },
-      {
-        "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
         ],
         "pub": "Science",
         "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
@@ -26075,7 +26035,7 @@
       "Welbanks, Luis",
       "Savel, Arjun B."
     ],
-    "citations": 60,
+    "citations": 61,
     "citing": [
       {
         "authors": [
@@ -26119,6 +26079,19 @@
         ],
         "pub": "Nature Astronomy",
         "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST"
+      },
+      {
+        "authors": [
+          "Barstow, Joanna K."
+        ],
+        "bibcode": "2026LRCA...12....6B",
+        "ids": [
+          "10.1007/s41115-026-00031-9",
+          "2026lrca...12....6b",
+          "2026lrca...12....6k"
+        ],
+        "pub": "Living Reviews in Computational Astrophysics",
+        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -31098,23 +31071,13 @@
         "bibcode": "2026ApJ..1013...89C",
         "ids": [
           "10.3847/1538-4357/aec24b",
-          "2026apj..1013...89c"
-        ],
-        "pub": "The Astrophysical Journal",
-        "title": "Dynamical Stability of Double Planets in Compact Multiplanetary Systems"
-      },
-      {
-        "authors": [
-          "Cukier, Wolf"
-        ],
-        "bibcode": "2026arXiv261116091C",
-        "ids": [
           "10.48550/arxiv.2611.16091",
+          "2026apj..1013...89c",
           "2026arxiv261116091c",
           "2611.16091"
         ],
-        "pub": "arXiv e-prints",
-        "title": "Dynamical stability of double planets in compact multiplanetary systems"
+        "pub": "The Astrophysical Journal",
+        "title": "Dynamical Stability of Double Planets in Compact Multiplanetary Systems"
       },
       {
         "authors": [
@@ -38468,7 +38431,7 @@
       "Mayo, Andrew W.",
       "Christiansen, Jessie L."
     ],
-    "citations": 51,
+    "citations": 50,
     "citing": [
       {
         "authors": [
@@ -38592,18 +38555,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
-      },
-      {
-        "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
@@ -39331,7 +39282,7 @@
       "Vanderburg, A.",
       "Weiss, L. M."
     ],
-    "citations": 97,
+    "citations": 96,
     "citing": [
       {
         "authors": [
@@ -39472,18 +39423,6 @@
         ],
         "pub": "Monthly Notices of the Royal Astronomical Society",
         "title": "A gem system with a lava world and a habitable zone sub-Neptune orbiting TOI--1752"
-      },
-      {
-        "authors": [
-          "Wilson, Thomas G."
-        ],
-        "bibcode": "2026Sci...392l2348W",
-        "ids": [
-          "10.1126/science.adl2348",
-          "2026sci...392l2348w"
-        ],
-        "pub": "Science",
-        "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903"
       },
       {
         "authors": [
