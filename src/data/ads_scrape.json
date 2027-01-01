@@ -217,6 +217,35 @@
     "year": "2026"
   },
   {
+    "arxiv": "2610.30243",
+    "authors": [
+      "Fromont, Emeline F.",
+      "Komacek, Thaddeus D.",
+      "Gao, Peter",
+      "Beltz, Hayley Q.",
+      "Moran, Sarah E.",
+      "Savel, Arjun B.",
+      "Cottingham, Julia",
+      "Malsky, Isaac",
+      "Powell, Diana",
+      "Tan, Xianyu",
+      "Kempton, Eliza M.-R.",
+      "Parmentier, Vivien"
+    ],
+    "citations": 0,
+    "doctype": "article",
+    "doi": "10.3847/1538-4357/aeb9d0",
+    "page": "103",
+    "page_count": 24,
+    "page_range": null,
+    "pub": "The Astrophysical Journal",
+    "pubdate": "2026-12-00",
+    "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1013..103F",
+    "volume": "1013",
+    "year": "2026"
+  },
+  {
     "arxiv": "2609.20923",
     "authors": [
       "Fairnington, Tyler R.",
@@ -279,35 +308,6 @@
     "title": "Modelling the 3D atmospheric structure of the cold Jupiter WD1856 + 534b orbiting a white dwarf",
     "url": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.553f1119N",
     "volume": "553",
-    "year": "2026"
-  },
-  {
-    "arxiv": "2610.30243",
-    "authors": [
-      "Fromont, Emeline F.",
-      "Komacek, Thaddeus D.",
-      "Gao, Peter",
-      "Beltz, Hayley Q.",
-      "Moran, Sarah E.",
-      "Savel, Arjun B.",
-      "Cottingham, Julia",
-      "Malsky, Isaac",
-      "Powell, Diana",
-      "Tan, Xianyu",
-      "Kempton, Eliza M.-R.",
-      "Parmentier, Vivien"
-    ],
-    "citations": 0,
-    "doctype": "article",
-    "doi": "10.3847/1538-4357/aeb9d0",
-    "page": "103",
-    "page_count": 24,
-    "page_range": null,
-    "pub": "The Astrophysical Journal",
-    "pubdate": "2026-12-00",
-    "title": "The Coupled Impacts of Atmospheric Dynamics and Cloud Microphysics on Hot Jupiter Atmospheres. I. An Application to WASP-43b",
-    "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1013..103F",
-    "volume": "1013",
     "year": "2026"
   },
   {
@@ -921,6 +921,253 @@
     "title": "Sub-Neptunes as Soot Factories: Deep Atmosphere Hydrocarbon Formation and Quenching as the Origin of Sub-Neptune Aerosol Trends",
     "url": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1003L..16Y",
     "volume": "1003",
+    "year": "2026"
+  },
+  {
+    "arxiv": "2602.11271",
+    "authors": [
+      "Wilson, Thomas G.",
+      "Simpson, Anna M.",
+      "Collier Cameron, Andrew",
+      "Cloutier, Ryan",
+      "Adibekyan, Vardan",
+      "John, Ancy Anna",
+      "Alibert, Yann",
+      "Stalport, Manu",
+      "Egger, Jo Ann",
+      "Bonfanti, Andrea",
+      "Billot, Nicolas",
+      "Guterman, Pascal",
+      "Maxted, Pierre F. L.",
+      "Simon, Attila E.",
+      "Sousa, S{\\'e}rgio G.",
+      "Fridlund, Malcolm",
+      "Beck, Mathias",
+      "Bekkelien, Anja",
+      "Salmon, S{\\'e}bastien",
+      "Van Grootel, Val{\\'e}rie",
+      "Fossati, Luca",
+      "Mustill, Alexander James",
+      "Osborn, Hugh P.",
+      "Zingales, Tiziano",
+      "Hooton, Matthew J.",
+      "Affer, Laura",
+      "Aigrain, Suzanne",
+      "Alonso, Roi",
+      "Anglada, Guillem",
+      "Antoniadis-Karnavas, Alexandros",
+      "B{\\'a}rczy, Tamas",
+      "Barrado Navascues, David",
+      "Barros, Susana C. C.",
+      "Baumjohann, Wolfgang",
+      "Beck, Thomas",
+      "Benz, Willy",
+      "Biondi, Federico",
+      "Bonfils, Xavier",
+      "Borsato, Luca",
+      "Brandeker, Alexis",
+      "Broeg, Christopher",
+      "Buchhave, Lars A.",
+      "Buder, Maximilian",
+      "Cabrera, Juan",
+      "Carrazco Gaxiola, Sebastian",
+      "Charbonneau, David",
+      "Charnoz, S{\\'e}bastien",
+      "Ciardi, David R.",
+      "Collins, Karen A.",
+      "Collins, Kevin I.",
+      "Cosentino, Rosario",
+      "Csizmadia, Szilard",
+      "Cubillos, Patricio E.",
+      "Dalal, Shweta",
+      "Damasso, Mario",
+      "Davenport, James R. A.",
+      "Davies, Melvyn B.",
+      "Deleuil, Magali",
+      "Delrez, Laetitia",
+      "Demangeon, Olivier D. S.",
+      "Demory, Brice-Olivier",
+      "DiTomasso, Victoria",
+      "Dragomir, Diana",
+      "Dressing, Courtney D.",
+      "Dumusque, Xavier",
+      "Ehrenreich, David",
+      "Erikson, Anders",
+      "Esparza-Borges, Emma",
+      "Fortier, Andrea",
+      "Fukuda, Izuru",
+      "Fukui, Akihiko",
+      "Gandolfi, Davide",
+      "Ghedina, Adriano",
+      "Giacalone, Steven",
+      "Gill, Holden",
+      "Gillon, Micha{\\\"e}l",
+      "G{\\'o}mez Maqueo Chew, Yilen",
+      "G{\\\"u}del, Manuel",
+      "Guerra, Pere",
+      "G{\\\"u}nther, Maximilian N.",
+      "Hara, Nathan",
+      "Harutyunyan, Avet",
+      "Hayashi, Yuya",
+      "Haywood, Rapha{\\\"e}lle D.",
+      "Holcomb, Rae",
+      "Horne, Keith",
+      "Hoyer, Sergio",
+      "Huang, Chelsea X.",
+      "Ikoma, Masahiro",
+      "Isaak, Kate G.",
+      "Jackman, James A. G.",
+      "Jenkins, Jon M.",
+      "Jensen, Eric L. N.",
+      "Jontof-Hutter, Daniel",
+      "Kawai, Yugo",
+      "Kiss, Laszlo L.",
+      "Lakeland, Ben S.",
+      "Laskar, Jacques",
+      "Latham, David W.",
+      "Lecavelier des Etangs, Alain",
+      "Leleu, Adrien",
+      "Lendl, Monika",
+      "de Leon, Jerome",
+      "Lienhard, Florian",
+      "L{\\'o}pez-Morales, Mercedes",
+      "Lovis, Christophe",
+      "Lund, Michael B.",
+      "Luque, Rafael",
+      "Magrin, Demetrio",
+      "Malavolta, Luca",
+      "Mart{\\'\\i}nez Fiorenzano, Aldo F.",
+      "Mayo, Andrew W.",
+      "Mayor, Michel",
+      "Mordasini, Christoph",
+      "Mortier, Annelies",
+      "Murgas, Felipe",
+      "Narita, Norio",
+      "Nascimbeni, Valerio",
+      "Nicholson, Belinda A.",
+      "Olofsson, G{\\\"o}ran",
+      "Ottensamer, Roland",
+      "Pagano, Isabella",
+      "Palethorpe, Larissa",
+      "Pall{\\'e}, Enric",
+      "Parviainen, Hannu",
+      "Pedani, Marco",
+      "Pepe, Francesco A.",
+      "Peter, Gisbert",
+      "Pinamonti, Matteo",
+      "Piotto, Giampaolo",
+      "Pollacco, Don",
+      "Poretti, Ennio",
+      "Queloz, Didier",
+      "Quinn, Samuel N.",
+      "Ragazzoni, Roberto",
+      "Rando, Nicola",
+      "Rapetti, David",
+      "Ratti, Francesco",
+      "Rauer, Heike",
+      "Rescigno, Federica",
+      "Ribas, Ignasi",
+      "Rice, Ken",
+      "Ricker, George R.",
+      "Robertson, Paul",
+      "de Roche, Thierry",
+      "Sabin, Laurence",
+      "Santos, Nuno C.",
+      "Sasselov, Dimitar D.",
+      "Savel, Arjun B.",
+      "Scandariato, Gaetano",
+      "Schanche, Nicole",
+      "Schroffenegger, Urs",
+      "Schwarz, Richard P.",
+      "Seager, Sara",
+      "Sefako, Ramotholo",
+      "S{\\'e}gransan, Damien",
+      "Shporer, Avi",
+      "Silva, Andr{\\'e} M.",
+      "Smith, Alexis M. S.",
+      "Sozzetti, Alessandro",
+      "Steller, Manfred",
+      "Szab{\\'o}, Gyula M.",
+      "Tamura, Motohide",
+      "Thomas, Nicolas",
+      "Tuson, Amy",
+      "Udry, St{\\'e}phane",
+      "Vanderburg, Andrew",
+      "Vanderspek, Roland K.",
+      "Venturini, Julia",
+      "Verrecchia, Francesco",
+      "Walton, Nicholas A.",
+      "Watson, Christopher A.",
+      "Wells, Robert D.",
+      "Winn, Joshua N.",
+      "Zambelli, Roberto",
+      "Ziegler, Carl"
+    ],
+    "citations": 4,
+    "citing": [
+      {
+        "authors": [
+          "Rapetti, David"
+        ],
+        "bibcode": "2026arXiv261001040R",
+        "ids": [
+          "10.48550/arxiv.2610.01040",
+          "2026arxiv261001040r",
+          "2610.01040"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Comparing Optimized Systematic Error Correction Methods on Selected TESS Light Curves"
+      },
+      {
+        "authors": [
+          "Do {\\'O}, Clarissa R."
+        ],
+        "bibcode": "2026arXiv260937160D",
+        "ids": [
+          "10.48550/arxiv.2609.37160",
+          "2026arxiv260937160d",
+          "2609.37160"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Astrometric Evidence for Outer Giant Planets in Known Exoplanet Systems"
+      },
+      {
+        "authors": [
+          "Jontof-Hutter, Daniel"
+        ],
+        "bibcode": "2026arXiv260825035J",
+        "ids": [
+          "10.48550/arxiv.2608.25035",
+          "2026arxiv260825035j",
+          "2608.25035"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Kepler-50: Two Planets in Close Resonance Perturbed by a Non-transiting Planet"
+      },
+      {
+        "authors": [
+          "Hansen, Brad"
+        ],
+        "bibcode": "2026arXiv260719632H",
+        "ids": [
+          "10.48550/arxiv.2607.19632",
+          "2026arxiv260719632h",
+          "2607.19632"
+        ],
+        "pub": "arXiv e-prints",
+        "title": "Dynamically Selected Mass-Radius Relationship for Low Mass Exoplanets"
+      }
+    ],
+    "doctype": "article",
+    "doi": "10.1126/science.adl2348",
+    "page": "eadl2348",
+    "page_count": null,
+    "page_range": null,
+    "pub": "Science",
+    "pubdate": "2026-02-00",
+    "title": "Gas-depleted planet formation occurred in the four-planet system around the red dwarf LHS 1903",
+    "url": "https://ui.adsabs.harvard.edu/abs/2026Sci...392..271W",
+    "volume": "392",
     "year": "2026"
   },
   {
@@ -3401,7 +3648,7 @@
       "Beltz, Hayley",
       "Steinrueck, Maria E."
     ],
-    "citations": 8,
+    "citations": 7,
     "citing": [
       {
         "authors": [
@@ -7139,7 +7386,7 @@
       "Brahm, Rafael",
       "Crouzet, Nicolas"
     ],
-    "citations": 70,
+    "citations": 69,
     "citing": [
       {
         "authors": [
@@ -7333,19 +7580,6 @@
         ],
         "pub": "The Astronomical Journal",
         "title": "JWST MEP-A World Under Spotty Starlight: Detection of CO<SUB>2</SUB> and H<SUB>2</SUB>O in the Hot Saturn WASP-52b with JWST NIRSpec G395H"
-      },
-      {
-        "authors": [
-          "Barstow, Joanna K."
-        ],
-        "bibcode": "2026LRCA...12....6B",
-        "ids": [
-          "10.1007/s41115-026-00031-9",
-          "2026lrca...12....6b",
-          "2026lrca...12....6k"
-        ],
-        "pub": "Living Reviews in Computational Astrophysics",
-        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -20861,7 +21095,7 @@
       "Malsky, Isaac",
       "Savel, Arjun B."
     ],
-    "citations": 32,
+    "citations": 31,
     "citing": [
       {
         "authors": [
@@ -22355,7 +22589,7 @@
       "Malik, Matej",
       "Malsky, Isaac"
     ],
-    "citations": 33,
+    "citations": 32,
     "citing": [
       {
         "authors": [
@@ -23572,7 +23806,7 @@
       "Dressing, Courtney D.",
       "Ciardi, David R."
     ],
-    "citations": 16,
+    "citations": 17,
     "citing": [
       {
         "authors": [
@@ -25788,7 +26022,7 @@
       "Welbanks, Luis",
       "Savel, Arjun B."
     ],
-    "citations": 61,
+    "citations": 60,
     "citing": [
       {
         "authors": [
@@ -25832,19 +26066,6 @@
         ],
         "pub": "Nature Astronomy",
         "title": "Atmospheric asymmetries in WASP-121 b revealed by rotational transits detected with JWST"
-      },
-      {
-        "authors": [
-          "Barstow, Joanna K."
-        ],
-        "bibcode": "2026LRCA...12....6B",
-        "ids": [
-          "10.1007/s41115-026-00031-9",
-          "2026lrca...12....6b",
-          "2026lrca...12....6k"
-        ],
-        "pub": "Living Reviews in Computational Astrophysics",
-        "title": "Computational challenges in exoplanet atmospheric retrieval"
       },
       {
         "authors": [
@@ -30815,7 +31036,7 @@
       "Van Eylen, V.",
       "Tamura, M."
     ],
-    "citations": 36,
+    "citations": 35,
     "citing": [
       {
         "authors": [
