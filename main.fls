@@ -33,8 +33,8 @@ INPUT /opt/texlive/texdir/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 INPUT /opt/texlive/texdir/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 INPUT /opt/texlive/texdir/texmf-dist/tex/latex/hycolor/hycolor.sty
 INPUT /opt/texlive/texdir/texmf-dist/tex/latex/hycolor/hycolor.sty
-INPUT /opt/texlive/texdir/texmf-dist/tex/latex/hyperref/nameref.sty
-INPUT /opt/texlive/texdir/texmf-dist/tex/latex/hyperref/nameref.sty
+INPUT /opt/texlive/texdir/texmf-dist/tex/latex/nameref/nameref.sty
+INPUT /opt/texlive/texdir/texmf-dist/tex/latex/nameref/nameref.sty
 INPUT /opt/texlive/texdir/texmf-dist/tex/latex/refcount/refcount.sty
 INPUT /opt/texlive/texdir/texmf-dist/tex/latex/refcount/refcount.sty
 INPUT /opt/texlive/texdir/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
